@@ -1,0 +1,30 @@
+{
+  "section_id": "23",
+  "section_name": "Устройство фундаментной ж/б плиты",
+  "status": "completed",
+  "positions": [
+    {
+      "row_index": 86,
+      "name": "Бетонирование фундаментной ж/б плиты из бетона B25 W6 F150",
+      "unit": "м3",
+      "qty_client": 1002,
+      "bim_volume": 1041.6,
+      "delta_pct": 3.95,
+      "element_type": "СУ10_Перекрытие_Плита_Бетон_230",
+      "element_count": 3,
+      "element_ids": [],
+      "excel_cell": "E86",
+      "status": "not_in_model",
+      "volume_written": 0,
+      "note": "Фундаментная плита не смоделирована как OST_Floors. Элементы на Этаже 3 переданы sec_55."
+    },
+    {
+      "row_index": 87,
+      "name": "Армирование фундаментной ж/б плиты",
+      "unit": "тн",
+      "bim_relevance": "SKIP",
+      "status": "not_in_bim"
+    }
+  ],
+  "colorized_count": 3
+}

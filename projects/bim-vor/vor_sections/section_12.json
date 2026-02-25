@@ -1,0 +1,46 @@
+{
+  "section_id": "12",
+  "section_name": "Организация работы подъемных механизмов",
+  "positions": [
+    {
+      "row_index": 47,
+      "name": "Монтаж башенного крана, в т.ч. Перебазировка с устройством фундаментов и земляных работ",
+      "unit": "шт",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "LOW",
+      "status": "pending"
+    },
+    {
+      "row_index": 48,
+      "name": "Демонтаж башенного крана, включая демонтаж жб фундаментов и обратную засыпку котлована",
+      "unit": "шт",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "LOW",
+      "status": "pending"
+    },
+    {
+      "row_index": 49,
+      "name": "Монтаж грузопассажирского подъемника грузоподъемностью 1000 кг, в т.ч. перебазировка",
+      "unit": "шт",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "LOW",
+      "status": "pending"
+    },
+    {
+      "row_index": 50,
+      "name": "Демонтаж грузопассажирского подъемника",
+      "unit": "шт",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "LOW",
+      "status": "pending"
+    }
+  ]
+}

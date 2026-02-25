@@ -1,0 +1,262 @@
+{
+  "project": "ZhK Muza (Mangazeya) - Etap 1",
+  "section": "Kladka",
+  "pricing_date": "2026-02-20",
+  "version": "v2 - first principles calculation",
+  "method": "Material x consumption + glue/mortar + reinforcement + labor + misc + GC markup",
+  "agent": "Opus deep reflection + first principles",
+  "positions": [
+    {
+      "num": "1.1.1.1",
+      "name": "Peregorodki iz kirpicha tolshch. 120 mm",
+      "mat_type": "Kirpich polnotelyi keramicheskyi M150",
+      "unit": "m2",
+      "volume": 427.32,
+      "price_per_unit": 2833,
+      "price_total": 1210217,
+      "breakdown": {
+        "material_blocks": 683,
+        "material_mortar": 110,
+        "reinforcement": 87,
+        "labor": 1600,
+        "misc": 105,
+        "gc_markup": 248
+      },
+      "confidence": "GREEN",
+      "method": "Kirpich 13 rub/sht x 52.5 sht/m2 + CPR M150 + setka + sub 1600 + GP 12%"
+    },
+    {
+      "num": "1.1.1.2",
+      "name": "Polnotelyi vlagostoikyi blok 80 mm (PGPv)",
+      "mat_type": "PGP vlagostoikyi Knauf",
+      "unit": "m2",
+      "volume": 139.05,
+      "price_per_unit": 3330,
+      "price_total": 463037,
+      "breakdown": {
+        "material_blocks": 1798,
+        "material_glue": 75,
+        "reinforcement": 45,
+        "labor": 1100,
+        "misc": 75,
+        "gc_markup": 237
+      },
+      "confidence": "GREEN",
+      "method": "PGPV Knauf 580 rub/sht x 3.1 sht/m2 + montazhnyi klei + sub 1100 + GP"
+    },
+    {
+      "num": "1.1.2.1",
+      "name": "Gazobeton D500 200mm - vnutrennie steny MOP/UK (1 et)",
+      "mat_type": "Gazobeton D500",
+      "unit": "m2",
+      "volume": 530.32,
+      "price_per_unit": 3145,
+      "price_total": 1667856,
+      "breakdown": {
+        "material_blocks": 1133,
+        "material_glue": 80,
+        "reinforcement": 135,
+        "labor": 1450,
+        "misc": 95,
+        "gc_markup": 252
+      },
+      "confidence": "GREEN",
+      "method": "0.206 m3 x 5500 rub/m3 + klei + setka + sub 1450 + GP 12%"
+    },
+    {
+      "num": "1.1.2.2",
+      "name": "Gazobeton D500 200mm - naruzhnye steny MOP/UK (1 et)",
+      "mat_type": "Gazobeton D500",
+      "unit": "m2",
+      "volume": 57.93,
+      "price_per_unit": 3399,
+      "price_total": 196929,
+      "breakdown": {
+        "material_blocks": 1133,
+        "material_glue": 80,
+        "reinforcement": 135,
+        "labor": 1550,
+        "misc_thermal_inserts": 120,
+        "misc_other": 110,
+        "gc_markup": 271
+      },
+      "confidence": "GREEN",
+      "method": "Kak poz.3 + naruzhnaya nadbavka (uteplenie tortsov, slozhnost)"
+    },
+    {
+      "num": "1.1.2.3",
+      "name": "Gazobeton D500 150mm - MOP (1 et)",
+      "mat_type": "Gazobeton D500",
+      "unit": "m2",
+      "volume": 19.81,
+      "price_per_unit": 2549,
+      "price_total": 50496,
+      "breakdown": {
+        "material_blocks": 853,
+        "material_glue": 70,
+        "reinforcement": 86,
+        "labor": 1250,
+        "misc": 80,
+        "gc_markup": 210
+      },
+      "confidence": "GREEN",
+      "method": "0.155 m3 x 5500 + klei + setka + sub 1250 + GP"
+    },
+    {
+      "num": "1.1.2.4",
+      "name": "Gazobeton D500 100mm - MOP/UK (1 et)",
+      "mat_type": "Gazobeton D500",
+      "unit": "m2",
+      "volume": 87.71,
+      "price_per_unit": 2019,
+      "price_total": 177086,
+      "breakdown": {
+        "material_blocks": 567,
+        "material_glue": 60,
+        "reinforcement": 48,
+        "labor": 1100,
+        "misc": 70,
+        "gc_markup": 174
+      },
+      "confidence": "GREEN",
+      "method": "0.103 m3 x 5500 + klei + setka min + sub 1100 + GP"
+    },
+    {
+      "num": "1.1.2.5",
+      "name": "Gazobeton D600 250mm EI45 K0 - DSh K2 mezhdu sekts. 4-5 (1 et)",
+      "mat_type": "Gazobeton D600 (EI45 standart dlya D600 250mm)",
+      "unit": "m2",
+      "volume": 12.5225,
+      "price_per_unit": 4584,
+      "price_total": 57371,
+      "breakdown": {
+        "material_blocks": 1677,
+        "material_glue": 90,
+        "reinforcement": 178,
+        "labor": 2040,
+        "misc_deformation_joint": 150,
+        "misc_lifting": 80,
+        "gc_markup": 369
+      },
+      "confidence": "YELLOW",
+      "method": "D600 6500 rub/m3 x 0.258 m3 + malyi obem x1.2 + deform shov + GP. EI45 = standart, net nadbavki."
+    },
+    {
+      "num": "1.1.3.1",
+      "name": "Betonnyi kamen KSTs KSR-PR-39-100-F50-2200 190mm (mezhkvartirnye steny)",
+      "mat_type": "KSTs polnotelyi 2200 kg/m3 M100",
+      "unit": "m2",
+      "volume": 2311.21,
+      "price_per_unit": 4179,
+      "price_total": 9658146,
+      "breakdown": {
+        "material_blocks": 1161,
+        "material_mortar": 168,
+        "reinforcement": 112,
+        "labor": 2200,
+        "misc_lifting": 120,
+        "misc_other": 60,
+        "gc_markup": 358
+      },
+      "confidence": "GREEN",
+      "method": "Polnotelyi 90 rub/sht x 12.9 sht/m2 + CPR + setka + sub 2200 (tyazh blok 31 kg!) + GP. Entsiklopediya: 3200-5000, raschet 4179 = seredina."
+    },
+    {
+      "num": "1.1.3.2",
+      "name": "Gazobeton D500 100mm - zashivka shakht (2 et i vyshe)",
+      "mat_type": "Gazobeton D500",
+      "unit": "m2",
+      "volume": 602.28,
+      "price_per_unit": 2445,
+      "price_total": 1472575,
+      "breakdown": {
+        "material_blocks": 567,
+        "material_glue": 60,
+        "reinforcement": 48,
+        "labor": 1430,
+        "misc": 120,
+        "gc_markup": 220
+      },
+      "confidence": "YELLOW",
+      "method": "Kak GSB 100mm + nadbavka shakht x1.30 na rabotu + germetizatsiya. Konflikt PD/VOR!"
+    },
+    {
+      "num": "1.1.3.5",
+      "name": "Gazobeton D500 150mm - MOP (2 et i vyshe)",
+      "mat_type": "Gazobeton D500",
+      "unit": "m2",
+      "volume": 117.84,
+      "price_per_unit": 2650,
+      "price_total": 312276,
+      "breakdown": {
+        "material_blocks": 853,
+        "material_glue": 70,
+        "reinforcement": 86,
+        "labor": 1310,
+        "misc": 110,
+        "gc_markup": 221
+      },
+      "confidence": "GREEN",
+      "method": "Kak poz.5 + vysotnaya nadbavka (podiem na etazhi)"
+    },
+    {
+      "num": "1.1.3.6",
+      "name": "Gazobeton D500 200mm - naruzhnye steny K1 (2 et i vyshe)",
+      "mat_type": "Gazobeton D500",
+      "unit": "m2",
+      "volume": 633.25,
+      "price_per_unit": 3537,
+      "price_total": 2239407,
+      "breakdown": {
+        "material_blocks": 1133,
+        "material_glue": 80,
+        "reinforcement": 135,
+        "labor": 1630,
+        "misc_thermal": 120,
+        "misc_other": 150,
+        "gc_markup": 289
+      },
+      "confidence": "GREEN",
+      "method": "Kak poz.4 + vysotnaya nadbavka"
+    },
+    {
+      "num": "1.1.15",
+      "name": "Shakhty (Gazobeton 200mm)",
+      "mat_type": "Gazobeton D500 (shakhty)",
+      "unit": "m2",
+      "volume": 123.82,
+      "price_per_unit": 3779,
+      "price_total": 467872,
+      "breakdown": {
+        "material_blocks": 1133,
+        "material_glue": 80,
+        "reinforcement": 135,
+        "labor": 1885,
+        "misc": 225,
+        "gc_markup": 321
+      },
+      "confidence": "YELLOW",
+      "method": "GSB 200mm baza + shakht x1.30 rabota + germetizatsiya. Konflikt PD/VOR!"
+    }
+  ],
+  "summary": {
+    "total_positions": 12,
+    "total_volume_m2": 4963.05,
+    "total_price_rub": 17973268,
+    "weighted_avg_price": 3621,
+    "min_price": 2019,
+    "max_price": 4584,
+    "key_position": "1.1.3.1 KSTs 190mm (54% byudzheta, 9.66 mln rub)",
+    "cost_structure": {
+      "materials_pct": 37,
+      "labor_pct": 50,
+      "misc_pct": 4,
+      "gc_markup_pct": 9
+    },
+    "uncertainty_range_pct": 15,
+    "estimated_total_range": [
+      15277277,
+      20669258
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+=== Debug: ГСБ 200мм candidates ===
+
+sim=0.724 fp=53122.58686000002 unit=куб.м work_price=11872.0 work_unit=м3
+  name: Кладка внутренних стен из газобетонных блоков Ytong (или аналог) на клею плотнос
+  sr: mat= rt=суб-раб unit=м3 price=11872.0 coeff=
+  sr: mat=основ rt=суб-мат unit=м3 price=6300.0 coeff=1.1
+  sr: mat=вспом rt=суб-мат unit=шт price=1.4 coeff=3.15
+
+sim=0.723 fp=53131.10894000002 unit=куб.м work_price=11872.0 work_unit=м3
+  name: Кладка внутренних стен из газобетонных блоков Ytong (или аналог) на клею плотнос
+  sr: mat= rt=суб-раб unit=м3 price=11872.0 coeff=
+  sr: mat=основ rt=суб-мат unit=м3 price=6300.0 coeff=1.1
+  sr: mat=вспом rt=суб-мат unit=шт price=1.4 coeff=3.15
+
+sim=0.720 fp=53143.283340000016 unit=куб.м work_price=11872.0 work_unit=м3
+  name: Кладка внутренних стен из газобетонных блоков Ytong (или аналог) на клею плотнос
+  sr: mat= rt=суб-раб unit=м3 price=11872.0 coeff=
+  sr: mat=основ rt=суб-мат unit=м3 price=6300.0 coeff=1.1
+  sr: mat=вспом rt=суб-мат unit=шт price=1.4 coeff=3.15
+
+sim=0.716 fp=242195.57130000004 unit=куб.м work_price=2424.0 work_unit=м2
+  name: Кладка внутренних стен из газобетонных блоков Ytong (или аналог) на клею плотнос
+  sr: mat= rt=суб-раб unit=м2 price=2424.0 coeff=
+  sr: mat=основ rt=суб-мат unit=м3 price=6300.0 coeff=0.11
+  sr: mat=вспом rt=суб-мат unit=шт price=1.4 coeff=0.7
+
+sim=0.712 fp=53131.10894000002 unit=куб.м work_price=11872.0 work_unit=м3
+  name: Кладка наружных стен из газобетонных блоков Ytong (или аналог) на клею плотность
+  sr: mat= rt=суб-раб unit=м3 price=11872.0 coeff=
+  sr: mat=основ rt=суб-мат unit=м3 price=6300.0 coeff=1.1
+  sr: mat=вспом rt=суб-мат unit=шт price=1.4 coeff=3.15
+
+sim=0.711 fp=53122.58686000002 unit=куб.м work_price=11872.0 work_unit=м3
+  name: Кладка наружных стен из газобетонных блоков Ytong (или аналог) на клею плотность
+  sr: mat= rt=суб-раб unit=м3 price=11872.0 coeff=
+  sr: mat=основ rt=суб-мат unit=м3 price=6300.0 coeff=1.1
+  sr: mat=вспом rt=суб-мат unit=шт price=1.4 coeff=3.15
+
+sim=0.707 fp=53143.283340000016 unit=куб.м work_price=11872.0 work_unit=м3
+  name: Кладка наружных стен из газобетонных блоков Ytong (или аналог) на клею плотность
+  sr: mat= rt=суб-раб unit=м3 price=11872.0 coeff=
+  sr: mat=основ rt=суб-мат unit=м3 price=6300.0 coeff=1.1
+  sr: mat=вспом rt=суб-мат unit=шт price=1.4 coeff=3.15
+
+sim=0.703 fp=235970.22390000004 unit=куб.м work_price=2424.0 work_unit=м2
+  name: Кладка наружных стен из газобетонных блоков Ytong (или аналог) на клею плотность
+  sr: mat= rt=суб-раб unit=м2 price=2424.0 coeff=
+  sr: mat=основ rt=суб-мат unit=м3 price=6300.0 coeff=0.11
+  sr: mat=вспом rt=суб-мат unit=шт price=1.4 coeff=0.7
+
+sim=0.649 fp=235948.43400000004 unit=куб.м work_price=2424.0 work_unit=м2
+  name: Стена внутренняя из газосиликатного блока - 100 мм
+  sr: mat= rt=суб-раб unit=м2 price=2424.0 coeff=
+  sr: mat=основ rt=суб-мат unit=м3 price=6300.0 coeff=0.11
+  sr: mat=вспом rt=суб-мат unit=шт price=1.4 coeff=0.7
+
+sim=0.606 fp=239838.10990000004 unit=куб.м work_price=4848.0 work_unit=м2
+  name: Стена внутренняя из полнотелого керамического кирпича 250х120х65/1НФ/150/2,0/50/
+  sr: mat= rt=суб-раб unit=м2 price=4848.0 coeff=
+  sr: mat=основ rt=суб-мат unit=шт. price=35.0 coeff=55
+  sr: mat=вспом rt=суб-мат unit=шт. price=1.4 coeff=2.28
+
+sim=0.594 fp=54915.734540000005 unit=куб.м work_price=17402.0 work_unit=м3
+  name: Стена внутренняя из керамзитобетонных блоков - 190 мм
+  sr: mat= rt=суб-раб unit=м3 price=17402.0 coeff=
+  sr: mat=основ rt=суб-мат unit=шт price=110.0 coeff=78.7
+  sr: mat=вспом rt=суб-мат unit=шт price=1.4 coeff=3.15
+
+sim=0.587 fp=242240.73450000005 unit=куб.м work_price=2424.0 work_unit=м2
+  name: Стена внутренняя из керамзитобетонных блоков - 80 мм
+  sr: mat= rt=суб-раб unit=м2 price=2424.0 coeff=
+  sr: mat=основ rt=суб-мат unit=шт price=48.9 coeff=14.85
+  sr: mat=вспом rt=суб-мат unit=шт price=1.4 coeff=0.7
+
+sim=0.581 fp=233909.62760000004 unit=куб.м work_price=2424.0 work_unit=м2
+  name: Стена внутренняя из ПГП влагостойкого ПлГг 667х500х80
+  sr: mat= rt=суб-раб unit=м2 price=2424.0 coeff=
+  sr: mat=основ rt=суб-мат unit=м2 price=1313.3 coeff=1.1
+  sr: mat=вспом rt=суб-мат unit=шт price=1.4 coeff=1.5
+
+sim=0.572 fp=126281.3329 unit=куб.м work_price=20976.0 work_unit=м2
+  name: Стена наружная из кирпича полнотелого 250х120х65/1НФ/150/2,0/50/ГОСТ 530-2012 на
+  sr: mat= rt=суб-раб unit=м2 price=20976.0 coeff=
+  sr: mat=основ rt=суб-мат unit=шт. price=35.0 coeff=433.4
+  sr: mat=вспом rt=суб-мат unit=шт. price=1.4 coeff=9.1
+
+sim=0.569 fp=101864.4149 unit=куб.м work_price=4848.0 work_unit=м2
+  name: Стена наружная из кирпича полнотелого 250х120х65/1НФ/150/2,0/50/ГОСТ 530-2012 на
+  sr: mat= rt=суб-раб unit=м2 price=4848.0 coeff=
+  sr: mat=основ rt=суб-мат unit=шт. price=35.0 coeff=55
+  sr: mat=вспом rt=суб-мат unit=шт. price=1.4 coeff=2.28
+
+sim=0.535 fp=18096.0 unit=шт. work_price=3300.0 work_unit=шт
+  name: Клапан противопожарный НЗ  500х500
+  sr: mat= rt=суб-раб unit=шт price=3300.0 coeff=1
+  sr: mat=основ rt=мат unit=шт price=14796.0 coeff=1
+
+sim=0.531 fp=1730.2304000000001 unit=м.кв work_price=843.04 work_unit=м3
+  name: Жесткий укатываемый бетон В7,5, ГОСТ 26633-2015                   h=0,12м
+  sr: mat= rt=раб unit=м3 price=843.04 coeff=1
+  sr: mat=основ rt=мат unit=м3 price=6055.0 coeff=1.02
+  sr: mat=вспом rt=мат unit=м3 price=21000.0 coeff=0.07
+
+sim=0.531 fp=17907.0 unit=шт. work_price=3300.0 work_unit=шт
+  name: Клапан противопожарный НЗ  500х450
+  sr: mat= rt=суб-раб unit=шт price=3300.0 coeff=1
+  sr: mat=основ rt=мат unit=шт price=14607.0 coeff=1
+
+sim=0.528 fp=208615.461 unit=шт work_price=60436.0 work_unit=
+  name: Лестница металлическая навесная, 5500 мм
+  sr: mat= rt=раб unit= price=60436.0 coeff=1
+  sr: mat=основ rt=мат unit=т price=62000.0 coeff=1.08
+  sr: mat=основ rt=мат unit=т price=58504.51 coeff=1.1
+
+sim=0.525 fp=1730.2304000000001 unit=м.кв work_price=843.04 work_unit=м3
+  name: Цементобетон монолитный B15 ГОСТ 26633-2012       h=0,12м
+  sr: mat= rt=раб unit=м3 price=843.04 coeff=1
+  sr: mat=основ rt=мат unit=м3 price=6055.0 coeff=1.02
+  sr: mat=вспом rt=мат unit=м3 price=21000.0 coeff=0.07
+
+sim=0.525 fp=1730.2304000000001 unit=м.кв work_price=843.04 work_unit=м3
+  name: Цементобетон монолитный B15 ГОСТ 26633-2012       h=0,12м
+  sr: mat= rt=раб unit=м3 price=843.04 coeff=1
+  sr: mat=основ rt=мат unit=м3 price=6055.0 coeff=1.02
+  sr: mat=вспом rt=мат unit=м3 price=21000.0 coeff=0.07
+
+sim=0.525 fp=1730.2304000000001 unit=м.кв work_price=843.04 work_unit=м3
+  name: Цементобетон монолитный B15 ГОСТ 26633-2012       h=0,12м
+  sr: mat= rt=раб unit=м3 price=843.04 coeff=1
+  sr: mat=основ rt=мат unit=м3 price=6055.0 coeff=1.02
+  sr: mat=вспом rt=мат unit=м3 price=21000.0 coeff=0.07
+
+sim=0.525 fp=1879.0800000000004 unit=кв.м work_price=2000.0 work_unit=м3
+  name: Керамзитобетон D800 -350 мм.
+  sr: mat= rt=раб unit=м3 price=2000.0 coeff=
+  sr: mat=основ rt=мат unit=м3 price=7180.0 coeff=1.03
+
+sim=0.524 fp=16413.0 unit=шт. work_price=3300.0 work_unit=шт
+  name: Клапан противопожарный НЗ  500х250
+  sr: mat= rt=суб-раб unit=шт price=3300.0 coeff=1
+  sr: mat=основ rt=мат unit=шт price=13113.0 coeff=1
+
+sim=0.520 fp=1730.2304000000001 unit=м.кв work_price=843.04 work_unit=м3
+  name: Цементобетон монолитный B15ГОСТ26633-2012   h=0,15 м
+  sr: mat= rt=раб unit=м3 price=843.04 coeff=1
+  sr: mat=основ rt=мат unit=м3 price=6055.0 coeff=1.02
+  sr: mat=вспом rt=мат unit=м3 price=21000.0 coeff=0.07
+
+sim=0.520 fp=1730.2304000000001 unit=м.кв work_price=843.04 work_unit=м3
+  name: Цементобетон монолитный B15ГОСТ26633-2012   h=0,15 м
+  sr: mat= rt=раб unit=м3 price=843.04 coeff=1
+  sr: mat=основ rt=мат unit=м3 price=6055.0 coeff=1.02
+  sr: mat=вспом rt=мат unit=м3 price=21000.0 coeff=0.07
+
+sim=0.520 fp=1730.2304000000001 unit=м.кв work_price=843.04 work_unit=м3
+  name: Цементобетон монолитный B15ГОСТ26633-2012   h=0,15 м
+  sr: mat= rt=раб unit=м3 price=843.04 coeff=1
+  sr: mat=основ rt=мат unit=м3 price=6055.0 coeff=1.02
+  sr: mat=вспом rt=мат unit=м3 price=21000.0 coeff=0.07
+
+sim=0.519 fp=145968.33000000002 unit=шт work_price=127500.0 work_unit=шт
+  name: Дверной блок внутренний металлический огнестойкий однопольный остеклённый на лес
+  sr: mat=основ rt=суб-мат unit=шт price=127500.0 coeff=1
+  sr: mat=вспом rt=мат unit=шт price=375.0 coeff=1
+  sr: mat=вспом rt=мат unit=шт price=7.65 coeff=10
+
+sim=0.519 fp=1730.2304000000001 unit=м.кв work_price=843.04 work_unit=м3
+  name: Жесткий укатываемый бетон B7,5  ГОСТ 26633-2015  h=0,15м
+  sr: mat= rt=раб unit=м3 price=843.04 coeff=1
+  sr: mat=основ rt=мат unit=м3 price=6055.0 coeff=1.02
+  sr: mat=вспом rt=мат unit=м3 price=21000.0 coeff=0.07
+
+sim=0.518 fp=None unit=м.кв work_price=None work_unit=м3
+  name: Жёсткий укатываемый бетон В 7.5 Bbtb 1.2(Pu15),F50 W2 (ГОСТ 26633-2012)   h=0,21
+  sr: mat= rt=раб unit=м3 price=None coeff=1

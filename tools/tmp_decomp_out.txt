@@ -1,0 +1,8 @@
+﻿python : C:\Python314\python.exe: can't open file 'C:\\Users\\kuklev.d.s\\clawd\\tools\\tmp_run_decomposer.py': [Errno 
+2] No such file or directory
+строка:1 знак:1
++ python "C:\Users\kuklev.d.s\clawd\tools\tmp_run_decomposer.py" 2>&1 | ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Python314\py...le or directory:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

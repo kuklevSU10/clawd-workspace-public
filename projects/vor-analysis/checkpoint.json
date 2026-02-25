@@ -1,0 +1,41 @@
+{
+  "task": "vor-analysis",
+  "status": "waiting_for_files",
+  "lastUpdate": "2026-02-16T17:00:00+03:00",
+  "approach": "excel_to_sqlite",
+  "note": "Переход с Google Sheets на локальные Excel файлы. Ожидаю файлы от Господина.",
+  "files_expected": {
+    "vor1": {
+      "name": "ВОР расцененный (часть 1)",
+      "format": "xlsx",
+      "received": false
+    },
+    "vor2": {
+      "name": "ВОР расцененный (часть 2)",
+      "format": "xlsx",
+      "received": false
+    },
+    "vor_empty": {
+      "name": "Пустой ВОР (тренировочный)",
+      "format": "xlsx",
+      "received": false
+    }
+  },
+  "tools_ready": {
+    "excel_to_sqlite": true,
+    "dependencies_installed": true,
+    "data_folder": "created"
+  },
+  "progress": {
+    "step": 0,
+    "steps": [
+      "Получить Excel файлы от Господина",
+      "Импортировать в SQLite",
+      "Изучить структуру через SQL запросы",
+      "Проанализировать формулы и накрутки",
+      "Выявить паттерны наименований",
+      "Создать SKILL.md",
+      "Протестировать заполнение тренировочного ВОР"
+    ]
+  }
+}

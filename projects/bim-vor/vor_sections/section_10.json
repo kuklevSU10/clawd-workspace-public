@@ -1,0 +1,36 @@
+{
+  "section_id": "10",
+  "section_name": "Устройство дорог и площадок",
+  "positions": [
+    {
+      "row_index": 38,
+      "name": "Устройство дорог и площадок из плит 2П-30.18",
+      "unit": "м2",
+      "qty_client": 1518,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 39,
+      "name": "Устройство площадки под складирование материалов из плит 2П-30.18",
+      "unit": "м2",
+      "qty_client": 354.1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 40,
+      "name": "Устройство дорог и площадок из плит 2П-30.18 из плит 2П-30.18",
+      "unit": "м2",
+      "qty_client": 675.6,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    }
+  ]
+}

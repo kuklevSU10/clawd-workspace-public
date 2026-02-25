@@ -1,0 +1,26 @@
+{
+  "section_id": "23",
+  "section_name": "Устройство фундаментной ж/б плиты",
+  "positions": [
+    {
+      "row_index": 86,
+      "name": "Бетонирование фундаментной ж/б плиты из бетона B25 W6 F150",
+      "unit": "м3",
+      "qty_client": 1002,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 87,
+      "name": "Армирование фундаментной ж/б плиты",
+      "unit": "тн",
+      "qty_client": 164.1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "section_id": "54",
+  "section_name": "Устройство монолитных ж/б вертикальных конструкций надземной части (в т.ч. парапетов)",
+  "positions": [
+    {
+      "row_index": 214,
+      "name": "Бетонирование монолитных ж/б колонн надземной части 400х400 из бетона В30 W4 F75",
+      "unit": "м3",
+      "qty_client": 183.55,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 215,
+      "name": "Армирование монолитных ж/б колонн надземной части 400х400",
+      "unit": "тн",
+      "qty_client": 47.91,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 216,
+      "name": "Бетонирование монолитных ж/б стен надземной части толщ. 200 мм из бетона В30 W4 F75",
+      "unit": "м3",
+      "qty_client": 594,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 217,
+      "name": "Армирование монолитных ж/б стен надземной части толщ. 200 мм",
+      "unit": "тн",
+      "qty_client": 103.36,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

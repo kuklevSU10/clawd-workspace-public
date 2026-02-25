@@ -1,0 +1,1 @@
+V ZhK Muza (Mangaeya), poziciya 1.1.15: Шахты  (Газобетон 200) (material: ГСБ, tolshchina: 0mm, ob'em: 123.82 m2, surcharges: ['шахты']). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD? Уточни: тип шахт (вентиляционные или лифтовые?), особые требования к кладке.

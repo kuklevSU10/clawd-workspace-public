@@ -1,0 +1,13 @@
+Unique mat_type values:
+  'вспом'
+  'основ'
+
+Brick record: Стена внутренняя из полнотелого керамического кирпича 250х12
+  mat_type='' price=4848.0 coeff= unit=м2
+  mat_type='основ' price=35.0 coeff=55 unit=шт.
+  mat_type='вспом' price=1.4 coeff=2.28 unit=шт.
+  mat_type='вспом' price=17.8 coeff=0.18 unit=м
+  mat_type='вспом' price=334.0 coeff=0.042 unit=м2
+  mat_type='вспом' price=5.1 coeff=49.2 unit=кг
+  mat_type='вспом' price=70.29 coeff=0.37 unit=м2
+  mat_type='' price=None coeff= unit=м

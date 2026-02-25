@@ -1,0 +1,26 @@
+{
+  "section_id": "41",
+  "section_name": "Устройство монолитных ж/б вертикальных конструкций выходов из подвала (стены, парапет толщ. 200 мм.)",
+  "positions": [
+    {
+      "row_index": 156,
+      "name": "Бетонирование стен выходов из подвала  из бетона В25 W6 F150",
+      "unit": "м3",
+      "qty_client": 29.41,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 157,
+      "name": "Армирование стен выходов из подвала",
+      "unit": "тн",
+      "qty_client": 1.42,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

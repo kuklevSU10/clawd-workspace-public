@@ -1,0 +1,16 @@
+{
+  "section_id": "02",
+  "section_name": "Временные сооружения",
+  "positions": [
+    {
+      "row_index": 10,
+      "name": "Устройство временной защитной металлической рампы",
+      "unit": "компл",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

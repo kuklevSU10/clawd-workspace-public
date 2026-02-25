@@ -1,0 +1,26 @@
+{
+  "section_id": "14",
+  "section_name": "Устройство ограждения котлована. Погружение шпунтового ограждения из труб",
+  "positions": [
+    {
+      "row_index": 58,
+      "name": "Лидерное бурение скажин для шпунта и свай",
+      "unit": "мп",
+      "qty_client": 133.20000000000002,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 59,
+      "name": "Погружение труб ∅219х8, L=7400мм, (18 23 шт)",
+      "unit": "тн",
+      "qty_client": 6.29,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

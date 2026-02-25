@@ -1,0 +1,96 @@
+[
+  {
+    "tool": "bim_catalog",
+    "status": "PASS",
+    "detail": "77 wall types returned",
+    "data_quality": "77/77 named (100.0%)"
+  },
+  {
+    "tool": "bim_inspect",
+    "status": "FAIL",
+    "detail": "No instances in type 'Гидроизоляция на стенах'"
+  },
+  {
+    "tool": "bim_search",
+    "status": "FAIL",
+    "detail": "isError=True: Error executing tool bim_search: 2 validation errors for bim_searchArguments\ncategory\n  Field required [type=missing, input_value={'query': 'wall'}, input_type=dict]\n    For further information visit "
+  },
+  {
+    "tool": "bim_query",
+    "status": "FAIL",
+    "detail": "isError=True: Error executing tool bim_query: 1 validation error for bim_queryArguments\nquery\n  Field required [type=missing, input_value={'category': 'Walls', 'fi..., 'type_name', 'level']}, input_type=dict]\n    F"
+  },
+  {
+    "tool": "bim_summary",
+    "status": "PASS",
+    "detail": "Summary OK: total=0, unrecognized=0 (0%)",
+    "data_quality": "total=0, unrecognized=0 (0%)"
+  },
+  {
+    "tool": "bim_volumes",
+    "status": "PASS",
+    "detail": "Volume data with positive values"
+  },
+  {
+    "tool": "bim_audit",
+    "status": "PASS",
+    "detail": "Audit returned: keys=['issues', 'summary']"
+  },
+  {
+    "tool": "bim_report",
+    "status": "PASS",
+    "detail": "Report generated, type=str"
+  },
+  {
+    "tool": "bim_vor_generate",
+    "status": "PASS",
+    "detail": "8 positions, 8/8 positions with volume>0",
+    "data_quality": "8/8 positions with volume>0"
+  },
+  {
+    "tool": "vor_vs_bim",
+    "status": "PASS",
+    "detail": "Comparison done: 0/4 matched",
+    "data_quality": "0/4 matched"
+  },
+  {
+    "tool": "bim_links",
+    "status": "FAIL",
+    "detail": "isError=True: Unknown tool: bim_links"
+  },
+  {
+    "tool": "list_linked_files",
+    "status": "PASS",
+    "detail": "Linked files: {'total': 4, 'loaded': 0, 'unloaded': 4, 'links': [{'loaded': False, 'name': 'ФХ_ADMK_S1.1-1.2_RD_KR_R22_очищено.rvt : 2 : позиция <Не общедоступное>', 'path': '', 'element_count': 0}, {'loaded': Fals"
+  },
+  {
+    "tool": "bim_catalog_linked",
+    "status": "FAIL",
+    "detail": "isError=True: Error executing tool bim_catalog_linked: 1 validation error for bim_catalog_linkedArguments\nlink_title\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visi"
+  },
+  {
+    "tool": "bim_export_excel",
+    "status": "FAIL",
+    "detail": "isError=True: Error executing tool bim_export_excel: 1 validation error for bim_export_excelArguments\ndata\n  Field required [type=missing, input_value={'categories': ['Walls']}, input_type=dict]\n    For further inf"
+  },
+  {
+    "tool": "execute_revit_code",
+    "status": "WARN",
+    "detail": "Could not parse wall count from: Code executed successfully (no output)"
+  },
+  {
+    "tool": "color_splash",
+    "status": "PENDING_RELOAD",
+    "detail": "Returned (needs reload to verify fix): === ERROR DETAILS ===\nStatus: error\nError: Unknown error occurred\n\n=== ADDITIONAL RESPONSE DATA ===\nmessage: Category 'Walls' not found"
+  },
+  {
+    "tool": "clear_colors",
+    "status": "PENDING_RELOAD",
+    "detail": "Returned (needs reload to verify fix): === ERROR DETAILS ===\nStatus: error\nError: Unknown error occurred\n\n=== ADDITIONAL RESPONSE DATA ===\nmessage: Category 'Walls' not found"
+  },
+  {
+    "tool": "list_category_parameters",
+    "status": "PENDING_RELOAD",
+    "detail": "Returned (needs reload to verify fix): === ERROR DETAILS ===\nStatus: error\nError: Unknown error occurred\n\n=== ADDITIONAL RESPONSE DATA ===\nmessage: Category 'Walls' not found"
+  }
+]

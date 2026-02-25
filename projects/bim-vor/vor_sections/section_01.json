@@ -1,0 +1,16 @@
+{
+  "section_id": "01",
+  "section_name": "Планировка территории",
+  "positions": [
+    {
+      "row_index": 8,
+      "name": "Механизированная планировка территории",
+      "unit": "м2",
+      "qty_client": 6864,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    }
+  ]
+}

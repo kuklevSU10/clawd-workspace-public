@@ -1,0 +1,56 @@
+{
+  "section_id": "42",
+  "section_name": "Плита покрытия",
+  "positions": [
+    {
+      "row_index": 159,
+      "name": "Бетонирование плиты покрытия из бетона B25 W6 F150",
+      "unit": "м3",
+      "qty_client": 0.57,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 160,
+      "name": "Армирование плиты покрытия",
+      "unit": "тн",
+      "qty_client": 0.09,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 161,
+      "name": "Устройство битумного праймера 0,25кг/м2",
+      "unit": "м2",
+      "qty_client": 3.7,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 162,
+      "name": "Устройство оклеечной гидроизоляции \"Техноэласт Фундамент\", 2 слоя",
+      "unit": "м2",
+      "qty_client": 3.7,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 163,
+      "name": "Защитная стяжка из ц/п раствора М45, б=40мм",
+      "unit": "м2",
+      "qty_client": 3.7,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    }
+  ]
+}

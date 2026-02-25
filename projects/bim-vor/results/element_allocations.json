@@ -1,0 +1,874 @@
+{
+  "version": "1.0",
+  "description": "Element Allocation Registry - prevents double counting",
+  "allocations": {
+    "554263": {
+      "section": "33",
+      "row": 121,
+      "type": "OST_Floors",
+      "vol_m3": 324.098
+    },
+    "462968": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "463084": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "463243": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "463344": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "463463": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "463534": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "463665": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "463822": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "463957": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "464044": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "464109": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "464260": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "464308": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "464408": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "464501": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "464614": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "464719": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "464854": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "464953": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "465034": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "465161": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "465318": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "465411": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "465492": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "465635": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "465728": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "465841": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "465966": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "466071": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "466134": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "466207": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "466304": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "466393": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "466498": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "466705": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "466858": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "478008": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "478054": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "478121": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "478174": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "478221": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "478276": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "478461": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "478560": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "478629": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "492393": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "492449": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "492505": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "492581": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "492667": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "492834": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "492959": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "493070": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "493125": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "493192": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "493263": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "493422": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "493487": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "493671": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "493734": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "493879": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "493888": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "498129": {
+      "section": "32",
+      "row": 112,
+      "type": "OST_StructuralColumns",
+      "vol_m3": 0.675
+    },
+    "479191": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "479303": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "479371": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "479462": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "479638": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "479684": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "479772": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "479899": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "480010": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "480081": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "480157": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "480257": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "480429": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "480473": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "480541": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "480583": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "480694": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "480768": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "480982": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "481028": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "481127": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "481335": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "481483": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "481571": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "481684": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "481763": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "481859": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "481898": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "482106": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "482214": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "482289": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "482324": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "482394": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "482418": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "482458": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "482526": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "482628": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "482741": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "482854": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "482941": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "483013": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "483220": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "483338": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "483376": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "483477": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "483585": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "483632": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "483696": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "483762": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "485147": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "485334": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "485672": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "485962": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "498197": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "498243": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "498296": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "498332": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "624031": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    },
+    "624288": {
+      "section": "32",
+      "row": 116,
+      "type": "OST_Walls_200",
+      "vol_m3": 1.977
+    }
+  },
+  "by_section": {
+    "23": [],
+    "32": [
+      462968,
+      463084,
+      463243,
+      463344,
+      463463,
+      463534,
+      463665,
+      463822,
+      463957,
+      464044,
+      464109,
+      464260,
+      464308,
+      464408,
+      464501,
+      464614,
+      464719,
+      464854,
+      464953,
+      465034,
+      465161,
+      465318,
+      465411,
+      465492,
+      465635,
+      465728,
+      465841,
+      465966,
+      466071,
+      466134,
+      466207,
+      466304,
+      466393,
+      466498,
+      466705,
+      466858,
+      478008,
+      478054,
+      478121,
+      478174,
+      478221,
+      478276,
+      478461,
+      478560,
+      478629,
+      492393,
+      492449,
+      492505,
+      492581,
+      492667,
+      492834,
+      492959,
+      493070,
+      493125,
+      493192,
+      493263,
+      493422,
+      493487,
+      493671,
+      493734,
+      493879,
+      493888,
+      498129,
+      479191,
+      479303,
+      479371,
+      479462,
+      479638,
+      479684,
+      479772,
+      479899,
+      480010,
+      480081,
+      480157,
+      480257,
+      480429,
+      480473,
+      480541,
+      480583,
+      480694,
+      480768,
+      480982,
+      481028,
+      481127,
+      481335,
+      481483,
+      481571,
+      481684,
+      481763,
+      481859,
+      481898,
+      482106,
+      482214,
+      482289,
+      482324,
+      482394,
+      482418,
+      482458,
+      482526,
+      482628,
+      482741,
+      482854,
+      482941,
+      483013,
+      483220,
+      483338,
+      483376,
+      483477,
+      483585,
+      483632,
+      483696,
+      483762,
+      485147,
+      485334,
+      485672,
+      485962,
+      498197,
+      498243,
+      498296,
+      498332,
+      624031,
+      624288
+    ],
+    "33": [
+      554263
+    ]
+  }
+}

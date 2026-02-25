@@ -1,0 +1,36 @@
+{
+  "section_id": "51",
+  "section_name": "Устройство вертикальной гидроизоляции ж/б вертикальных конструкций воздухозаборных шахт, каналов и световых приямков",
+  "positions": [
+    {
+      "row_index": 199,
+      "name": "Устройство битумного праймера фундаментной ж/б плиты, 0,25кг/м2",
+      "unit": "м2",
+      "qty_client": 103,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 200,
+      "name": "Устройство оклеечной гидроизоляции фундаментной ж/б плиты \"Техноэласт Фундамент\" , 2 слоя",
+      "unit": "м2",
+      "qty_client": 103,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 201,
+      "name": "Устройство мембраны фундаментной ж/б плиты \"PLANTER\"",
+      "unit": "м2",
+      "qty_client": 103,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

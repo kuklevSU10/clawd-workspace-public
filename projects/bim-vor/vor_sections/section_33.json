@@ -1,0 +1,26 @@
+{
+  "section_id": "33",
+  "section_name": "Плита перекрытия над подвалом, толщиной 230мм",
+  "positions": [
+    {
+      "row_index": 121,
+      "name": "Бетонирование плиты перекрытия над подвалом из бетона В25 W6 F150",
+      "unit": "м3",
+      "qty_client": 386,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 122,
+      "name": "Армирование плиты перекрытия над подвалом",
+      "unit": "тн",
+      "qty_client": 61.26,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

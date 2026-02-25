@@ -1,0 +1,26 @@
+{
+  "section_id": "49",
+  "section_name": "Плиты покрытия воздухозаборных каналов, толщиной 200мм",
+  "positions": [
+    {
+      "row_index": 191,
+      "name": "Бетонирование плиты покрытия воздухозаборных каналов из бетона В25 W6 F150",
+      "unit": "м3",
+      "qty_client": 0.9,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 192,
+      "name": "Армирование плиты покрытия воздухозаборных каналов",
+      "unit": "тн",
+      "qty_client": 0.14,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+FOUND: Стена внутренняя из газосиликатного блока - 100 мм
+unit: куб.м
+  sr[0]: mat='' rt=суб-раб unit=м2 price=2424.0 coeff=0 contrib=0.00
+  sr[1]: mat='основ' rt=суб-мат unit=м3 price=6300.0 coeff=0.11 contrib=693.00
+  sr[2]: mat='вспом' rt=суб-мат unit=шт price=1.4 coeff=0.7 contrib=0.98
+  sr[3]: mat='вспом' rt=суб-мат unit=кг price=9.5 coeff=4.2 contrib=39.90
+  sr[4]: mat='вспом' rt=суб-мат unit=м price=17.8 coeff=0.11 contrib=1.96
+  sr[5]: mat='вспом' rt=суб-мат unit=м2 price=70.29 coeff=0.16 contrib=11.25
+  sr[6]: mat='вспом' rt=суб-мат unit=м2 price=334.0 coeff=0.032 contrib=10.69
+  sr[7]: mat='вспом' rt=суб-мат unit=кг price=5.1 coeff=1.18 contrib=6.02
+  sr[8]: mat='вспом' rt=суб-мат unit=кг price=98.8 coeff=0.005 contrib=0.49
+  sr[9]: mat='' rt=раб unit=м price=0 coeff=0 contrib=0.00
+  sr[10]: mat='вспом' rt=суб-мат unit=м3 price=7609.0 coeff=0.005 contrib=38.05
+  sr[11]: mat='вспом' rt=суб-мат unit=кг price=5240.0 coeff=1.02 contrib=5344.80
+  sr[12]: mat='вспом' rt=суб-мат unit=м3 price=7609.0 coeff=0.002 contrib=15.22
+  sr[13]: mat='' rt=раб unit=тн price=0 coeff=0 contrib=0.00
+  sr[14]: mat='вспом' rt=суб-мат unit=шт. price=63.5 coeff=2.1 contrib=133.35
+  sr[15]: mat='вспом' rt=суб-мат unit=л price=97.69 coeff=0.07 contrib=6.84
+  sr[16]: mat='вспом' rt=суб-мат unit=кг price=113.0 coeff=0.52 contrib=58.76
+  sr[17]: mat='основ' rt=суб-мат unit=тн price=75500.0 coeff=1.08 contrib=81540.00
+  sr[18]: mat='вспом' rt=суб-мат unit=кг price=102.0 coeff=0.21 contrib=21.42
+  sr[19]: mat='' rt=суб-раб unit=т price=2342.0 coeff=0 contrib=0.00
+  sr[20]: mat='основ' rt=суб-мат unit=т price=69390.0 coeff=1.08 contrib=74941.20
+  sr[21]: mat='основ' rt=суб-мат unit=т price=64500.0 coeff=1.08 contrib=69660.00
+  sr[22]: mat='вспом' rt=суб-мат unit=кг price=290.0 coeff=3.15 contrib=913.50
+  sr[23]: mat='вспом' rt=суб-мат unit=кг price=113.0 coeff=0.52 contrib=58.76
+  sr[24]: mat='вспом' rt=суб-мат unit=кг price=102.0 coeff=0.21 contrib=21.42
+  sr[25]: mat='вспом' rt=суб-мат unit=л price=97.69 coeff=0.07 contrib=6.84
+SUMMARY: work=2342.0 materials=233524.43 full=235866.43
+
+
+FOUND Ytong: Кладка внутренних стен из газобетонных блоков Ytong (или аналог) на клею плотность D600 - 100 мм
+unit: куб.м
+  sr[0]: mat='' unit=м2 price=2424.0 coeff=0 contrib=0.00
+  sr[1]: mat='основ' unit=м3 price=6300.0 coeff=0.11 contrib=693.00
+  sr[2]: mat='вспом' unit=шт price=1.4 coeff=0.7 contrib=0.98
+  sr[3]: mat='вспом' unit=кг price=9.5 coeff=4.2 contrib=39.90
+  sr[4]: mat='вспом' unit=м price=17.8 coeff=0.11 contrib=1.96
+  sr[5]: mat='вспом' unit=м2 price=70.29 coeff=0.16 contrib=11.25
+  sr[6]: mat='вспом' unit=м2 price=334.0 coeff=0.032 contrib=10.69
+  sr[7]: mat='вспом' unit=кг price=5.1 coeff=1.18 contrib=6.02
+  sr[8]: mat='вспом' unit=кг price=98.8 coeff=0.005 contrib=0.49
+  sr[9]: mat='' unit=м price=0 coeff=0 contrib=0.00
+  sr[10]: mat='вспом' unit=м3 price=7609.0 coeff=0.005 contrib=38.05
+  sr[11]: mat='вспом' unit=кг price=5240.0 coeff=1.02 contrib=5344.80
+  sr[12]: mat='вспом' unit=м3 price=7609.0 coeff=0.002 contrib=15.22
+  sr[13]: mat='' unit=м2 price=2424.0 coeff=0 contrib=0.00
+  sr[14]: mat='основ' unit=м3 price=6300.0 coeff=0.12 contrib=756.00
+  sr[15]: mat='вспом' unit=шт price=1.4 coeff=0.7 contrib=0.98
+  sr[16]: mat='вспом' unit=кг price=9.5 coeff=4.2 contrib=39.90
+  sr[17]: mat='вспом' unit=м price=17.8 coeff=0.11 contrib=1.96
+  sr[18]: mat='вспом' unit=м2 price=70.29 coeff=0.47 contrib=33.04
+  sr[19]: mat='вспом' unit=м2 price=334.0 coeff=0.032 contrib=10.69
+  sr[20]: mat='вспом' unit=кг price=5.1 coeff=1.18 contrib=6.02
+  sr[21]: mat='вспом' unit=кг price=98.8 coeff=0.005 contrib=0.49
+  sr[22]: mat='' unit=м price=0 coeff=0 contrib=0.00
+  sr[23]: mat='вспом' unit=м3 price=7609.0 coeff=0.005 contrib=38.05
+  sr[24]: mat='вспом' unit=кг price=5240.0 coeff=1.02 contrib=5344.80
+  sr[25]: mat='вспом' unit=м3 price=7609.0 coeff=0.002 contrib=15.22
+  sr[26]: mat='' unit=тн price=0 coeff=0 contrib=0.00
+  sr[27]: mat='вспом' unit=шт. price=63.5 coeff=2.1 contrib=133.35
+  sr[28]: mat='вспом' unit=л price=97.69 coeff=0.07 contrib=6.84
+  sr[29]: mat='вспом' unit=кг price=113.0 coeff=0.52 contrib=58.76
+  sr[30]: mat='вспом' unit=тн price=75500.0 coeff=1.08 contrib=81540.00
+  sr[31]: mat='вспом' unit=кг price=102.0 coeff=0.21 contrib=21.42
+  sr[32]: mat='' unit=т price=2342.0 coeff=0 contrib=0.00
+  sr[33]: mat='основ' unit=т price=69390.0 coeff=1.08 contrib=74941.20
+  sr[34]: mat='основ' unit=т price=64500.0 coeff=1.08 contrib=69660.00
+  sr[35]: mat='вспом' unit=кг price=290.0 coeff=3.15 contrib=913.50
+  sr[36]: mat='вспом' unit=кг price=113.0 coeff=0.52 contrib=58.76
+  sr[37]: mat='вспом' unit=кг price=102.0 coeff=0.21 contrib=21.42
+  sr[38]: mat='вспом' unit=л price=97.69 coeff=0.07 contrib=6.84
+SUMMARY: work=2424.0/unit=м2 materials=239771.57 full_m2=242195.57
+
+
+FOUND Ytong: Кладка внутренних стен из газобетонных блоков Ytong (или аналог) на клею плотность D600 - 200 мм
+unit: куб.м
+  sr[0]: mat='' unit=м3 price=11872.0 coeff=0 contrib=0.00
+  sr[1]: mat='основ' unit=м3 price=6300.0 coeff=1.1 contrib=6930.00
+  sr[2]: mat='вспом' unit=шт price=1.4 coeff=3.15 contrib=4.41
+  sr[3]: mat='вспом' unit=кг price=9.5 coeff=42 contrib=399.00
+  sr[4]: mat='вспом' unit=м price=17.8 coeff=0.47 contrib=8.37
+  sr[5]: mat='вспом' unit=м2 price=70.29 coeff=1.63 contrib=114.57
+  sr[6]: mat='вспом' unit=м2 price=334.0 coeff=0.32 contrib=106.88
+  sr[7]: mat='вспом' unit=кг price=5.1 coeff=11.6 contrib=59.16
+  sr[8]: mat='вспом' unit=кг price=98.8 coeff=0.021 contrib=2.07
+  sr[9]: mat='' unit=м price=0 coeff=0 contrib=0.00
+  sr[10]: mat='вспом' unit=м3 price=7609.0 coeff=0.011 contrib=83.70
+  sr[11]: mat='вспом' unit=кг price=5240.0 coeff=1.02 contrib=5344.80
+  sr[12]: mat='вспом' unit=м3 price=7609.0 coeff=0.0032 contrib=24.35
+  sr[13]: mat='' unit=м3 price=11872.0 coeff=0 contrib=0.00
+  sr[14]: mat='основ' unit=м3 price=6300.0 coeff=1.1 contrib=6930.00
+  sr[15]: mat='вспом' unit=шт price=1.4 coeff=3.15 contrib=4.41
+  sr[16]: mat='вспом' unit=кг price=9.5 coeff=42 contrib=399.00
+  sr[17]: mat='вспом' unit=м price=17.8 coeff=0.47 contrib=8.37
+  sr[18]: mat='вспом' unit=м2 price=70.29 coeff=4.82 contrib=338.80
+  sr[19]: mat='вспом' unit=м2 price=334.0 coeff=0.32 contrib=106.88
+  sr[20]: mat='вспом' unit=кг price=5.1 coeff=11.6 contrib=59.16
+  sr[21]: mat='вспом' unit=кг price=98.8 coeff=0.021 contrib=2.07
+  sr[22]: mat='' unit=м price=0 coeff=0 contrib=0.00
+  sr[23]: mat='вспом' unit=м3 price=7609.0 coeff=0.011 contrib=83.70
+  sr[24]: mat='вспом' unit=кг price=5240.0 coeff=1.02 contrib=5344.80
+  sr[25]: mat='вспом' unit=м3 price=7609.0 coeff=0.0032 contrib=24.35
+  sr[26]: mat='' unit=тн price=0 coeff=0 contrib=0.00
+  sr[27]: mat='вспом' unit=шт. price=63.5 coeff=2.1 contrib=133.35
+  sr[28]: mat='вспом' unit=л price=97.69 coeff=0.07 contrib=6.84
+  sr[29]: mat='вспом' unit=кг price=113.0 coeff=0.52 contrib=58.76
+  sr[30]: mat='вспом' unit=тн price=75500.0 coeff=1.08 contrib=81540.00
+  sr[31]: mat='вспом' unit=кг price=102.0 coeff=0.21 contrib=21.42
+  sr[32]: mat='' unit=т price=4348.0 coeff=0 contrib=0.00
+  sr[33]: mat='основ' unit=т price=69390.0 coeff=1.08 contrib=74941.20
+  sr[34]: mat='основ' unit=т price=64500.0 coeff=1.08 contrib=69660.00
+  sr[35]: mat='вспом' unit=кг price=290.0 coeff=3.15 contrib=913.50
+  sr[36]: mat='вспом' unit=кг price=113.0 coeff=0.52 contrib=58.76
+  sr[37]: mat='вспом' unit=кг price=102.0 coeff=0.21 contrib=21.42
+  sr[38]: mat='вспом' unit=л price=97.69 coeff=0.07 contrib=6.84
+SUMMARY: work=11872.0/unit=м3 materials=253740.93 full_m2=265612.93
+
+
+FOUND Ytong: Кладка внутренних стен из газобетонных блоков Ytong (или аналог) на клею плотность D600 - 250 мм
+unit: куб.м
+  sr[0]: mat='' unit=м3 price=11872.0 coeff=0 contrib=0.00
+  sr[1]: mat='основ' unit=м3 price=6300.0 coeff=1.1 contrib=6930.00
+  sr[2]: mat='вспом' unit=шт price=1.4 coeff=3.15 contrib=4.41
+  sr[3]: mat='вспом' unit=кг price=9.5 coeff=42 contrib=399.00
+  sr[4]: mat='вспом' unit=м price=17.8 coeff=0.47 contrib=8.37
+  sr[5]: mat='вспом' unit=м2 price=70.29 coeff=1.63 contrib=114.57
+  sr[6]: mat='вспом' unit=м2 price=334.0 coeff=0.32 contrib=106.88
+  sr[7]: mat='вспом' unit=кг price=5.1 coeff=11.6 contrib=59.16
+  sr[8]: mat='вспом' unit=кг price=98.8 coeff=0.021 contrib=2.07
+  sr[9]: mat='' unit=м price=0 coeff=0 contrib=0.00
+  sr[10]: mat='вспом' unit=м3 price=7609.0 coeff=0.013 contrib=98.92
+  sr[11]: mat='вспом' unit=кг price=5240.0 coeff=1.02 contrib=5344.80
+  sr[12]: mat='вспом' unit=м3 price=7609.0 coeff=0.004 contrib=30.44
+  sr[13]: mat='' unit=м3 price=11872.0 coeff=0 contrib=0.00
+  sr[14]: mat='основ' unit=м3 price=6300.0 coeff=1.1 contrib=6930.00
+  sr[15]: mat='вспом' unit=шт price=1.4 coeff=3.15 contrib=4.41
+  sr[16]: mat='вспом' unit=кг price=9.5 coeff=42 contrib=399.00
+  sr[17]: mat='вспом' unit=м price=17.8 coeff=0.47 contrib=8.37
+  sr[18]: mat='вспом' unit=м2 price=70.29 coeff=4.82 contrib=338.80
+  sr[19]: mat='вспом' unit=м2 price=334.0 coeff=0.32 contrib=106.88
+  sr[20]: mat='вспом' unit=кг price=5.1 coeff=11.6 contrib=59.16
+  sr[21]: mat='вспом' unit=кг price=98.8 coeff=0.021 contrib=2.07
+  sr[22]: mat='' unit=м price=0 coeff=0 contrib=0.00
+  sr[23]: mat='вспом' unit=м3 price=7609.0 coeff=0.013 contrib=98.92
+  sr[24]: mat='вспом' unit=кг price=5240.0 coeff=1.02 contrib=5344.80
+  sr[25]: mat='вспом' unit=м3 price=7609.0 coeff=0.004 contrib=30.44
+  sr[26]: mat='' unit=тн price=0 coeff=0 contrib=0.00
+  sr[27]: mat='вспом' unit=шт. price=63.5 coeff=2.1 contrib=133.35
+  sr[28]: mat='вспом' unit=л price=97.69 coeff=0.07 contrib=6.84
+  sr[29]: mat='вспом' unit=кг price=113.0 coeff=0.52 contrib=58.76
+  sr[30]: mat='вспом' unit=тн price=75500.0 coeff=1.08 contrib=81540.00
+  sr[31]: mat='вспом' unit=кг price=102.0 coeff=0.21 contrib=21.42
+  sr[32]: mat='' unit=т price=4348.0 coeff=0 contrib=0.00
+  sr[33]: mat='основ' unit=т price=69390.0 coeff=1.08 contrib=74941.20
+  sr[34]: mat='основ' unit=т price=64500.0 coeff=1.08 contrib=69660.00
+  sr[35]: mat='вспом' unit=кг price=290.0 coeff=3.15 contrib=913.50
+  sr[36]: mat='вспом' unit=кг price=113.0 coeff=0.52 contrib=58.76
+  sr[37]: mat='вспом' unit=кг price=102.0 coeff=0.21 contrib=21.42
+  sr[38]: mat='вспом' unit=л price=97.69 coeff=0.07 contrib=6.84
+SUMMARY: work=11872.0/unit=м3 materials=253783.54 full_m2=265655.54
+
+
+FOUND Ytong: Кладка внутренних стен из газобетонных блоков Ytong (или аналог) на клею плотность D600 - 300 мм
+unit: куб.м
+  sr[0]: mat='' unit=м3 price=11872.0 coeff=0 contrib=0.00
+  sr[1]: mat='основ' unit=м3 price=6300.0 coeff=1.1 contrib=6930.00
+  sr[2]: mat='вспом' unit=шт price=1.4 coeff=3.15 contrib=4.41
+  sr[3]: mat='вспом' unit=кг price=9.5 coeff=42 contrib=399.00
+  sr[4]: mat='вспом' unit=м price=17.8 coeff=0.47 contrib=8.37
+  sr[5]: mat='вспом' unit=м2 price=70.29 coeff=1.63 contrib=114.57
+  sr[6]: mat='вспом' unit=м2 price=334.0 coeff=0.32 contrib=106.88
+  sr[7]: mat='вспом' unit=кг price=5.1 coeff=11.6 contrib=59.16
+  sr[8]: mat='вспом' unit=кг price=98.8 coeff=0.021 contrib=2.07
+  sr[9]: mat='' unit=м price=0 coeff=0 contrib=0.00
+  sr[10]: mat='вспом' unit=м3 price=7609.0 coeff=0.016 contrib=121.74
+  sr[11]: mat='вспом' unit=кг price=5240.0 coeff=1.02 contrib=5344.80
+  sr[12]: mat='вспом' unit=м3 price=7609.0 coeff=0.005 contrib=38.05
+  sr[13]: mat='' unit=м3 price=11872.0 coeff=0 contrib=0.00
+  sr[14]: mat='основ' unit=м3 price=6300.0 coeff=1.1 contrib=6930.00
+  sr[15]: mat='вспом' unit=шт price=1.4 coeff=3.15 contrib=4.41
+  sr[16]: mat='вспом' unit=кг price=9.5 coeff=42 contrib=399.00
+  sr[17]: mat='вспом' unit=м price=17.8 coeff=0.47 contrib=8.37
+  sr[18]: mat='вспом' unit=м2 price=70.29 coeff=4.82 contrib=338.80
+  sr[19]: mat='вспом' unit=м2 price=334.0 coeff=0.32 contrib=106.88
+  sr[20]: mat='вспом' unit=кг price=5.1 coeff=11.6 contrib=59.16
+  sr[21]: mat='вспом' unit=кг price=98.8 coeff=0.021 contrib=2.07
+  sr[22]: mat='' unit=м price=0 coeff=0 contrib=0.00
+  sr[23]: mat='вспом' unit=м3 price=7609.0 coeff=0.016 contrib=121.74
+  sr[24]: mat='вспом' unit=кг price=5240.0 coeff=1.02 contrib=5344.80
+  sr[25]: mat='вспом' unit=м3 price=7609.0 coeff=0.005 contrib=38.05
+  sr[26]: mat='' unit=тн price=0 coeff=0 contrib=0.00
+  sr[27]: mat='вспом' unit=шт. price=63.5 coeff=2.1 contrib=133.35
+  sr[28]: mat='вспом' unit=л price=97.69 coeff=0.07 contrib=6.84
+  sr[29]: mat='вспом' unit=кг price=113.0 coeff=0.52 contrib=58.76
+  sr[30]: mat='вспом' unit=тн price=75500.0 coeff=1.08 contrib=81540.00
+  sr[31]: mat='вспом' unit=кг price=102.0 coeff=0.21 contrib=21.42
+  sr[32]: mat='' unit=шт price=4348.0 coeff=0 contrib=0.00
+  sr[33]: mat='основ' unit=т price=69390.0 coeff=1.08 contrib=74941.20
+  sr[34]: mat='основ' unit=т price=64500.0 coeff=1.08 contrib=69660.00
+  sr[35]: mat='вспом' unit=кг price=290.0 coeff=3.15 contrib=913.50
+  sr[36]: mat='вспом' unit=кг price=113.0 coeff=0.52 contrib=58.76
+  sr[37]: mat='вспом' unit=кг price=102.0 coeff=0.21 contrib=21.42
+  sr[38]: mat='вспом' unit=л price=97.69 coeff=0.07 contrib=6.84
+SUMMARY: work=11872.0/unit=м3 materials=253844.42 full_m2=265716.42

@@ -1,0 +1,172 @@
+[
+  {
+    "num": "1.7.4.10",
+    "name": "Лестница металлическая навесная, 3800 мм",
+    "unit": "шт",
+    "volume": 4.0,
+    "price_per_unit": 5500,
+    "row_total": 22000.0,
+    "price_type": "ventfacade",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.223",
+    "name": "Щит распределительный, навесного исполнения",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.224",
+    "name": "Щит распределительный, навесного исполнения",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.225",
+    "name": "Щит рабочего освещения, навесного исполнения",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.226",
+    "name": "Щит рабочего освещения, навесного исполнения",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.227",
+    "name": "Щит аварийного освещения, навесного исполнения",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.228",
+    "name": "Щит аварийного освещения, навесного исполнения",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.229",
+    "name": "Щит учета, навесного исполнения, со счетчиками тр-ного включения Меркурий",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.230",
+    "name": "Щит учета, навесного исполнения, со счетчиками тр-ного включения Меркурий",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.231",
+    "name": "Щит учета, навесного исполнения, со счетчиками тр-ного включения Меркурий",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.232",
+    "name": "Щит учета, навесного исполнения, со счетчиками тр-ного включения Меркурий",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.233",
+    "name": "Щит учета, навесного исполнения, со счетчиками тр-ного включения Меркурий",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.234",
+    "name": "Щит учета, навесного исполнения, со счетчиками тр-ного включения Меркурий",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.235",
+    "name": "Щит учета, навесного исполнения, со счетчиками тр-ного включения Меркурий",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.236",
+    "name": "Щит учета, навесного исполнения, со счетчиками тр-ного включения Меркурий",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.237",
+    "name": "Щит управления системами обогрева, навесного исполнения",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.4.9.1",
+    "name": "Корпус навесной ST c М/П ВхШхГ, 400x400x200 мм, DKC",
+    "unit": "шт.",
+    "volume": 106.0,
+    "price_per_unit": 5500,
+    "row_total": 583000.0,
+    "price_type": "ventfacade",
+    "status": "YELLOW"
+  }
+]

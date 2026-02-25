@@ -1,0 +1,16 @@
+{
+  "section_id": "20",
+  "section_name": "Вывоз, размещение",
+  "positions": [
+    {
+      "row_index": 78,
+      "name": "Вывоз, размещение грунта на полигоне расстояние до 32 км. с утилизацией и предоставлением талонов на утилизацию",
+      "unit": "м3",
+      "qty_client": 6665,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    }
+  ]
+}

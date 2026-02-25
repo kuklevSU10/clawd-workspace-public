@@ -1,0 +1,1612 @@
+[
+  {
+    "num": "1.6.1",
+    "name": "Гидроизоляция конструктивная вертикальная: \n•\tПрофилированная защитная мембрана ",
+    "unit": "м2",
+    "volume": 2226.0,
+    "price_per_unit": 15000,
+    "row_total": 33390000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "1.8.1.11",
+    "name": "ВВР-0-7 Автоматические спиральные высокоскоростные ворота; проём 3,5Ш*2,5В",
+    "unit": "шт",
+    "volume": 2.0,
+    "price_per_unit": 15000,
+    "row_total": 30000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "1.8.1.14",
+    "name": "ВВР-0-10 Противопожарные шторы, EI60, не требуют орошения водой, исполнение руло",
+    "unit": "шт",
+    "volume": 2.0,
+    "price_per_unit": 15000,
+    "row_total": 30000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "1.8.1.15",
+    "name": "ВВР-0-11 Противопожарные шторы, EI60, не требуют орошения водой, исполнение руло",
+    "unit": "шт",
+    "volume": 6.0,
+    "price_per_unit": 15000,
+    "row_total": 90000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "2.4.1.3",
+    "name": "Защитная гидроизоляционная мембрана Logicbase V-PT - 1мм",
+    "unit": "кв.м",
+    "volume": 17223.8,
+    "price_per_unit": 15000,
+    "row_total": 258357000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.1.193",
+    "name": "Воздухонагреватель электрический KEA 160/1,5",
+    "unit": "шт",
+    "volume": 1.0,
+    "price_per_unit": 5000,
+    "row_total": 5000.0,
+    "price_type": "by_sht",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.1.210",
+    "name": "Клапан защитный CZR-900",
+    "unit": "шт",
+    "volume": 5.0,
+    "price_per_unit": 15000,
+    "row_total": 75000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.1.215",
+    "name": "Клапан защитный CZR-1250",
+    "unit": "шт",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.1.220",
+    "name": "Клапан защитный CZR-1000",
+    "unit": "шт",
+    "volume": 3.0,
+    "price_per_unit": 15000,
+    "row_total": 45000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.3.3",
+    "name": "Тепло-огнезащита PRO-VENT EI150",
+    "unit": "м2",
+    "volume": 1103.0,
+    "price_per_unit": 15000,
+    "row_total": 16545000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.3.5",
+    "name": "Огнезащита PRO-МБОР-VENT EI60",
+    "unit": "м2",
+    "volume": 7047.0,
+    "price_per_unit": 15000,
+    "row_total": 105705000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.3.7",
+    "name": "Огнезащита PRO-МБОР-VENT EI150",
+    "unit": "м2",
+    "volume": 4968.0,
+    "price_per_unit": 15000,
+    "row_total": 74520000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.5.21",
+    "name": "Защитная сетка ячейкой 10х10",
+    "unit": "м2",
+    "volume": 31.0,
+    "price_per_unit": 15000,
+    "row_total": 465000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.3.1.50",
+    "name": "Конвектор электрический 1000 Вт ",
+    "unit": "шт.",
+    "volume": 8.0,
+    "price_per_unit": 12000,
+    "row_total": 96000.0,
+    "price_type": "radiator",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.3.2.16",
+    "name": "Труба стальная электросварная прямошовная Ду 65",
+    "unit": "м",
+    "volume": 73.0,
+    "price_per_unit": 1500,
+    "row_total": 109500.0,
+    "price_type": "pipes",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.3.2.17",
+    "name": "Труба стальная электросварная прямошовная Ду 80",
+    "unit": "м",
+    "volume": 1890.0,
+    "price_per_unit": 1500,
+    "row_total": 2835000.0,
+    "price_type": "pipes",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.3.2.18",
+    "name": "Труба стальная электросварная прямошовная Ду 100",
+    "unit": "м",
+    "volume": 1108.0,
+    "price_per_unit": 1500,
+    "row_total": 1662000.0,
+    "price_type": "pipes",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.3.2.19",
+    "name": "Труба стальная электросварная прямошовная Ду 125",
+    "unit": "м",
+    "volume": 803.0,
+    "price_per_unit": 1500,
+    "row_total": 1204500.0,
+    "price_type": "pipes",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.3.2.20",
+    "name": "Труба стальная электросварная прямошовная Ду 150",
+    "unit": "м",
+    "volume": 618.0,
+    "price_per_unit": 1500,
+    "row_total": 927000.0,
+    "price_type": "pipes",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.3.2.21",
+    "name": "Труба стальная электросварная прямошовная Ду 200",
+    "unit": "м",
+    "volume": 628.0,
+    "price_per_unit": 1500,
+    "row_total": 942000.0,
+    "price_type": "pipes",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.4.12",
+    "name": "Автоматическая установка поддержания давления и заполнения SPL 3-C-80 в составе ",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.4.17",
+    "name": "Клапан регулирующий седельный проходной VFM-2R, DN40, Кvs=25.0 м3/ч, PN25, Tmax=",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 8000,
+    "row_total": 8000.0,
+    "price_type": "valve",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.4.20",
+    "name": "Клапан электромагнитный (соленоидный) типа EV220R НЗ с EPDM уплотнением DN25, с ",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 8000,
+    "row_total": 8000.0,
+    "price_type": "valve",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.4.70",
+    "name": "Автоматический воздухоотводчик c резьбовым присоединением, DN15, PN10, Tmax = 11",
+    "unit": "шт.",
+    "volume": 25.0,
+    "price_per_unit": 15000,
+    "row_total": 375000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.4.90",
+    "name": "Трубопровод из стальных электросварных оцинкованных труб, Ц Ø76х4,0  ГОСТ 10704-",
+    "unit": "м.п.",
+    "volume": 95.0,
+    "price_per_unit": 850,
+    "row_total": 80750.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.4.91",
+    "name": "Трубопровод из стальных электросварных оцинкованных труб, Ц Ø89х5,0  ГОСТ 10704-",
+    "unit": "м.п.",
+    "volume": 18.5,
+    "price_per_unit": 850,
+    "row_total": 15725.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.4.92",
+    "name": "Трубопровод из стальных электросварных оцинкованных труб, Ц Ø108х5,0  ГОСТ 10704",
+    "unit": "м.п.",
+    "volume": 17.1,
+    "price_per_unit": 850,
+    "row_total": 14535.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.4.93",
+    "name": "Трубопровод из стальных электросварных оцинкованных труб, Ц Ø133х5,0  ГОСТ 10704",
+    "unit": "м.п.",
+    "volume": 44.7,
+    "price_per_unit": 850,
+    "row_total": 37995.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.4.125",
+    "name": "Термометр технический с защитной оправой и бобышкой прямо длина верхней части 22",
+    "unit": "шт.",
+    "volume": 2.0,
+    "price_per_unit": 15000,
+    "row_total": 30000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.5.2.7.9",
+    "name": "Автоматический воздухоотводный клапан с запорным клапаном DN15, PN14, Tmax = 120",
+    "unit": "шт.",
+    "volume": 17.0,
+    "price_per_unit": 15000,
+    "row_total": 255000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.5.4.10",
+    "name": "Трубопровод из стальных электросварных оцинкованных труб Ø76x2.8",
+    "unit": "м.п.",
+    "volume": 818.6,
+    "price_per_unit": 850,
+    "row_total": 695810.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.5.4.12",
+    "name": "Трубопровод из стальных электросварных оцинкованных труб Ø108x2.8",
+    "unit": "м.п.",
+    "volume": 87.3,
+    "price_per_unit": 850,
+    "row_total": 74205.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.6.3.17",
+    "name": "Трубопровод из стальных электросварных оцинкованных труб Ø76x2.8",
+    "unit": "м.п.",
+    "volume": 903.0,
+    "price_per_unit": 850,
+    "row_total": 767550.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.6.3.18",
+    "name": "Трубопровод из стальных электросварных оцинкованных труб Ø89x2.8",
+    "unit": "м.п.",
+    "volume": 521.0,
+    "price_per_unit": 850,
+    "row_total": 442850.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.6.3.19",
+    "name": "Трубопровод из стальных электросварных оцинкованных труб Ø108x2.8",
+    "unit": "м.п.",
+    "volume": 357.0,
+    "price_per_unit": 850,
+    "row_total": 303450.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.6.3.20",
+    "name": "Трубопровод из стальных электросварных оцинкованных труб Ø159x3.2",
+    "unit": "м.п.",
+    "volume": 41.0,
+    "price_per_unit": 850,
+    "row_total": 34850.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.7.20",
+    "name": "Воздухоотводчик автоматический",
+    "unit": "шт.",
+    "volume": 14.0,
+    "price_per_unit": 15000,
+    "row_total": 210000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.7.39",
+    "name": "Труба стальная электросварная неоцинкованная 76х3,5",
+    "unit": "м",
+    "volume": 1760.0,
+    "price_per_unit": 1500,
+    "row_total": 2640000.0,
+    "price_type": "pipes",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.7.40",
+    "name": "Труба стальная электросварная неоцинкованная 89х3,5",
+    "unit": "м",
+    "volume": 1622.0,
+    "price_per_unit": 1500,
+    "row_total": 2433000.0,
+    "price_type": "pipes",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.7.41",
+    "name": "Труба стальная электросварная неоцинкованная 108х3,5",
+    "unit": "м",
+    "volume": 60.0,
+    "price_per_unit": 1500,
+    "row_total": 90000.0,
+    "price_type": "pipes",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.7.42",
+    "name": "Труба стальная электросварная неоцинкованная 133х3,5",
+    "unit": "м",
+    "volume": 2000.0,
+    "price_per_unit": 1500,
+    "row_total": 3000000.0,
+    "price_type": "pipes",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.7.43",
+    "name": "Труба стальная электросварная неоцинкованная 159х3,5",
+    "unit": "м",
+    "volume": 1800.0,
+    "price_per_unit": 1500,
+    "row_total": 2700000.0,
+    "price_type": "pipes",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.7.44",
+    "name": "Труба стальная электросварная неоцинкованная 219х4",
+    "unit": "м",
+    "volume": 40.0,
+    "price_per_unit": 1500,
+    "row_total": 60000.0,
+    "price_type": "pipes",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.7.45",
+    "name": "Труба стальная электросварная неоцинкованная 325х5",
+    "unit": "м",
+    "volume": 2.0,
+    "price_per_unit": 1500,
+    "row_total": 3000.0,
+    "price_type": "pipes",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.8.1",
+    "name": "Модуль газового пожаротушения \"Заря-22\" с электромагнитным клапаном, заправлен Г",
+    "unit": "шт.",
+    "volume": 28.0,
+    "price_per_unit": 8000,
+    "row_total": 224000.0,
+    "price_type": "valve",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.8.2",
+    "name": "Модуль газового пожаротушения \"Заря-22\" с электромагнитным клапаном, заправлен Г",
+    "unit": "шт.",
+    "volume": 2.0,
+    "price_per_unit": 8000,
+    "row_total": 16000.0,
+    "price_type": "valve",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.8.6",
+    "name": "Источник вторичного электропитания резервированный ИВЭПР 24/2,5 RS-R3 2х7 БР",
+    "unit": "шт.",
+    "volume": 14.0,
+    "price_per_unit": 5000,
+    "row_total": 70000.0,
+    "price_type": "by_sht",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.8.12",
+    "name": "Оповещатель охранно-пожарный световой ОПОП 1-8 с надписью \"Автоматика отключена\"",
+    "unit": "шт.",
+    "volume": 14.0,
+    "price_per_unit": 15000,
+    "row_total": 210000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.8.14",
+    "name": "Кабель сигнальный огнестойкий КПСнг(А)- FRHF 1x2x0,75",
+    "unit": "м.",
+    "volume": 630.0,
+    "price_per_unit": 850,
+    "row_total": 535500.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.8.15",
+    "name": "Кабель силовой огнестойкий ППГнг(А)- FRHF 2х1,5",
+    "unit": "м.",
+    "volume": 280.0,
+    "price_per_unit": 850,
+    "row_total": 238000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.9.8.5",
+    "name": "Конструкции для защиты от протечек горизонтальные (гидрошпонка \"Аквастоп\" ДЗС-14",
+    "unit": "м.п.",
+    "volume": 642.0,
+    "price_per_unit": 15000,
+    "row_total": 9630000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.223",
+    "name": "Щит распределительный, навесного исполнения",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.224",
+    "name": "Щит распределительный, навесного исполнения",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.225",
+    "name": "Щит рабочего освещения, навесного исполнения",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.226",
+    "name": "Щит рабочего освещения, навесного исполнения",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.227",
+    "name": "Щит аварийного освещения, навесного исполнения",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.228",
+    "name": "Щит аварийного освещения, навесного исполнения",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.229",
+    "name": "Щит учета, навесного исполнения, со счетчиками тр-ного включения Меркурий",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.230",
+    "name": "Щит учета, навесного исполнения, со счетчиками тр-ного включения Меркурий",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.231",
+    "name": "Щит учета, навесного исполнения, со счетчиками тр-ного включения Меркурий",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.232",
+    "name": "Щит учета, навесного исполнения, со счетчиками тр-ного включения Меркурий",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.233",
+    "name": "Щит учета, навесного исполнения, со счетчиками тр-ного включения Меркурий",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.234",
+    "name": "Щит учета, навесного исполнения, со счетчиками тр-ного включения Меркурий",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.235",
+    "name": "Щит учета, навесного исполнения, со счетчиками тр-ного включения Меркурий",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.236",
+    "name": "Щит учета, навесного исполнения, со счетчиками тр-ного включения Меркурий",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.237",
+    "name": "Щит управления системами обогрева, навесного исполнения",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 15000,
+    "row_total": 15000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.238",
+    "name": "Коробка отбора мощности с автоматическим выключателем",
+    "unit": "шт.",
+    "volume": 4.0,
+    "price_per_unit": 15000,
+    "row_total": 60000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.239",
+    "name": "Коробка отбора мощности с автоматическим выключателем",
+    "unit": "шт.",
+    "volume": 8.0,
+    "price_per_unit": 15000,
+    "row_total": 120000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.240",
+    "name": "Коробка отбора мощности с автоматическим выключателем",
+    "unit": "шт.",
+    "volume": 2.0,
+    "price_per_unit": 15000,
+    "row_total": 30000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.3.2",
+    "name": "Розетка 1-местная,16 А, 220В, открытой установки, IP54",
+    "unit": "шт.",
+    "volume": 131.0,
+    "price_per_unit": 2500,
+    "row_total": 327500.0,
+    "price_type": "sockets",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.1",
+    "name": "Кабель силовой с медными жилами контрольный КППГнг(А)-HF-10х2.5",
+    "unit": "м",
+    "volume": 150.0,
+    "price_per_unit": 850,
+    "row_total": 127500.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.2",
+    "name": "Кабель силовой с медными жилами экранированный ППГЭнг(А)-HF-5х1.5",
+    "unit": "м",
+    "volume": 120.0,
+    "price_per_unit": 850,
+    "row_total": 102000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.3",
+    "name": "Кабель силовой с медными жилами экранированный ППГЭнг(А)-HF-5х10",
+    "unit": "м",
+    "volume": 60.0,
+    "price_per_unit": 850,
+    "row_total": 51000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.4",
+    "name": "Кабель силовой с медными жилами экранированный ППГЭнг(А)-HF-5х25",
+    "unit": "м",
+    "volume": 60.0,
+    "price_per_unit": 850,
+    "row_total": 51000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.5",
+    "name": "Кабель силовой с медными жилами огнестойкий ППГнг(А)-FRHF-1х35",
+    "unit": "м",
+    "volume": 3600.0,
+    "price_per_unit": 850,
+    "row_total": 3060000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.6",
+    "name": "Кабель силовой с медными жилами огнестойкий ППГнг(А)-FRHF-1х50",
+    "unit": "м",
+    "volume": 1900.0,
+    "price_per_unit": 850,
+    "row_total": 1615000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.7",
+    "name": "Кабель силовой с медными жилами огнестойкий ППГнг(А)-FRHF-1х70",
+    "unit": "м",
+    "volume": 900.0,
+    "price_per_unit": 850,
+    "row_total": 765000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.9",
+    "name": "Кабель силовой с медными жилами огнестойкий ППГнг(А)-FRHF-1х240",
+    "unit": "м",
+    "volume": 2750.0,
+    "price_per_unit": 850,
+    "row_total": 2337500.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.10",
+    "name": "Кабель силовой с медными жилами огнестойкий ППГнг(А)-FRHF-3х1.5",
+    "unit": "м",
+    "volume": 2850.0,
+    "price_per_unit": 850,
+    "row_total": 2422500.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.11",
+    "name": "Кабель силовой с медными жилами огнестойкий ППГнг(А)-FRHF-3х2.5",
+    "unit": "м",
+    "volume": 5520.0,
+    "price_per_unit": 850,
+    "row_total": 4692000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.12",
+    "name": "Кабель силовой с медными жилами огнестойкий ППГнг(А)-FRHF-3х4",
+    "unit": "м",
+    "volume": 680.0,
+    "price_per_unit": 850,
+    "row_total": 578000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.13",
+    "name": "Кабель силовой с медными жилами огнестойкий ППГнг(А)-FRHF-3х6",
+    "unit": "м",
+    "volume": 160.0,
+    "price_per_unit": 850,
+    "row_total": 136000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.16",
+    "name": "Кабель силовой с медными жилами огнестойкий ППГнг(А)-FRHF-4х4",
+    "unit": "м",
+    "volume": 330.0,
+    "price_per_unit": 850,
+    "row_total": 280500.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.17",
+    "name": "Кабель силовой с медными жилами огнестойкий ППГнг(А)-FRHF-4х6",
+    "unit": "м",
+    "volume": 210.0,
+    "price_per_unit": 850,
+    "row_total": 178500.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.18",
+    "name": "Кабель силовой с медными жилами огнестойкий ППГнг(А)-FRHF-4х10",
+    "unit": "м",
+    "volume": 330.0,
+    "price_per_unit": 850,
+    "row_total": 280500.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.19",
+    "name": "Кабель силовой с медными жилами огнестойкий ППГнг(А)-FRHF-5х2.5",
+    "unit": "м",
+    "volume": 310.0,
+    "price_per_unit": 850,
+    "row_total": 263500.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.20",
+    "name": "Кабель силовой с медными жилами огнестойкийППГнг(А)-FRHF-5х4",
+    "unit": "м",
+    "volume": 810.0,
+    "price_per_unit": 850,
+    "row_total": 688500.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.21",
+    "name": "Кабель силовой с медными жилами огнестойкий ППГнг(А)-FRHF-5х6",
+    "unit": "м",
+    "volume": 220.0,
+    "price_per_unit": 850,
+    "row_total": 187000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.22",
+    "name": "Кабель силовой с медными жилами огнестойкий ППГнг(А)-FRHF-5х10",
+    "unit": "м",
+    "volume": 1240.0,
+    "price_per_unit": 850,
+    "row_total": 1054000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.24",
+    "name": "Кабель силовой с медными жилами огнестойкий ППГнг(А)-FRHF-5х25",
+    "unit": "м",
+    "volume": 500.0,
+    "price_per_unit": 850,
+    "row_total": 425000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.25",
+    "name": "Кабель силовой с медными жилами огнестойкий ППГнг(А)-FRHF-5х35",
+    "unit": "м",
+    "volume": 660.0,
+    "price_per_unit": 850,
+    "row_total": 561000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.26",
+    "name": "Кабель силовой с медными жилами ППГнг(А)-HF-1х50",
+    "unit": "м",
+    "volume": 2500.0,
+    "price_per_unit": 850,
+    "row_total": 2125000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.27",
+    "name": "Кабель силовой с медными жилами ППГнг(А)-HF-1х70",
+    "unit": "м",
+    "volume": 3580.0,
+    "price_per_unit": 850,
+    "row_total": 3043000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.28",
+    "name": "Кабель силовой с медными жилами ППГнг(А)-HF-1х95",
+    "unit": "м",
+    "volume": 10880.0,
+    "price_per_unit": 850,
+    "row_total": 9248000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.29",
+    "name": "Кабель силовой с медными жилами ППГнг(А)-HF-1х120",
+    "unit": "м",
+    "volume": 9150.0,
+    "price_per_unit": 850,
+    "row_total": 7777500.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.31",
+    "name": "Кабель силовой с медными жилами ППГнг(А)-HF-3х1.5",
+    "unit": "м",
+    "volume": 4210.0,
+    "price_per_unit": 850,
+    "row_total": 3578500.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.32",
+    "name": "Кабель силовой с медными жилами ППГнг(А)-HF-3х2.5",
+    "unit": "м",
+    "volume": 10030.0,
+    "price_per_unit": 850,
+    "row_total": 8525500.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.33",
+    "name": "Кабель силовой с медными жилами ППГнг(А)-HF-3х4",
+    "unit": "м",
+    "volume": 1360.0,
+    "price_per_unit": 850,
+    "row_total": 1156000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.34",
+    "name": "Кабель силовой с медными жилами ППГнг(А)-HF-3х6",
+    "unit": "м",
+    "volume": 300.0,
+    "price_per_unit": 850,
+    "row_total": 255000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.35",
+    "name": "Кабель силовой с медными жилами ППГнг(А)-HF-3х10",
+    "unit": "м",
+    "volume": 280.0,
+    "price_per_unit": 850,
+    "row_total": 238000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.37",
+    "name": "Кабель силовой с медными жилами ППГнг(А)-HF-5х2.5",
+    "unit": "м",
+    "volume": 700.0,
+    "price_per_unit": 850,
+    "row_total": 595000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.38",
+    "name": "Кабель силовой с медными жилами ППГнг(А)-HF-5х4",
+    "unit": "м",
+    "volume": 1540.0,
+    "price_per_unit": 850,
+    "row_total": 1309000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.39",
+    "name": "Кабель силовой с медными жилами ППГнг(А)-HF-5х6",
+    "unit": "м",
+    "volume": 200.0,
+    "price_per_unit": 850,
+    "row_total": 170000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.40",
+    "name": "Кабель силовой с медными жилами ППГнг(А)-HF-5х10",
+    "unit": "м",
+    "volume": 1250.0,
+    "price_per_unit": 850,
+    "row_total": 1062500.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.41",
+    "name": "Кабель силовой с медными жилами ППГнг(А)-HF-5х16",
+    "unit": "м",
+    "volume": 1000.0,
+    "price_per_unit": 850,
+    "row_total": 850000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.42",
+    "name": "Кабель силовой с медными жилами ППГнг(А)-HF-5х25",
+    "unit": "м",
+    "volume": 80.0,
+    "price_per_unit": 850,
+    "row_total": 68000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.4.43",
+    "name": "Кабель силовой с медными жилами ППГнг(А)-HF-5х35",
+    "unit": "м",
+    "volume": 200.0,
+    "price_per_unit": 850,
+    "row_total": 170000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.8.2",
+    "name": "Диэлектрические галоши",
+    "unit": "компл.",
+    "volume": 6.0,
+    "price_per_unit": 25000,
+    "row_total": 150000.0,
+    "price_type": "by_compl",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.8.3",
+    "name": "Диэлектрические коврики размером 500х500х6",
+    "unit": "компл.",
+    "volume": 6.0,
+    "price_per_unit": 25000,
+    "row_total": 150000.0,
+    "price_type": "by_compl",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.8.4",
+    "name": "Диэлектрические перчатки до 1000В, разм. 350х135х1-25мм",
+    "unit": "компл.",
+    "volume": 6.0,
+    "price_per_unit": 25000,
+    "row_total": 150000.0,
+    "price_type": "by_compl",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.8.5",
+    "name": "Защитные очки размером 03-61а",
+    "unit": "компл.",
+    "volume": 6.0,
+    "price_per_unit": 15000,
+    "row_total": 90000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.10.2",
+    "name": "Состав огнезащитный «TEHSTRONG CONTACT S»",
+    "unit": "кг",
+    "volume": 468.0,
+    "price_per_unit": 15000,
+    "row_total": 7020000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.10.4",
+    "name": "Кожух огнезащитный «TEHSTRONG KO»",
+    "unit": "м",
+    "volume": 1780.0,
+    "price_per_unit": 15000,
+    "row_total": 26700000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.10.5",
+    "name": "Кожух огнезащитный «TEHSTRONG KO»",
+    "unit": "м",
+    "volume": 1017.0,
+    "price_per_unit": 15000,
+    "row_total": 15255000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.10.16",
+    "name": "Мастика огнезащитная «TEHSTRONG K»",
+    "unit": "кг",
+    "volume": 3.0,
+    "price_per_unit": 15000,
+    "row_total": 45000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.1.15",
+    "name": "Кабель огнестойкий оптоволоконный ОКСнг(A)-FRHF-М8П-36А-1,5  ",
+    "unit": "м",
+    "volume": 468.0,
+    "price_per_unit": 850,
+    "row_total": 397800.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.1.16",
+    "name": "Кабель огнестойкий групповой прокладки для систем противопожарной защиты, с одно",
+    "unit": "м",
+    "volume": 2699.0,
+    "price_per_unit": 850,
+    "row_total": 2294150.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.1.18",
+    "name": "Коробка пластиковая FS с кабельными вводами и клеммниками 100х100х50 мм, 4р, 450",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 5000,
+    "row_total": 5000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.2.9",
+    "name": "Извещатель пожарный дымовой оптико-электронный адресно-аналоговый ИП 212-64-R3 О",
+    "unit": "шт.",
+    "volume": 770.0,
+    "price_per_unit": 5000,
+    "row_total": 3850000.0,
+    "price_type": "by_sht",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.2.12",
+    "name": "Кабель огнестойкий групповой прокладки для итерфейсной связи СегментЛАН F/UTP Ca",
+    "unit": "м",
+    "volume": 562.0,
+    "price_per_unit": 850,
+    "row_total": 477700.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.2.13",
+    "name": "Кабель огнестойкий групповой прокладки для питания КДУ/ОЗК (ВРУ-МДУ-клапан) ППГн",
+    "unit": "м",
+    "volume": 274.0,
+    "price_per_unit": 850,
+    "row_total": 232900.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.2.14",
+    "name": "Кабель огнестойкий групповой прокладки для систем противопожарной защиты, с одно",
+    "unit": "м",
+    "volume": 11558.0,
+    "price_per_unit": 850,
+    "row_total": 9824300.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.2.15",
+    "name": "Кабель огнестойкий групповой прокладки для управления КДУ/ОЗК (МДУ-клапан) КПСнг",
+    "unit": "м",
+    "volume": 274.0,
+    "price_per_unit": 850,
+    "row_total": 232900.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.2.16",
+    "name": "Модуль автоматики дымоудаления \"МДУ-1-R3\" ООО \"Рубеж\"",
+    "unit": "шт.",
+    "volume": 38.0,
+    "price_per_unit": 15000,
+    "row_total": 570000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.3.7",
+    "name": "Кабель витая пара FUTP4-C5E-S24-2SW-OUT-PE-BK-500 Hyperline",
+    "unit": "м",
+    "volume": 48.0,
+    "price_per_unit": 850,
+    "row_total": 40800.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.3.9",
+    "name": "Кабель проводного вещания КПСЭнг(А)-HF 1x2x1.5 Спецкабель",
+    "unit": "м",
+    "volume": 651.0,
+    "price_per_unit": 850,
+    "row_total": 553350.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.3.21",
+    "name": "Устройство подачи программ вещания с усилителем ОУ 9101 «первичный» УППВ 1918 М1",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.3.22",
+    "name": "Устройство подачи программ вещания с усилителем ОУ 9101 «последующий» УППВ 1918 ",
+    "unit": "шт.",
+    "volume": 3.0,
+    "price_per_unit": 25000,
+    "row_total": 75000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.4.1.2",
+    "name": "Организаторы кабельные с металлическими кольцами серии CM Hyperline ",
+    "unit": "шт.",
+    "volume": 12.0,
+    "price_per_unit": 5000,
+    "row_total": 60000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.4.1.4",
+    "name": "Пассивный кабель 10GBase-X SFP+ для прямого подключения, 1м, DEM-CB100S",
+    "unit": "шт.",
+    "volume": 6.0,
+    "price_per_unit": 5000,
+    "row_total": 30000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.4.3.2",
+    "name": "Электромагнитный замок, усилие удержания 280 кг LM",
+    "unit": "шт.",
+    "volume": 91.0,
+    "price_per_unit": 5000,
+    "row_total": 455000.0,
+    "price_type": "by_sht",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.4.4.1",
+    "name": "Электромагнитный замок, усилие удержания 280 кг LM-3505.",
+    "unit": "шт.",
+    "volume": 23.0,
+    "price_per_unit": 5000,
+    "row_total": 115000.0,
+    "price_type": "by_sht",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.4.9.4",
+    "name": "Источник вторичного электропитания SKAT-12-2.0 DIN",
+    "unit": "шт.",
+    "volume": 116.0,
+    "price_per_unit": 5000,
+    "row_total": 580000.0,
+    "price_type": "by_sht",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.4.9.7",
+    "name": "Розетка модульная на DIN-рейку 2P+PEN 16A 220В РМ-102 DeKraft",
+    "unit": "шт.",
+    "volume": 116.0,
+    "price_per_unit": 2500,
+    "row_total": 290000.0,
+    "price_type": "sockets",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.4.9.8",
+    "name": "Выключатель автоматический, ВА47-29 1P C 16А 4,5кА IEK",
+    "unit": "шт.",
+    "volume": 116.0,
+    "price_per_unit": 15000,
+    "row_total": 1740000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.4.9.12",
+    "name": "Латунный кабельный ввод, М12, 8 d=3-7 мм",
+    "unit": "шт.",
+    "volume": 116.0,
+    "price_per_unit": 5000,
+    "row_total": 580000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.4.16.2",
+    "name": "Кабель СКАПС 10нг(А)-HF-ХЛ 1x2x1,5, Спецкабель",
+    "unit": "м",
+    "volume": 4515.0,
+    "price_per_unit": 850,
+    "row_total": 3837750.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.4.16.3",
+    "name": "Кабель СКАПС 10нг(А)-HF-ХЛ 1x2x0,75, Спецкабель",
+    "unit": "м",
+    "volume": 2052.0,
+    "price_per_unit": 850,
+    "row_total": 1744200.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.4.16.4",
+    "name": "Кабель витая пара, неэкранированная U/UTP категория 5E, UUTP4-C5E-S24-INLSZH-GY ",
+    "unit": "м",
+    "volume": 2466.0,
+    "price_per_unit": 850,
+    "row_total": 2096100.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.5.29",
+    "name": "Кабель витая пара, неэкранированная U/UTP категория 5E, UUTP4-C5E-S24-INLSZH-GY ",
+    "unit": "м",
+    "volume": 2400.0,
+    "price_per_unit": 850,
+    "row_total": 2040000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.6.6",
+    "name": "Кабель оптический многомодовый (50/125мм) 8 волокна ССД",
+    "unit": "м",
+    "volume": 1200.0,
+    "price_per_unit": 850,
+    "row_total": 1020000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.6.10",
+    "name": "Кабель оптический распределительный ОК-НРС нг(А)-HF 4Х1ХG657A ССД",
+    "unit": "м",
+    "volume": 1500.0,
+    "price_per_unit": 850,
+    "row_total": 1275000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.6.11",
+    "name": "Кабель оптический ДПО -нг (A)-HF 4х8 32у",
+    "unit": "м",
+    "volume": 1000.0,
+    "price_per_unit": 850,
+    "row_total": 850000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.7.11",
+    "name": "Огнезащитная  мастика  (ведро  25  кг) Техстронг  К  Техстронг",
+    "unit": "шт.",
+    "volume": 218.0,
+    "price_per_unit": 15000,
+    "row_total": 3270000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.7.12",
+    "name": "Огнезащитная  плита «GB-P»,  80  мм   Техстронг",
+    "unit": "шт.",
+    "volume": 2682.0,
+    "price_per_unit": 15000,
+    "row_total": 40230000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.8.1",
+    "name": "Щит автоматизации вентиляции, ЩА-П, ЩА-В, ЩА-ПВ в сборе",
+    "unit": "шт",
+    "volume": 17.0,
+    "price_per_unit": 15000,
+    "row_total": 255000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.8.4",
+    "name": "Щит управления дренажными насосами ЩУ-ДН",
+    "unit": "шт",
+    "volume": 13.0,
+    "price_per_unit": 15000,
+    "row_total": 195000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.8.5",
+    "name": "Щит контроля загазованности ЩАК на базе БПС-3И",
+    "unit": "шт",
+    "volume": 7.0,
+    "price_per_unit": 15000,
+    "row_total": 105000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.8.31",
+    "name": "Кабель ППГнг(А)-HF 3х1,5",
+    "unit": "м",
+    "volume": 1600.0,
+    "price_per_unit": 850,
+    "row_total": 1360000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.8.32",
+    "name": "Кабель ППГнг(А)-HF 3х2,5",
+    "unit": "м",
+    "volume": 200.0,
+    "price_per_unit": 850,
+    "row_total": 170000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.8.33",
+    "name": "Кабель ППГнг(А)-HF 4х2,5",
+    "unit": "м",
+    "volume": 65.0,
+    "price_per_unit": 850,
+    "row_total": 55250.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.8.34",
+    "name": "Кабель ППГнг(А)-HF 4х4",
+    "unit": "м",
+    "volume": 70.0,
+    "price_per_unit": 850,
+    "row_total": 59500.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.8.35",
+    "name": "Кабель ППГЭнг(А)-HF 4х2,5",
+    "unit": "м",
+    "volume": 520.0,
+    "price_per_unit": 850,
+    "row_total": 442000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.8.36",
+    "name": "Кабель ППГЭнг(А)-HF 4х4",
+    "unit": "м",
+    "volume": 280.0,
+    "price_per_unit": 850,
+    "row_total": 238000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.8.37",
+    "name": "Кабель КСПВПнг(А)-HF 2х0,50",
+    "unit": "м",
+    "volume": 2800.0,
+    "price_per_unit": 850,
+    "row_total": 2380000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.8.38",
+    "name": "Кабель КСПВПнг(А)-HF 4х0,50",
+    "unit": "м",
+    "volume": 80.0,
+    "price_per_unit": 850,
+    "row_total": 68000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.8.40",
+    "name": "Кабель КСПЭВПнг(А)-HF 2х0,50",
+    "unit": "м",
+    "volume": 680.0,
+    "price_per_unit": 850,
+    "row_total": 578000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.8.41",
+    "name": "Кабель КСПЭВПнг(А)-HF 4х0,50",
+    "unit": "м",
+    "volume": 400.0,
+    "price_per_unit": 850,
+    "row_total": 340000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.8.42",
+    "name": "Кабель КИС-Пнг(А)-HF 1x2x0,8",
+    "unit": "м",
+    "volume": 11490.0,
+    "price_per_unit": 850,
+    "row_total": 9766500.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.8.44",
+    "name": "Кабель структурированных систем, категория 5e UUTP4-C5E-S24-IN-LSZH-GY 4x2x0,51",
+    "unit": "м",
+    "volume": 170.0,
+    "price_per_unit": 850,
+    "row_total": 144500.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "6.1.1.2",
+    "name": "Зарядное устройство в комплекте с 5-ми метровым соединительным кабелем N=11 кВт,",
+    "unit": "компл.",
+    "volume": 138.0,
+    "price_per_unit": 850,
+    "row_total": 117300.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  }
+]

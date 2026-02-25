@@ -1,0 +1,36 @@
+{
+  "section_id": "15",
+  "section_name": "Устройство распорно-распределительной системы",
+  "positions": [
+    {
+      "row_index": 61,
+      "name": "Устройство распределительной балки из швеллера 30П",
+      "unit": "тн",
+      "qty_client": 0.87,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 62,
+      "name": "Устройство распорной системы из трубы ∅219х8",
+      "unit": "тн",
+      "qty_client": 0.27,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 63,
+      "name": "Устройство распорной системы из пластины -б=10мм",
+      "unit": "тн",
+      "qty_client": 0.35,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

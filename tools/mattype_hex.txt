@@ -1,0 +1,2 @@
+value=вспом  hex=d0b2d181d0bfd0bed0bc  len=5
+value=основ  hex=d0bed181d0bdd0bed0b2  len=5

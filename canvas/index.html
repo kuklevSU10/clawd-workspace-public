@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>TMNT Tender Office</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0a0e1a;--card:#131829;--border:#1e2640;
+  --green:#00e676;--red:#ff5252;--blue:#448aff;--orange:#ff9100;--purple:#b388ff;--cyan:#18ffff;--pink:#ff80ab;
+  --splinter:#8d6e63;--raph:#ff5252;--leo:#448aff;--donnie:#b388ff;--mikey:#ff9100;--casey:#78909c;--april:#ff80ab;
+}
+html,body{height:100%;background:var(--bg);color:#e0e0e0;font:13px/1.4 'Segoe UI',system-ui,sans-serif;overflow:hidden}
+
+.app{display:grid;grid-template-rows:auto 1fr auto;height:100vh}
+
+/* HEADER */
+.header{background:linear-gradient(135deg,#1a237e,#0d47a1);padding:10px 20px;display:flex;align-items:center;gap:16px;border-bottom:2px solid var(--green)}
+.header h1{font-size:18px;color:var(--green);text-shadow:0 0 20px rgba(0,230,118,.3);letter-spacing:1px}
+.header .sub{opacity:.6;font-size:11px}
+.status-dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;box-shadow:0 0 4px var(--green)}50%{opacity:.4;box-shadow:0 0 12px var(--green)}}
+
+/* MAIN OFFICE */
+.office{position:relative;overflow:hidden;background:radial-gradient(ellipse at center,#1a1f35 0%,#0a0e1a 70%)}
+.office canvas{position:absolute;top:0;left:0;width:100%;height:100%;opacity:.08}
+
+/* SEWER GRID */
+.sewer-grid{position:absolute;inset:0;background-image:
+  linear-gradient(rgba(0,230,118,.03) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(0,230,118,.03) 1px,transparent 1px);
+  background-size:60px 60px;pointer-events:none}
+
+/* DESKS */
+.desk{position:absolute;width:140px;transition:all .3s}
+.desk-inner{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:10px;text-align:center;position:relative;transition:all .3s}
+.desk.active .desk-inner{border-color:var(--green);box-shadow:0 0 20px rgba(0,230,118,.15)}
+.desk.working .desk-inner{animation:workGlow 1.5s infinite}
+@keyframes workGlow{0%,100%{box-shadow:0 0 10px rgba(0,230,118,.1)}50%{box-shadow:0 0 25px rgba(0,230,118,.3)}}
+
+/* CHARACTER */
+.char{width:56px;height:56px;margin:0 auto 6px;position:relative}
+.char-body{width:100%;height:100%;border-radius:50%;position:relative;display:flex;align-items:center;justify-content:center;font-size:28px;transition:transform .3s}
+.desk.working .char-body{animation:charWork 0.6s infinite alternate}
+@keyframes charWork{0%{transform:rotate(-5deg) scale(1)}100%{transform:rotate(5deg) scale(1.05)}}
+
+/* MASK */
+.mask{position:absolute;top:16px;left:6px;right:6px;height:12px;border-radius:6px;opacity:.9}
+
+/* NAME */
+.char-name{font-weight:700;font-size:11px;margin-bottom:2px;white-space:nowrap}
+.char-role{font-size:9px;opacity:.6;white-space:nowrap}
+
+/* TASK BUBBLE */
+.task-bubble{position:absolute;top:-50px;left:50%;transform:translateX(-50%);background:#1e2640;border:1px solid var(--green);border-radius:8px;padding:5px 8px;font-size:9px;white-space:nowrap;opacity:0;transition:all .4s;pointer-events:none;max-width:200px;overflow:hidden;text-overflow:ellipsis}
+.task-bubble.show{opacity:1;top:-44px}
+.task-bubble::after{content:'';position:absolute;bottom:-5px;left:50%;transform:translateX(-50%);border-left:5px solid transparent;border-right:5px solid transparent;border-top:5px solid var(--green)}
+
+/* PROGRESS BAR */
+.progress{height:3px;background:rgba(255,255,255,.06);border-radius:2px;margin-top:6px;overflow:hidden}
+.progress-bar{height:100%;background:var(--green);border-radius:2px;width:0%;transition:width .3s}
+
+/* FLYING MESSAGE */
+.fly-msg{position:absolute;pointer-events:none;z-index:100}
+.fly-msg .envelope{width:30px;height:22px;background:var(--green);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:14px;box-shadow:0 0 15px rgba(0,230,118,.4)}
+
+/* CONNECTION LINES */
+.connections{position:absolute;inset:0;pointer-events:none}
+.connections line{stroke:rgba(255,255,255,.04);stroke-width:1;stroke-dasharray:4 4}
+.connections line.active{stroke:var(--green);stroke-width:2;stroke-dasharray:8 4;animation:dashFlow 1s linear infinite}
+@keyframes dashFlow{to{stroke-dashoffset:-12}}
+
+/* BOTTOM PANEL */
+.panel{background:var(--card);border-top:1px solid var(--border);display:grid;grid-template-columns:1fr 1fr;gap:1px;max-height:200px}
+.panel-section{background:var(--bg);padding:10px 14px;overflow-y:auto}
+.panel-title{font-size:10px;text-transform:uppercase;letter-spacing:1px;opacity:.4;margin-bottom:6px}
+.log-entry{font-size:10px;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.03);display:flex;gap:8px;align-items:baseline}
+.log-entry .time{opacity:.3;font-family:monospace;font-size:9px;min-width:50px}
+.log-entry .agent{font-weight:700;min-width:60px}
+.log-entry .msg{opacity:.7}
+
+/* CONTEXT PANEL */
+.ctx-item{font-size:10px;padding:4px 0;border-bottom:1px solid rgba(255,255,255,.03)}
+.ctx-label{font-weight:700;color:var(--green);font-size:9px;text-transform:uppercase}
+.ctx-value{opacity:.7;margin-top:1px}
+
+/* INPUT */
+.cmd-bar{display:flex;gap:8px;padding:8px 14px;background:var(--card);border-top:1px solid var(--border)}
+.cmd-input{flex:1;background:rgba(255,255,255,.05);border:1px solid var(--border);border-radius:8px;padding:8px 12px;color:#fff;font-size:12px;outline:none}
+.cmd-input:focus{border-color:var(--green)}
+.cmd-btn{background:var(--green);color:#000;border:none;border-radius:8px;padding:8px 16px;font-weight:700;font-size:11px;cursor:pointer}
+.cmd-btn:hover{background:#00c853}
+.demo-btn{background:rgba(255,255,255,.08);color:#fff;border:1px solid var(--border);border-radius:8px;padding:8px 12px;font-size:11px;cursor:pointer}
+.demo-btn:hover{background:rgba(255,255,255,.12)}
+
+/* ANIMATIONS */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes sparkle{0%,100%{opacity:0}50%{opacity:1}}
+.sparkle{position:absolute;width:4px;height:4px;background:#fff;border-radius:50%;animation:sparkle .8s ease-out forwards;pointer-events:none}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="header">
+    <div class="status-dot"></div>
+    <div>
+      <h1>TMNT TENDER OFFICE</h1>
+      <div class="sub">Clawdbot Agent Dashboard v1.0</div>
+    </div>
+  </div>
+
+  <div class="office" id="office">
+    <div class="sewer-grid"></div>
+    <svg class="connections" id="connections"></svg>
+    <!-- Desks injected by JS -->
+  </div>
+
+  <div class="panel">
+    <div class="panel-section" id="logPanel">
+      <div class="panel-title">Activity Log</div>
+      <div id="logEntries"></div>
+    </div>
+    <div class="panel-section" id="ctxPanel">
+      <div class="panel-title">Active Context</div>
+      <div id="ctxEntries"></div>
+    </div>
+  </div>
+
+  <div class="cmd-bar">
+    <input class="cmd-input" id="cmdInput" placeholder="Task for Artem (Splinter)..." />
+    <button class="cmd-btn" id="cmdSend">SEND</button>
+    <button class="demo-btn" id="demoBtn">DEMO</button>
+  </div>
+</div>
+
+<script>
+(() => {
+const AGENTS = [
+  {id:'splinter',name:'Artem',role:'Rukovoditel',emoji:'🐀',color:'#8d6e63',mask:'#8d6e63',x:.5,y:.13,children:['raph','leo','donnie','mikey','casey','april']},
+  {id:'raph',name:'Raphael',role:'Lead Engineer',emoji:'🐢',color:'#ff5252',mask:'#ff5252',x:.22,y:.42},
+  {id:'leo',name:'Leonardo',role:'Elektrika',emoji:'🐢',color:'#448aff',mask:'#448aff',x:.5,y:.42},
+  {id:'donnie',name:'Donatello',role:'Obshchestroy',emoji:'🐢',color:'#b388ff',mask:'#b388ff',x:.78,y:.42},
+  {id:'mikey',name:'Michelangelo',role:'Otdelka',emoji:'🐢',color:'#ff9100',mask:'#ff9100',x:.22,y:.75},
+  {id:'casey',name:'Casey Jones',role:'Fasady',emoji:'🏒',color:'#78909c',mask:'#78909c',x:.5,y:.75},
+  {id:'april',name:'April',role:'OViK',emoji:'📡',color:'#ff80ab',mask:'#ff80ab',x:.78,y:.75}
+];
+
+const ROLE_MAP = {
+  'elektrik':'leo','electric':'leo','электрик':'leo','электрике':'leo','электрика':'leo',
+  'obshchestroy':'donnie','общестрой':'donnie','общестрою':'donnie','construction':'donnie',
+  'otdelka':'mikey','отделка':'mikey','отделке':'mikey','finishing':'mikey','interior':'mikey',
+  'fasad':'casey','фасад':'casey','фасады':'casey','facade':'casey',
+  'ovik':'april','овик':'april','hvac':'april','вентиляц':'april','кондиц':'april',
+  'engineer':'raph','инженер':'raph','ведущий':'raph','lead':'raph'
+};
+
+const DEMO_TASKS = [
+  {text:'Check electrical specs for K14 building',target:'leo',ctx:'Project K14, electrical section, KR drawings'},
+  {text:'Review facade cladding cost estimate',target:'casey',ctx:'Facade section, tender pricing, material specs'},
+  {text:'Verify HVAC calculations for floors 3-7',target:'april',ctx:'HVAC section, air balance, equipment schedule'},
+  {text:'Update finishing volumes for hospital wing',target:'mikey',ctx:'Interior finishing, wall/ceiling areas, material list'},
+  {text:'Coordinate structural reinforcement review',target:'donnie',ctx:'General construction, structural calcs, KR2 section'},
+  {text:'Prepare lead engineer summary report',target:'raph',ctx:'Cross-section review, critical issues, timeline'}
+];
+
+const office = document.getElementById('office');
+const connSvg = document.getElementById('connections');
+const logEntries = document.getElementById('logEntries');
+const ctxEntries = document.getElementById('ctxEntries');
+const cmdInput = document.getElementById('cmdInput');
+let taskQueue = [];
+let isProcessing = false;
+
+// Create desks
+AGENTS.forEach(a => {
+  const d = document.createElement('div');
+  d.className = 'desk';
+  d.id = 'desk-' + a.id;
+  d.innerHTML = `
+    <div class="desk-inner">
+      <div class="task-bubble" id="bubble-${a.id}"></div>
+      <div class="char">
+        <div class="char-body" style="background:${a.color}22;border:2px solid ${a.color}">${a.emoji}</div>
+      </div>
+      <div class="char-name" style="color:${a.color}">${a.name}</div>
+      <div class="char-role">${a.role}</div>
+      <div class="progress"><div class="progress-bar" id="prog-${a.id}"></div></div>
+    </div>`;
+  office.appendChild(d);
+});
+
+function layoutDesks() {
+  const W = office.clientWidth, H = office.clientHeight;
+  AGENTS.forEach(a => {
+    const d = document.getElementById('desk-' + a.id);
+    d.style.left = (a.x * W - 70) + 'px';
+    d.style.top = (a.y * H - 40) + 'px';
+  });
+  drawConnections();
+}
+
+function drawConnections() {
+  const W = office.clientWidth, H = office.clientHeight;
+  connSvg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  connSvg.innerHTML = '';
+  const s = AGENTS[0];
+  s.children.forEach(cid => {
+    const c = AGENTS.find(a => a.id === cid);
+    const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+    line.setAttribute('x1', s.x * W);
+    line.setAttribute('y1', s.y * H + 30);
+    line.setAttribute('x2', c.x * W);
+    line.setAttribute('y2', c.y * H - 10);
+    line.id = 'line-' + cid;
+    connSvg.appendChild(line);
+  });
+}
+
+function addLog(agent, msg, color) {
+  const t = new Date().toLocaleTimeString('ru-RU', {hour:'2-digit',minute:'2-digit',second:'2-digit'});
+  const el = document.createElement('div');
+  el.className = 'log-entry';
+  el.style.animation = 'fadeInUp .3s ease';
+  el.innerHTML = `<span class="time">${t}</span><span class="agent" style="color:${color||'#fff'}">${agent}</span><span class="msg">${msg}</span>`;
+  logEntries.prepend(el);
+  if (logEntries.children.length > 50) logEntries.lastChild.remove();
+}
+
+function setContext(label, value) {
+  const el = document.createElement('div');
+  el.className = 'ctx-item';
+  el.style.animation = 'fadeInUp .3s ease';
+  el.innerHTML = `<div class="ctx-label">${label}</div><div class="ctx-value">${value}</div>`;
+  ctxEntries.prepend(el);
+  if (ctxEntries.children.length > 10) ctxEntries.lastChild.remove();
+}
+
+function showBubble(id, text) {
+  const b = document.getElementById('bubble-' + id);
+  b.textContent = text.slice(0, 40) + (text.length > 40 ? '...' : '');
+  b.classList.add('show');
+  setTimeout(() => b.classList.remove('show'), 3000);
+}
+
+function setWorking(id, on) {
+  document.getElementById('desk-' + id).classList.toggle('working', on);
+  document.getElementById('desk-' + id).classList.toggle('active', on);
+}
+
+function setProgress(id, pct) {
+  document.getElementById('prog-' + id).style.width = pct + '%';
+}
+
+function activateLine(id, on) {
+  const l = document.getElementById('line-' + id);
+  if (l) l.classList.toggle('active', on);
+}
+
+function createSparkles(el) {
+  const rect = el.getBoundingClientRect();
+  const offRect = office.getBoundingClientRect();
+  for (let i = 0; i < 6; i++) {
+    const s = document.createElement('div');
+    s.className = 'sparkle';
+    s.style.left = (rect.left - offRect.left + rect.width / 2 + (Math.random() - 0.5) * 40) + 'px';
+    s.style.top = (rect.top - offRect.top + rect.height / 2 + (Math.random() - 0.5) * 40) + 'px';
+    s.style.animationDelay = (Math.random() * 0.4) + 's';
+    office.appendChild(s);
+    setTimeout(() => s.remove(), 1200);
+  }
+}
+
+function flyMessage(fromId, toId) {
+  return new Promise(resolve => {
+    const W = office.clientWidth, H = office.clientHeight;
+    const from = AGENTS.find(a => a.id === fromId);
+    const to = AGENTS.find(a => a.id === toId);
+    const msg = document.createElement('div');
+    msg.className = 'fly-msg';
+    msg.innerHTML = '<div class="envelope">📋</div>';
+    msg.style.left = (from.x * W - 15) + 'px';
+    msg.style.top = (from.y * H) + 'px';
+    msg.style.transition = 'all 0.8s cubic-bezier(.4,0,.2,1)';
+    office.appendChild(msg);
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        msg.style.left = (to.x * W - 15) + 'px';
+        msg.style.top = (to.y * H) + 'px';
+      });
+    });
+    setTimeout(() => {
+      msg.remove();
+      const desk = document.getElementById('desk-' + toId);
+      createSparkles(desk);
+      resolve();
+    }, 900);
+  });
+}
+
+function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
+
+function detectTarget(text) {
+  const lower = text.toLowerCase();
+  for (const [kw, tid] of Object.entries(ROLE_MAP)) {
+    if (lower.includes(kw)) return tid;
+  }
+  const targets = ['raph','leo','donnie','mikey','casey','april'];
+  return targets[Math.floor(Math.random() * targets.length)];
+}
+
+async function processTask(task) {
+  isProcessing = true;
+  const targetAgent = AGENTS.find(a => a.id === task.target);
+  const splinter = AGENTS[0];
+
+  // 1. Clawdbot -> Splinter
+  addLog('Clawdbot', 'New task: ' + task.text, '#00e676');
+  setContext('Task', task.text);
+  setWorking('splinter', true);
+  showBubble('splinter', 'Received: ' + task.text);
+  await sleep(1000);
+
+  // 2. Splinter analyzes
+  addLog(splinter.name, 'Analyzing task...', splinter.color);
+  setContext('Router', splinter.name + ' -> ' + targetAgent.name);
+  for (let p = 0; p <= 30; p += 10) { setProgress('splinter', p); await sleep(200); }
+  await sleep(500);
+
+  // 3. Splinter delegates
+  addLog(splinter.name, 'Delegating to ' + targetAgent.name, splinter.color);
+  activateLine(task.target, true);
+  await flyMessage('splinter', task.target);
+  setWorking('splinter', false);
+  setProgress('splinter', 0);
+
+  // 4. Target agent works
+  setWorking(task.target, true);
+  showBubble(task.target, task.text);
+  addLog(targetAgent.name, 'Working on task...', targetAgent.color);
+  if (task.ctx) setContext('Context (' + targetAgent.name + ')', task.ctx);
+
+  const workTime = 2000 + Math.random() * 3000;
+  const steps = 20;
+  for (let i = 1; i <= steps; i++) {
+    setProgress(task.target, (i / steps) * 100);
+    await sleep(workTime / steps);
+  }
+
+  // 5. Complete
+  addLog(targetAgent.name, 'Task completed!', targetAgent.color);
+  showBubble(task.target, 'Done!');
+  createSparkles(document.getElementById('desk-' + task.target));
+  activateLine(task.target, false);
+
+  // 6. Report back
+  await sleep(500);
+  await flyMessage(task.target, 'splinter');
+  showBubble('splinter', 'Report received from ' + targetAgent.name);
+  addLog(splinter.name, 'Report from ' + targetAgent.name + ' received', splinter.color);
+
+  await sleep(800);
+  setWorking(task.target, false);
+  setProgress(task.target, 0);
+  setContext('Status', 'Idle - awaiting next task');
+
+  isProcessing = false;
+  if (taskQueue.length > 0) processTask(taskQueue.shift());
+}
+
+function submitTask(text) {
+  if (!text.trim()) return;
+  const target = detectTarget(text);
+  const task = { text, target, ctx: 'User input task, routed to ' + AGENTS.find(a => a.id === target).role };
+  if (isProcessing) {
+    taskQueue.push(task);
+    addLog('Queue', 'Task queued (' + taskQueue.length + ' pending)', '#78909c');
+  } else {
+    processTask(task);
+  }
+}
+
+// Events
+document.getElementById('cmdSend').onclick = () => {
+  submitTask(cmdInput.value);
+  cmdInput.value = '';
+};
+cmdInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter') { submitTask(cmdInput.value); cmdInput.value = ''; }
+});
+
+document.getElementById('demoBtn').onclick = () => {
+  const task = DEMO_TASKS[Math.floor(Math.random() * DEMO_TASKS.length)];
+  submitTask(task.text);
+  setContext('Demo Context', task.ctx);
+};
+
+// Layout
+layoutDesks();
+window.addEventListener('resize', layoutDesks);
+
+// Init log
+addLog('System', 'TMNT Tender Office online', '#00e676');
+addLog('System', 'Agents: ' + AGENTS.map(a => a.name).join(', '), '#78909c');
+setContext('Status', 'Idle - awaiting task from Clawdbot');
+
+// WebSocket bridge (attempt to connect to clawdbot gateway)
+try {
+  const params = new URLSearchParams(location.search);
+  const token = params.get('token');
+  if (token) {
+    addLog('WS', 'Gateway token detected', '#18ffff');
+  }
+} catch(e) {}
+
+})();
+</script>
+</body>
+</html>

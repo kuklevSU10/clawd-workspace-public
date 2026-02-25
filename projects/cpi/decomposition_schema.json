@@ -1,0 +1,126 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VOR Position Decomposition",
+  "description": "Structured decomposition of a construction work item (VOR position) into searchable components for price calculation",
+  "type": "object",
+  "required": ["original", "section", "work_type", "work_category", "main_material", "parameters", "unit", "search_hints"],
+  "properties": {
+    "original": {
+      "type": "string",
+      "description": "Original text of VOR position, verbatim"
+    },
+    "section": {
+      "type": "string",
+      "enum": ["кладка", "монолит", "фасад", "отделка", "кровля", "гидроизоляция", "овик", "электро", "сантехника", "благоустройство", "демонтаж", "прочее"],
+      "description": "Construction section (masonry/monolithic/facade/finishing/roofing/waterproofing/hvac/electrical/plumbing/landscaping/demolition/other)"
+    },
+    "work_type": {
+      "type": "string",
+      "description": "Type of work: кладка стен, устройство перекрытий, монтаж витражей, штукатурка, etc."
+    },
+    "work_category": {
+      "type": "string",
+      "description": "Category: каменные работы, бетонные работы, отделочные работы, кровельные работы, etc."
+    },
+    "main_material": {
+      "type": "object",
+      "description": "Primary material for this work position",
+      "required": ["name", "search_terms"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Material name as understood from VOR: кирпич КСЦ-190, бетон В25, газосиликатный блок D600, etc."
+        },
+        "search_terms": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Search terms for materials.db FTS5 (with * suffix for prefix search). Include synonyms."
+        }
+      }
+    },
+    "secondary_materials": {
+      "type": "array",
+      "description": "Additional materials needed (mortar, mesh, fasteners, etc.)",
+      "items": {
+        "type": "object",
+        "required": ["name", "search_terms"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Secondary material name"
+          },
+          "search_terms": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "Search terms for materials.db FTS5 (with * suffix)"
+          }
+        }
+      }
+    },
+    "parameters": {
+      "type": "object",
+      "description": "Numeric and categorical parameters extracted from VOR text",
+      "properties": {
+        "element": {
+          "type": "string",
+          "description": "Structural element: стена, перегородка, колонна, перекрытие, фундамент, etc."
+        },
+        "thickness_mm": {
+          "type": "number",
+          "description": "Thickness in mm if specified (120, 190, 250, 380, 510, etc.)"
+        },
+        "height_category": {
+          "type": "string",
+          "description": "Height category if specified: до 4м, до 15м, свыше 15м"
+        },
+        "area_type": {
+          "type": "string",
+          "description": "Location type: наружная, внутренняя, подвальная, кровельная"
+        },
+        "complexity": {
+          "type": "string",
+          "description": "Complexity factors: стеснённые условия, зимний период, криволинейная поверхность"
+        },
+        "layers": {
+          "type": "number",
+          "description": "Number of layers if applicable (for coatings, waterproofing, etc.)"
+        },
+        "includes_material": {
+          "type": "boolean",
+          "description": "Whether material cost is included in the work price (true if VOR says 'с материалом' or 'комплекс')"
+        },
+        "extra": {
+          "type": "object",
+          "description": "Any additional parameters specific to this work type",
+          "additionalProperties": true
+        }
+      }
+    },
+    "unit": {
+      "type": "string",
+      "description": "Unit of measurement: м2, м3, м.п., шт, т, кг, компл, etc."
+    },
+    "search_hints": {
+      "type": "object",
+      "description": "Pre-built search terms for each database (FTS5 prefix format with * suffix)",
+      "required": ["avr_terms", "material_terms", "m29_terms"],
+      "properties": {
+        "avr_terms": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Search terms for avr.db (work prices). Use * suffix for prefix matching."
+        },
+        "material_terms": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Search terms for materials.db (material prices). Use * suffix."
+        },
+        "m29_terms": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Search terms for m29.db (material consumption norms). Use * suffix."
+        }
+      }
+    }
+  }
+}

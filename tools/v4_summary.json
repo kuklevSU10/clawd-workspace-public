@@ -1,0 +1,147 @@
+{
+  "total": 0,
+  "positions": [
+    {
+      "num": "1.1.1.1",
+      "name": "Перегородки из кирпича толщ. 120 мм",
+      "unit": "м2",
+      "volume": 427.32,
+      "price": 0,
+      "subtotal": 0,
+      "surcharges": [],
+      "avr_unit": null,
+      "price_source": "avr_full_calc"
+    },
+    {
+      "num": "1.1.1.2",
+      "name": "Полнотелый влагостойкий блок 80 мм ( в кладовых учтена высот",
+      "unit": "м2",
+      "volume": 139.05,
+      "price": 0,
+      "subtotal": 0,
+      "surcharges": [],
+      "avr_unit": null,
+      "price_source": "market_fallback"
+    },
+    {
+      "num": "1.1.2.1",
+      "name": "Блоки из ячеистого бетона автоклавного твердения 625х200х250",
+      "unit": "м2",
+      "volume": 530.32,
+      "price": 0,
+      "subtotal": 0,
+      "surcharges": [],
+      "avr_unit": null,
+      "price_source": "avr_full_calc"
+    },
+    {
+      "num": "1.1.2.2",
+      "name": "Блоки из ячеистого бетона автоклавного твердения 625х200х250",
+      "unit": "м2",
+      "volume": 57.93,
+      "price": 0,
+      "subtotal": 0,
+      "surcharges": [
+        "+6% наружная"
+      ],
+      "avr_unit": null,
+      "price_source": "avr_full_calc"
+    },
+    {
+      "num": "1.1.2.3",
+      "name": "Блоки из ячеистого бетона автоклавного твердения 625х150х250",
+      "unit": "м2",
+      "volume": 19.81,
+      "price": 0,
+      "subtotal": 0,
+      "surcharges": [],
+      "avr_unit": null,
+      "price_source": "avr_full_calc"
+    },
+    {
+      "num": "1.1.2.4",
+      "name": "Блоки из ячеистого бетона автоклавного твердения 625х100х250",
+      "unit": "м2",
+      "volume": 87.71,
+      "price": 0,
+      "subtotal": 0,
+      "surcharges": [],
+      "avr_unit": null,
+      "price_source": "avr_full_calc"
+    },
+    {
+      "num": "1.1.2.5",
+      "name": "Газобетонный Блок I/600х250х250/D600/В3,5/F25 ГОСТ 31360-200",
+      "unit": "м2",
+      "volume": 12.5225,
+      "price": 0,
+      "subtotal": 0,
+      "surcharges": [
+        "+10% EI45"
+      ],
+      "avr_unit": null,
+      "price_source": "expert_analogy"
+    },
+    {
+      "num": "1.1.3.1",
+      "name": "Бетонный камень, полнотелый КСР‐ПР‐39‐100‐F50‐2200, 390х190х",
+      "unit": "м2",
+      "volume": 2311.21,
+      "price": 0,
+      "subtotal": 0,
+      "surcharges": [],
+      "avr_unit": null,
+      "price_source": "expert_calc"
+    },
+    {
+      "num": "1.1.3.2",
+      "name": "Блоки из ячеистого бетона автоклавного твердения 625х100х250",
+      "unit": "м2",
+      "volume": 602.28,
+      "price": 0,
+      "subtotal": 0,
+      "surcharges": [
+        "+12% шахты"
+      ],
+      "avr_unit": null,
+      "price_source": "avr_full_calc"
+    },
+    {
+      "num": "1.1.3.5",
+      "name": "Блоки из ячеистого бетона автоклавного твердения 625х150х250",
+      "unit": "м2",
+      "volume": 117.84,
+      "price": 0,
+      "subtotal": 0,
+      "surcharges": [],
+      "avr_unit": null,
+      "price_source": "avr_full_calc"
+    },
+    {
+      "num": "1.1.3.6",
+      "name": "Блоки из ячеистого бетона автоклавного твердения 625х200х250",
+      "unit": "м2",
+      "volume": 633.25,
+      "price": 0,
+      "subtotal": 0,
+      "surcharges": [
+        "+6% наружная"
+      ],
+      "avr_unit": null,
+      "price_source": "avr_full_calc"
+    },
+    {
+      "num": "1.1.15",
+      "name": "Шахты  (Газобетон 200)",
+      "unit": "м2",
+      "volume": 123.82,
+      "price": 0,
+      "subtotal": 0,
+      "surcharges": [
+        "+12% шахты"
+      ],
+      "avr_unit": null,
+      "price_source": "avr_full_calc"
+    }
+  ]
+}

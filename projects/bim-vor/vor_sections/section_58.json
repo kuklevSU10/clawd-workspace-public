@@ -1,0 +1,36 @@
+{
+  "section_id": "58",
+  "section_name": "Устройство наружных ограждающих конструкций",
+  "positions": [
+    {
+      "row_index": 238,
+      "name": "Устройство наружных стен (включая парапеты и строения на кровле)",
+      "unit": "м3",
+      "qty_client": 884,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 239,
+      "name": "Кладка наружных стен из кирпича, кирпич керамический полнотелый М150, толщ. 250 мм на цем.-песч. р-ре М100",
+      "unit": "м3",
+      "qty_client": 819,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 240,
+      "name": "Кладка перегородок из кирпича, кирпич керамический полнотелый М150, толщ. 250 мм на цем.-песч. р-ре М100",
+      "unit": "м3",
+      "qty_client": 65,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    }
+  ]
+}

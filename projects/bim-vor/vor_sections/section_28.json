@@ -1,0 +1,16 @@
+{
+  "section_id": "28",
+  "section_name": "Устройство бетонной подготовки",
+  "positions": [
+    {
+      "row_index": 102,
+      "name": "Устройство бетонной подготовки ленточного фундамента из бетона В7,5 толщиной 100 мм",
+      "unit": "м3",
+      "qty_client": 2,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    }
+  ]
+}

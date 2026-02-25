@@ -1,0 +1,16 @@
+import urllib.request, json, time
+
+t0 = time.time()
+body = json.dumps({"jsonrpc":"2.0","id":1,"method":"tools/call",
+    "params":{"name":"get_model_info","arguments":{}}}).encode()
+req = urllib.request.Request("http://localhost:8000/mcp", data=body,
+    headers={"Content-Type":"application/json","Accept":"application/json"})
+try:
+    with urllib.request.urlopen(req, timeout=60) as r:
+        d = json.loads(r.read())
+        t = d["result"]["content"][0]["text"]
+        print("Elapsed:", round(time.time()-t0, 1), "s")
+        print("Result:", t[:300])
+except Exception as e:
+    print("Elapsed:", round(time.time()-t0, 1), "s")
+    print("Error:", e)

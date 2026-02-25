@@ -1,0 +1,16 @@
+{
+  "section_id": "24",
+  "section_name": "Устройство швов бетонирования",
+  "positions": [
+    {
+      "row_index": 89,
+      "name": "Бентонитовый шнур фундаментной ж/б плиты Технониколь 20х25",
+      "unit": "мп",
+      "qty_client": 430,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

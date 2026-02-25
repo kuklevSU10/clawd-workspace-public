@@ -1,0 +1,46 @@
+{
+  "section_id": "06",
+  "section_name": "Установка информационных щитов",
+  "positions": [
+    {
+      "row_index": 21,
+      "name": "Установка информационного щита",
+      "unit": "шт",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "LOW",
+      "status": "pending"
+    },
+    {
+      "row_index": 22,
+      "name": "Установка пожарного щита",
+      "unit": "шт",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "LOW",
+      "status": "pending"
+    },
+    {
+      "row_index": 23,
+      "name": "Паспорт безопасности объекта",
+      "unit": "шт",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "LOW",
+      "status": "pending"
+    },
+    {
+      "row_index": 24,
+      "name": "Устройство противопожарной стены из блоков ФБС",
+      "unit": "м3",
+      "qty_client": 19.88,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    }
+  ]
+}

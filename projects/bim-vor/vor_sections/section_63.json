@@ -1,0 +1,46 @@
+{
+  "section_id": "63",
+  "section_name": "Спецификации металлических элементов перемычек",
+  "positions": [
+    {
+      "row_index": 261,
+      "name": "Арматура  Ø 16 А 500C",
+      "unit": "тн",
+      "qty_client": 1.51,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 262,
+      "name": "Уголок L125Х8",
+      "unit": "тн",
+      "qty_client": 6.08,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 263,
+      "name": "Уголок L110Х8",
+      "unit": "тн",
+      "qty_client": 0.49,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 264,
+      "name": "Уголок L200Х12. Длина 120мм (столик)",
+      "unit": "тн",
+      "qty_client": 0.22,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

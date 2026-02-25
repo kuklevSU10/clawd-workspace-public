@@ -1,0 +1,21 @@
+{
+  "host_walls_250": [],
+  "linked_files": [
+    {
+      "loaded": true,
+      "walls_250_count": 0,
+      "name": "Холодов 4-кровля Поликлиника (2)",
+      "walls_250_vol": 0.0,
+      "element_count": 10569,
+      "walls_250_sample": []
+    },
+    {
+      "loaded": true,
+      "walls_250_count": 0,
+      "name": "Жук Поликлиника ПЧ.0006",
+      "walls_250_vol": 0.0,
+      "element_count": 8150,
+      "walls_250_sample": []
+    }
+  ]
+}

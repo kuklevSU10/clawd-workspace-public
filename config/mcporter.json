@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "revit-mcp": {
+      "command": "python",
+      "args": ["C:\\Users\\kuklev.d.s\\clawd\\projects\\revit-openclaw\\mcp-server-for-revit-python\\main.py"]
+    },
+    "revit-docs": {
+      "command": "python",
+      "args": ["C:\\Users\\kuklev.d.s\\clawd\\projects\\revit-openclaw\\revit-docs-mcp\\main.py"]
+    }
+  },
+  "imports": []
+}

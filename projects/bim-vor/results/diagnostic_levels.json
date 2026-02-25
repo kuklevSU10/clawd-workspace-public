@@ -1,0 +1,55 @@
+{
+  "element_counts_by_level": {
+    "447522|Этаж 3": {
+      "level_id": 447522,
+      "level_name": "Этаж 3",
+      "Floors": 2,
+      "Walls": 427,
+      "Columns": 50
+    },
+    "9124|Этаж 1": {
+      "level_id": 9124,
+      "level_name": "Этаж 1",
+      "Floors": 0,
+      "Walls": 436,
+      "Columns": 63
+    },
+    "9345|Этаж 2": {
+      "level_id": 9345,
+      "level_name": "Этаж 2",
+      "Floors": 1,
+      "Walls": 393,
+      "Columns": 91
+    }
+  },
+  "levels": [
+    {
+      "elevation_mm": -150.0,
+      "elevation_m": -0.15,
+      "name": "Этаж 1",
+      "id": 9124,
+      "underground": true
+    },
+    {
+      "elevation_mm": 3750.0,
+      "elevation_m": 3.75,
+      "name": "Этаж 2",
+      "id": 9345,
+      "underground": false
+    },
+    {
+      "elevation_mm": 7650.0,
+      "elevation_m": 7.65,
+      "name": "Этаж 3",
+      "id": 447522,
+      "underground": false
+    },
+    {
+      "elevation_mm": 11550.0,
+      "elevation_m": 11.55,
+      "name": "Этаж 4",
+      "id": 611369,
+      "underground": false
+    }
+  ]
+}

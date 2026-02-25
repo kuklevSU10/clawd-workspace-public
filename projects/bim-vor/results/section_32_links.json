@@ -1,0 +1,21 @@
+{
+  "link_count": 2,
+  "links": [
+    {
+      "walls": {},
+      "loaded": true,
+      "name": "Холодов 4-кровля Поликлиника (2).rvt",
+      "columns": 0,
+      "col_vol": 0.0,
+      "underground_levels": 0
+    },
+    {
+      "walls": {},
+      "loaded": true,
+      "name": "Жук Поликлиника ПЧ.0006.rvt",
+      "columns": 0,
+      "col_vol": 0.0,
+      "underground_levels": 2
+    }
+  ]
+}

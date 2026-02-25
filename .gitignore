@@ -1,0 +1,61 @@
+# Secrets and credentials
+*.key
+*.pem
+client_secret.json
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*~
+
+# Node modules if any
+node_modules/
+
+# Build artifacts
+dist/
+build/
+
+tools/skills-browse/
+
+# Large databases (exceed GitHub 100MB limit)
+data/avr.db
+data/materials.db
+data/m29.db
+
+# Large binary files
+*.npz
+*.duckdb
+projects/revit-openclaw/revit-docs-mcp/data/tbc_blog/
+
+# Large cache/DB files - not for git
+projects/revit-openclaw/revit-docs-mcp/cache/docs.db
+projects/revit-openclaw/revit-docs-mcp/data/tbc_blog/
+data/ops.db
+
+__pycache__/
+*.pyc
+*.pyo
+
+# Google workspace credentials (OAuth tokens - never commit)
+.gworkspace/
+
+# Temporary agent scripts
+tools/tmp_*.py
+tools/tmp_*.cjs
+tools/tmp_*.js
+
+# OAuth tokens and credentials (NEVER commit)
+.gworkspace/
+backups/*/credentials/
+backups/*/.claude/.credentials.json
+backups/*/.claude/.env
+backups/*/clawdbot.json
+tools/tmp_*_token*
+tools/tmp_inject*
+tools/tmp_config_token*

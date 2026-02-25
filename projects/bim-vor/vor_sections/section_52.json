@@ -1,0 +1,46 @@
+{
+  "section_id": "52",
+  "section_name": "Устройство деформационных швов",
+  "positions": [
+    {
+      "row_index": 203,
+      "name": "Устройство бентонитного шнура \"Технониколь\" 20х25",
+      "unit": "мп",
+      "qty_client": 28.2,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 204,
+      "name": "Устройство шпонки Аквастоп ДЗС-140/50-2/40 с набухающим профилем",
+      "unit": "мп",
+      "qty_client": 27.5,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 205,
+      "name": "Устройство компенсатора, полоса из оцинкованной стали 0.9х300",
+      "unit": "мп",
+      "qty_client": 27.5,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 206,
+      "name": "Устройство утепления из пеноплекса ГЕО, толщ. 50 мм",
+      "unit": "м3",
+      "qty_client": 0.51,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "section_id": "62",
+  "section_name": "Элементы крепления перегородок к потолку",
+  "positions": [
+    {
+      "row_index": 256,
+      "name": "Гнутый равнополочный швеллер 140х80х4. L=80мм",
+      "unit": "тн",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 257,
+      "name": "Монтажный дюбель-гвоздь для монтажного пистолета UNION 4,5/60",
+      "unit": "шт",
+      "qty_client": 1390,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 258,
+      "name": "Упругая прокладка- пенопропилен толщ.20мм шир. 50",
+      "unit": "мп",
+      "qty_client": 3260,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 259,
+      "name": "\"Вилатерм\" D50мм (или аналог)",
+      "unit": "мп",
+      "qty_client": 6520,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

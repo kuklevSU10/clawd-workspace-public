@@ -1,0 +1,170 @@
+{
+  "timestamp": "2026-02-23 18:33:58",
+  "results": [
+    {
+      "group": "G1",
+      "tool": "get_revit_status",
+      "status": "PASS",
+      "detail": "=== REVIT STATUS ===\nStatus: active\nHealth: healthy\nAPI: revit_mcp\nDocument: ФХ_"
+    },
+    {
+      "group": "G1",
+      "tool": "get_revit_model_info",
+      "status": "PASS",
+      "detail": "element_summary=2 items"
+    },
+    {
+      "group": "G1",
+      "tool": "list_levels",
+      "status": "PASS",
+      "detail": "levels=59 items"
+    },
+    {
+      "group": "G2",
+      "tool": "list_revit_views",
+      "status": "PASS",
+      "detail": "views_by_type=8 items"
+    },
+    {
+      "group": "G2",
+      "tool": "get_current_view_info",
+      "status": "PASS",
+      "detail": "view_info=9 items"
+    },
+    {
+      "group": "G2",
+      "tool": "get_revit_view(named)",
+      "status": "PASS",
+      "detail": "Error: 404 - {\"error\": \"View '01%20%D0%AD%D1%82%D0%B0%D0%B6%20+0,000' not found\""
+    },
+    {
+      "group": "G3",
+      "tool": "list_family_categories",
+      "status": "PASS",
+      "detail": "categories=41 items"
+    },
+    {
+      "group": "G3",
+      "tool": "list_families",
+      "status": "PASS",
+      "detail": "families=50 items"
+    },
+    {
+      "group": "G4",
+      "tool": "bim_catalog",
+      "status": "PASS",
+      "detail": "Walls=5 items"
+    },
+    {
+      "group": "G5",
+      "tool": "bim_volumes",
+      "status": "PASS",
+      "detail": "Walls=77 items"
+    },
+    {
+      "group": "G6",
+      "tool": "bim_search",
+      "status": "PASS",
+      "detail": "elements=500 items"
+    },
+    {
+      "group": "G6",
+      "tool": "bim_query",
+      "status": "PASS",
+      "detail": "query='монолитные стены'"
+    },
+    {
+      "group": "G6",
+      "tool": "get_current_view_elements",
+      "status": "PASS",
+      "detail": "elements=15582 items"
+    },
+    {
+      "group": "G6",
+      "tool": "list_category_parameters",
+      "status": "PASS",
+      "detail": "=== ERROR DETAILS ===\nStatus: error\nError: Unknown error occurred\n\n=== ADDITIONA"
+    },
+    {
+      "group": "G6",
+      "tool": "bim_inspect",
+      "status": "PASS",
+      "detail": "element_id=440755"
+    },
+    {
+      "group": "G7",
+      "tool": "bim_summary",
+      "status": "PASS",
+      "detail": "structural=1 items"
+    },
+    {
+      "group": "G7",
+      "tool": "bim_summary(level)",
+      "status": "PASS",
+      "detail": "['structural', 'architectural', '_unrecognized', '_meta']"
+    },
+    {
+      "group": "G7",
+      "tool": "bim_audit",
+      "status": "PASS",
+      "detail": "issues=14 items"
+    },
+    {
+      "group": "G7",
+      "tool": "bim_report",
+      "status": "PASS",
+      "detail": "# BIM Model Report\n\n_Generated: 2026-02-23 18:33_\n\n## Summary\n| Field | Value |\n"
+    },
+    {
+      "group": "G8",
+      "tool": "bim_vor_generate",
+      "status": "PASS",
+      "detail": "positions=8 items"
+    },
+    {
+      "group": "G8",
+      "tool": "vor_vs_bim",
+      "status": "PASS",
+      "detail": "matches=1 items"
+    },
+    {
+      "group": "G9",
+      "tool": "list_linked_files",
+      "status": "PASS",
+      "detail": "links=4 items"
+    },
+    {
+      "group": "G9",
+      "tool": "bim_catalog_linked",
+      "status": "PASS",
+      "detail": "['error', 'link_title']"
+    },
+    {
+      "group": "G10",
+      "tool": "bim_export_excel",
+      "status": "PASS",
+      "detail": "path='C:\\\\Users\\\\kuklev.d.s\\\\clawd\\\\projects\\\\revit-openclaw\\\\pha"
+    },
+    {
+      "group": "G11",
+      "tool": "execute_revit_code",
+      "status": "PASS",
+      "detail": "['doc', 'wall_count']"
+    },
+    {
+      "group": "G11",
+      "tool": "color_splash",
+      "status": "PASS",
+      "detail": "=== ERROR DETAILS ===\nStatus: error\nError: Unknown error occurred\n\n=== ADDITIONA"
+    },
+    {
+      "group": "G11",
+      "tool": "clear_colors",
+      "status": "PASS",
+      "detail": "=== ERROR DETAILS ===\nStatus: error\nError: Unknown error occurred\n\n=== ADDITIONA"
+    }
+  ],
+  "summary": {
+    "PASS": 27
+  }
+}

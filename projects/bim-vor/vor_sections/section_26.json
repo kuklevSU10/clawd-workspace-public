@@ -1,0 +1,26 @@
+{
+  "section_id": "26",
+  "section_name": "Устройство горизонтальной гидроизоляции фундаментной плиты",
+  "positions": [
+    {
+      "row_index": 94,
+      "name": "Устройство битумного праймера фундаментной ж/б плиты, 0,25кг/м2",
+      "unit": "м2",
+      "qty_client": 2110,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 95,
+      "name": "Устройство оклеечной гидроизоляции фундаментной ж/б плиты \"Техноэласт Фундамент\", 2 слоя",
+      "unit": "м2",
+      "qty_client": 2110,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

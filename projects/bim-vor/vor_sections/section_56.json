@@ -1,0 +1,46 @@
+{
+  "section_id": "56",
+  "section_name": "Устройство монолитных ж/б конструкций лестничных маршей и площадок надземной части",
+  "positions": [
+    {
+      "row_index": 224,
+      "name": "Бетонирование монолитных ж/б конструкций лестничных маршей надземной части толщ. 200 мм из бетона В25 W4 F75",
+      "unit": "м3",
+      "qty_client": 64.6,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 225,
+      "name": "Армирование монолитных ж/б конструкций лестничных маршей надземной части толщ. 200 мм",
+      "unit": "тн",
+      "qty_client": 9.11,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 226,
+      "name": "Бетонирование монолитных ж/б конструкций лестничных площадок надземной части толщ. 200 из бетона В25 W4 F75",
+      "unit": "м3",
+      "qty_client": 35.93,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 227,
+      "name": "Армирование монолитных ж/б конструкций лестничных площадок надземной части толщ. 200 мм",
+      "unit": "тн",
+      "qty_client": 3.3,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

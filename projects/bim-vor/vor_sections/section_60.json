@@ -1,0 +1,46 @@
+{
+  "section_id": "60",
+  "section_name": "Фахверк в кирпичных перегородках",
+  "positions": [
+    {
+      "row_index": 249,
+      "name": "Швеллер 14П сталь С245",
+      "unit": "тн",
+      "qty_client": 1.67,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 250,
+      "name": "Прокат листовой, б=4 мм",
+      "unit": "тн",
+      "qty_client": 0.08,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 251,
+      "name": "Арматура ∅6А240",
+      "unit": "тн",
+      "qty_client": 0.32,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 252,
+      "name": "Распорные анкера М12",
+      "unit": "шт",
+      "qty_client": 296,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

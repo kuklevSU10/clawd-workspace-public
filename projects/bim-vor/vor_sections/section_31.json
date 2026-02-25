@@ -1,0 +1,26 @@
+{
+  "section_id": "31",
+  "section_name": "Устройство вертикальной гидроизоляции ленточного фундамента",
+  "positions": [
+    {
+      "row_index": 109,
+      "name": "Устройство обмазочной гидроизоляции ленточного фундамента,полимерно-битумная мастика 0,25кг/м2",
+      "unit": "м2",
+      "qty_client": 81.47999999999999,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 110,
+      "name": "Монолитные ж/б конструкции подземной части",
+      "unit": "м3",
+      "qty_client": 789.87,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    }
+  ]
+}

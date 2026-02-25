@@ -1,0 +1,83 @@
+---
+session: general
+date: 2026-02-16
+status: complete
+outcome: PARTIAL_PLUS
+---
+
+goal: Fix recurring Telegram bot session corruption (tool_use_id mismatch) + set 59min Opus timeout
+now: Monitor bot stability; verify session-transcript-repair.js patch prevents future corruption; re-apply patches after npm update
+
+test: |
+  # Verify gateway is running
+  npx clawdbot gateway status 2>&1 | grep "RPC probe: ok"
+  # Send message to Telegram bot and verify response
+
+done_this_session:
+  - task: Diagnosed root cause of repeated session corruption (3 resets needed)
+    files: [C:\Users\kuklev.d.s\.clawdbot\agents\main\sessions\f1eda33a-1b9e-4b51-ade3-af1d7a6bb783.jsonl.bak.corrupt]
+  - task: Patched session-transcript-repair.js to strip partial tool calls from terminated assistant messages
+    files: [C:\Users\kuklev.d.s\AppData\Roaming\npm\node_modules\clawdbot\dist\agents\session-transcript-repair.js]
+  - task: Set agent timeout to 59 minutes (3540s) for Opus long-thinking support
+    files: [C:\Users\kuklev.d.s\.clawdbot\clawdbot.json]
+  - task: Archived 3 corrupted session files (.bak.corrupt, .bak2.corrupt, .bak3.corrupt)
+    files: []
+
+blockers: []
+
+questions:
+  - Does Cloud Code Assist (anthropic:claude-cli OAuth) have its own streaming timeout that could terminate Opus responses regardless of agent timeoutSeconds?
+  - Should both patches (monitor.js + session-transcript-repair.js) be reported upstream to clawdbot?
+
+decisions:
+  - patch_transcript_repair: "Added terminated-response handling to repairToolUseResultPairing(). When assistant has stopReason=error + errorMessage=terminated, strip all toolCall blocks from content and drop orphaned toolResults. Replaces with [Response was interrupted] text placeholder."
+  - global_timeout_59min: "Set agents.defaults.timeoutSeconds=3540. Per-model timeout not supported in clawdbot, but global 59min won't hurt Sonnet (finishes faster)."
+  - keep_opus_available: "User explicitly wants Opus despite longer thinking. Fixed infrastructure to support it rather than downgrading to Sonnet."
+
+findings:
+  - corruption_root_cause: "NOT compaction. When Opus streams a long response (~4min thinking+writing), the response gets terminated mid-tool-call. The toolCall block has partialJson (incomplete arguments). Clawdbot's session-transcript-repair inserts synthetic toolResult, but Anthropic API rejects it because the partial tool_use block is malformed. Session is permanently dead - every subsequent message hits the same error."
+  - termination_source: "Still unclear. Default agent timeout is 600s (10min), but response was terminated after ~4min. Possibly Cloud Code Assist backend timeout, or typing TTL side-effect. The 59min timeout setting may not fix this if CCA has its own limit."
+  - repair_function_gap: "session-transcript-repair.js:94-99 only extracted tool call IDs and ensured matching results existed. It didn't handle the case where tool_use itself was invalid (partial/terminated). The API sees valid-looking tool_use_id but rejects the malformed tool_use block."
+  - session_file_format: "Session JSONL has toolCall blocks with both 'arguments' (parsed object) and 'partialJson' (raw incomplete string). The 'arguments' looks valid but content is truncated. API serialization layer may not handle this correctly."
+
+worked:
+  - "Patching repairToolUseResultPairing() to detect stopReason=error + errorMessage=terminated and strip tool calls"
+  - "Setting timeoutSeconds in agents.defaults config (read by resolveAgentTimeoutSeconds in timeout.js:4)"
+  - "Archiving corrupted session files to .bak.corrupt for clean restart"
+
+failed:
+  - "Previous session resets (3 times) without fixing root cause - corruption kept recurring because the patch was missing"
+  - "Typing TTL (2min) only controls typing indicator, does NOT cause the termination"
+
+next:
+  - Monitor if 59min timeout prevents termination, or if CCA backend has its own limit
+  - Test that session-transcript-repair.js patch survives a terminated Opus response (send complex task to bot, observe if session recovers)
+  - Consider creating a postinstall script to re-apply both node_modules patches after npm update
+  - Report upstream bugs to clawdbot - (1) monitor.js fetch error handling (2) session-transcript-repair partial tool calls
+  - Investigate if direct Anthropic API key (vs CCA OAuth) would avoid the streaming termination issue
+
+files:
+  created:
+    - C:\Users\kuklev.d.s\clawd\thoughts\shared\handoffs\general\2026-02-16_18-07_session-corruption-fix.yaml
+  modified:
+    - C:\Users\kuklev.d.s\.clawdbot\clawdbot.json  # Added timeoutSeconds: 3540
+    - C:\Users\kuklev.d.s\AppData\Roaming\npm\node_modules\clawdbot\dist\agents\session-transcript-repair.js  # Patched terminated tool call handling
+  archived:
+    - C:\Users\kuklev.d.s\.clawdbot\agents\main\sessions\f1eda33a-1b9e-4b51-ade3-af1d7a6bb783.jsonl.bak.corrupt
+    - C:\Users\kuklev.d.s\.clawdbot\agents\main\sessions\27e86620-4cc5-4d23-8bd9-0ba25fb937e6.jsonl.bak2.corrupt
+    - C:\Users\kuklev.d.s\.clawdbot\agents\main\sessions\27e86620-4cc5-4d23-8bd9-0ba25fb937e6.jsonl.bak3.corrupt
+
+patch_details:
+  session_transcript_repair:
+    file: C:\Users\kuklev.d.s\AppData\Roaming\npm\node_modules\clawdbot\dist\agents\session-transcript-repair.js
+    location: "After line 94 (const assistant = msg;), before extractToolCallsFromAssistant()"
+    logic: |
+      if (assistant.stopReason === "error" && assistant.errorMessage === "terminated") {
+        - Filter out toolCall/toolUse/functionCall blocks from content
+        - Replace with [Response was interrupted] if content becomes empty
+        - Skip past orphaned toolResult messages
+        - Mark as changed so repair output reflects the fix
+      }
+  monitor_js:
+    file: C:\Users\kuklev.d.s\AppData\Roaming\npm\node_modules\clawdbot\dist\telegram\monitor.js
+    note: "Patched in previous session - catches transient fetch errors from grammyjs. Still active."

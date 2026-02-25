@@ -1,0 +1,16 @@
+{
+  "section_id": "03",
+  "section_name": "Дендрология",
+  "positions": [
+    {
+      "row_index": 12,
+      "name": "Вырубка (сохранение) деревьев и кустарников, корчевка пней с вывозом и утилизацией",
+      "unit": "компл",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

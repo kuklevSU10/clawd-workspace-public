@@ -1,0 +1,46 @@
+{
+  "section_id": "55",
+  "section_name": "Устройство монолитных ж/б перекрытий и балок надземной части",
+  "positions": [
+    {
+      "row_index": 219,
+      "name": "Бетонирование монолитных ж/б перекрытий надземной части толщ. 230 мм из бетона В25 W4 F75",
+      "unit": "м3",
+      "qty_client": 1796,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 220,
+      "name": "Армирование монолитных ж/б перекрытий надземной части толщ. 230 мм",
+      "unit": "тн",
+      "qty_client": 238.87,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 221,
+      "name": "Бетонирование монолитных ж/б балок надземной части 250х520(h) из бетона В25 W4 F75",
+      "unit": "м3",
+      "qty_client": 164.32,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 222,
+      "name": "Армирование монолитных ж/б  балок надземной части 250х520(h)",
+      "unit": "тн",
+      "qty_client": 39.44,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

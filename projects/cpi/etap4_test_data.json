@@ -1,0 +1,759 @@
+[
+  {
+    "index": 1,
+    "name": "Кладка стен толщиной 510мм из блоков КСЦ-190",
+    "unit": "м3",
+    "quantity": 0.0,
+    "decomposition": {
+      "original": "Кладка стен толщиной 510мм из блоков КСЦ-190",
+      "section": "кладка",
+      "work_type": "кладка стен",
+      "work_category": "каменные работы",
+      "main_material": {
+        "name": "блок керамзитобетонный КСЦ-190",
+        "search_terms": [
+          "КСЦ*",
+          "КСЦ-190*",
+          "керамзитобетон* блок*",
+          "блок* легкобетон*",
+          "блок* стенов*",
+          "блок* полнотел*"
+        ]
+      },
+      "secondary_materials": [
+        {
+          "name": "раствор кладочный",
+          "search_terms": [
+            "раствор* кладоч*",
+            "раствор* цементн*",
+            "раствор* цпс*"
+          ]
+        },
+        {
+          "name": "сетка кладочная",
+          "search_terms": [
+            "сетк* кладоч*",
+            "сетк* армир*"
+          ]
+        }
+      ],
+      "parameters": {
+        "element": "стена",
+        "thickness_mm": 510,
+        "includes_material": true,
+        "extra": {
+          "block_type": "КСЦ-190",
+          "note": "толщина 510мм — кратна блоку 190мм, примерно 2,5 блока + швы"
+        }
+      },
+      "unit": "м3",
+      "search_hints": {
+        "avr_terms": [
+          "кладк* стен* 510*",
+          "кладк* блок* КСЦ*",
+          "кладк* КСЦ*",
+          "кладк* керамзитобетон*"
+        ],
+        "material_terms": [
+          "КСЦ*",
+          "КСЦ-190*",
+          "керамзитобетон* блок*",
+          "блок* стенов*"
+        ],
+        "m29_terms": [
+          "кладк* стен*",
+          "кладк* блок*",
+          "кладк* КСЦ*"
+        ]
+      }
+    },
+    "total_price": 7440.395946636843,
+    "labour_cost": 7040.0,
+    "main_material_cost": 33.18002041035557,
+    "secondary_materials_cost": 367.21592622648797,
+    "materials_detail": [
+      {
+        "name": "блок керамзитобетонный КСЦ-190",
+        "unit_price": 85.0,
+        "norm": 0.39035318129830077,
+        "cost": 33.18002041035557,
+        "source": "m29.db+materials.db",
+        "is_main": true
+      },
+      {
+        "name": "Сетка базальтовая кладочная 25*25 (м2)",
+        "unit_price": 71.25,
+        "norm": 0.4,
+        "cost": 28.500031609558732,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Сетка сварная (кладочная/штукатурная) яч. 20х20х1,2 оц. (м2)",
+        "unit_price": 182.0,
+        "norm": 0.7,
+        "cost": 57.18924947304525,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Сетка сварная (кладочная/штукатурная) яч. 10х10х0,5 оц. (м2)",
+        "unit_price": 80.2,
+        "norm": 1.0,
+        "cost": 80.19984012789769,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Сетка сварная (кладочная) яч. 50х50х3 (м2)",
+        "unit_price": 129.0,
+        "norm": 0.35,
+        "cost": 45.15670910871694,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Сетка базальтовая СБНП Мосбазальт 50 яч. 25х25 ш.100 (м2)",
+        "unit_price": 69.0,
+        "norm": 1.0,
+        "cost": 48.13951381549147,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Прочие (115 поз.)",
+        "unit_price": 0.0,
+        "norm": 0.0,
+        "cost": 108.0305820917779,
+        "source": "m29.db",
+        "is_main": false
+      }
+    ],
+    "method": "full_calc",
+    "confidence": 0.63,
+    "color": "yellow",
+    "deviation_pct": 5.687442423818797,
+    "historical_median": 7040.0,
+    "historical_range": [
+      7040.0,
+      7040.0
+    ],
+    "historical_count": 192,
+    "flags": [],
+    "warnings": [],
+    "search_levels": {
+      "material_level": 3,
+      "norm_level": 1,
+      "labour_level": 4
+    },
+    "line_total": 0.0,
+    "elapsed_ms": 39.40129280090332,
+    "error": "",
+    "category": "masonry"
+  },
+  {
+    "index": 2,
+    "name": "Бетонирование монолитных стен толщиной 200мм",
+    "unit": "м3",
+    "quantity": 0.0,
+    "decomposition": {
+      "original": "Бетонирование монолитных стен толщиной 200мм",
+      "section": "монолит",
+      "work_type": "бетонирование монолитных стен",
+      "work_category": "бетонные работы",
+      "main_material": {
+        "name": "бетон товарный",
+        "search_terms": [
+          "бетон*",
+          "бетон* В25*",
+          "бетон* В30*",
+          "бетон* М350*",
+          "бетон* М300*",
+          "бетон* товарн*"
+        ]
+      },
+      "secondary_materials": [
+        {
+          "name": "арматура",
+          "search_terms": [
+            "арматур*",
+            "арматур* А500*",
+            "арматур* А400*"
+          ]
+        },
+        {
+          "name": "опалубка стен",
+          "search_terms": [
+            "опалубк* стен*",
+            "опалубк* монолит*",
+            "опалубк*"
+          ]
+        },
+        {
+          "name": "вязальная проволока",
+          "search_terms": [
+            "проволок* вязальн*",
+            "проволок* вязк*"
+          ]
+        }
+      ],
+      "parameters": {
+        "element": "стена",
+        "thickness_mm": 200,
+        "includes_material": false,
+        "extra": {
+          "construction_type": "монолитная"
+        }
+      },
+      "unit": "м3",
+      "search_hints": {
+        "avr_terms": [
+          "бетонирован* стен* 200*",
+          "бетонирован* монолит* стен*",
+          "монолит* стен* 200*"
+        ],
+        "material_terms": [
+          "бетон* В25*",
+          "бетон* В30*",
+          "бетон* М350*",
+          "бетон* товарн*"
+        ],
+        "m29_terms": [
+          "бетонирован* стен*",
+          "монолит* стен*",
+          "бетон* стен*"
+        ]
+      }
+    },
+    "total_price": 59206.67908285959,
+    "labour_cost": 47985.69,
+    "main_material_cost": 7300.0,
+    "secondary_materials_cost": 3920.9890828595867,
+    "materials_detail": [
+      {
+        "name": "бетон товарный",
+        "unit_price": 7300.0,
+        "norm": 1.0,
+        "cost": 7300.0,
+        "source": "materials.db",
+        "is_main": true
+      },
+      {
+        "name": "Смесь сухая (ремонтная) Procrete LR600 (кг)",
+        "unit_price": 43.0,
+        "norm": 1.0,
+        "cost": 3920.9890828595867,
+        "source": "m29.db",
+        "is_main": false
+      }
+    ],
+    "method": "full_calc",
+    "confidence": 0.765,
+    "color": "yellow",
+    "deviation_pct": 23.384031953817043,
+    "historical_median": 47985.69,
+    "historical_range": [
+      47985.69,
+      49203.75
+    ],
+    "historical_count": 19,
+    "flags": [
+      "WIDE_PRICE_RANGE"
+    ],
+    "warnings": [
+      "WIDE_PRICE_RANGE"
+    ],
+    "search_levels": {
+      "material_level": 1,
+      "norm_level": 1,
+      "labour_level": 1
+    },
+    "line_total": 0.0,
+    "elapsed_ms": 16.498804092407227,
+    "error": "",
+    "category": "monolith"
+  },
+  {
+    "index": 3,
+    "name": "Утепление фасада минераловатными плитами 150мм",
+    "unit": "м2",
+    "quantity": 0.0,
+    "decomposition": {
+      "original": "Утепление фасада минераловатными плитами 150мм",
+      "section": "фасад",
+      "work_type": "утепление фасада",
+      "work_category": "фасадные работы",
+      "main_material": {
+        "name": "плита минераловатная 150мм",
+        "search_terms": [
+          "минераловатн* плит*",
+          "плит* минеральн*ват*",
+          "вата* минеральн*",
+          "плит* теплоизол*",
+          "rockwool*",
+          "технониколь*"
+        ]
+      },
+      "secondary_materials": [
+        {
+          "name": "клей для минваты",
+          "search_terms": [
+            "клей* минват*",
+            "клей* теплоизол*",
+            "клей* фасадн*",
+            "смес* клеев*"
+          ]
+        },
+        {
+          "name": "дюбель тарельчатый",
+          "search_terms": [
+            "дюбел* тарелч*",
+            "дюбел* фасадн*",
+            "дюбел* грибок*",
+            "крепеж* теплоизол*"
+          ]
+        },
+        {
+          "name": "грунтовка",
+          "search_terms": [
+            "грунтовк*",
+            "грунт* глубок*",
+            "грунт* фасадн*"
+          ]
+        }
+      ],
+      "parameters": {
+        "element": "фасад",
+        "thickness_mm": 150,
+        "area_type": "наружная",
+        "includes_material": false,
+        "extra": {
+          "insulation_type": "минераловатные плиты",
+          "system": "вентилируемый или мокрый фасад"
+        }
+      },
+      "unit": "м2",
+      "search_hints": {
+        "avr_terms": [
+          "утеплен* фасад* минерал*",
+          "утеплен* фасад* 150*",
+          "утеплен* минерал* плит*"
+        ],
+        "material_terms": [
+          "минераловатн* плит*",
+          "плит* минеральн*",
+          "вата* минеральн* фасадн*"
+        ],
+        "m29_terms": [
+          "утеплен* фасад*",
+          "утеплен* минерал*"
+        ]
+      }
+    },
+    "total_price": 977.8169752927736,
+    "labour_cost": 300.0,
+    "main_material_cost": 587.8169752927736,
+    "secondary_materials_cost": 90.0,
+    "materials_detail": [
+      {
+        "name": "плита минераловатная 150мм",
+        "unit_price": 9195.22,
+        "norm": 0.0639263634032436,
+        "cost": 587.8169752927736,
+        "source": "m29.db+materials.db",
+        "is_main": true
+      },
+      {
+        "name": "Дюбель для изоляции (гриб) 10*220 мет.гвоздем (шт)",
+        "unit_price": 11.71,
+        "norm": 1.05,
+        "cost": 117.09996971532405,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Дюбель для изоляции (гриб) 10*160 мет.гвоздем (шт)",
+        "unit_price": 8.46,
+        "norm": 1.0,
+        "cost": 68.23996402877697,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Дюбель для изоляции (гриб) 10*190 мет.гвоздем (шт)",
+        "unit_price": 10.37,
+        "norm": 4.165,
+        "cost": 46.628648341949315,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Дюбель для изоляции (гриб) 10*180 мет.гвоздем (шт)",
+        "unit_price": 9.44,
+        "norm": 5.0,
+        "cost": 46.60001443209698,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Дюбель для изоляции (гриб) 10*200 мет.гвоздем (шт)",
+        "unit_price": 12.5,
+        "norm": 1.0,
+        "cost": 12.80000751145497,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Прочие (30 поз.)",
+        "unit_price": 0.0,
+        "norm": 0.0,
+        "cost": 369.3171858714534,
+        "source": "m29.db",
+        "is_main": false
+      }
+    ],
+    "method": "full_calc",
+    "confidence": 0.36,
+    "color": "red",
+    "deviation_pct": 146.92347860928626,
+    "historical_median": 396.0,
+    "historical_range": [
+      330.0,
+      450.0
+    ],
+    "historical_count": 490,
+    "flags": [
+      "EXTREME_DEVIATION",
+      "WIDE_PRICE_RANGE"
+    ],
+    "warnings": [
+      "SECONDARY_CAPPED:661->90",
+      "WIDE_PRICE_RANGE"
+    ],
+    "search_levels": {
+      "material_level": 1,
+      "norm_level": 1,
+      "labour_level": 1
+    },
+    "line_total": 0.0,
+    "elapsed_ms": 43.33686828613281,
+    "error": "",
+    "category": "facade"
+  },
+  {
+    "index": 4,
+    "name": "Монтаж воздуховодов из оцинкованной стали",
+    "unit": "м2",
+    "quantity": 0.0,
+    "decomposition": {
+      "original": "Монтаж воздуховодов из оцинкованной стали",
+      "section": "овик",
+      "work_type": "монтаж воздуховодов",
+      "work_category": "монтажные работы ОВиК",
+      "main_material": {
+        "name": "воздуховод из оцинкованной стали",
+        "search_terms": [
+          "воздуховод* оцинков*",
+          "воздуховод* сталь*",
+          "воздуховод* прямоуголь*",
+          "воздуховод* кругл*"
+        ]
+      },
+      "secondary_materials": [
+        {
+          "name": "фланцы и соединительные элементы",
+          "search_terms": [
+            "фланец* воздуховод*",
+            "соединител* воздуховод*",
+            "шина* фланцев*"
+          ]
+        },
+        {
+          "name": "крепёж монтажный (шпильки, хомуты)",
+          "search_terms": [
+            "шпилька* монтажн*",
+            "хомут* воздуховод*",
+            "кронштейн* воздуховод*",
+            "крепеж* воздуховод*"
+          ]
+        },
+        {
+          "name": "уплотнитель фланцевый",
+          "search_terms": [
+            "уплотнител* фланц*",
+            "лента* уплотнит*",
+            "герметик* воздуховод*"
+          ]
+        }
+      ],
+      "parameters": {
+        "element": "воздуховод",
+        "area_type": "внутренняя",
+        "includes_material": false,
+        "extra": {
+          "material": "оцинкованная сталь",
+          "shape": "не указана (прямоугольный/круглый)"
+        }
+      },
+      "unit": "м2",
+      "search_hints": {
+        "avr_terms": [
+          "монтаж* воздуховод* оцинков*",
+          "монтаж* воздуховод* сталь*",
+          "воздуховод* оцинков*"
+        ],
+        "material_terms": [
+          "воздуховод* оцинков*",
+          "воздуховод* сталь*",
+          "воздуховод* прямоуголь*",
+          "воздуховод* кругл*"
+        ],
+        "m29_terms": [
+          "монтаж* воздуховод*",
+          "воздуховод* оцинков*"
+        ]
+      }
+    },
+    "total_price": 1346.0869319829008,
+    "labour_cost": 450.0,
+    "main_material_cost": 448.5942910239813,
+    "secondary_materials_cost": 447.49264095891954,
+    "materials_detail": [
+      {
+        "name": "воздуховод из оцинкованной стали",
+        "unit_price": 598.0,
+        "norm": 0.7501576772976276,
+        "cost": 448.5942910239813,
+        "source": "m29.db+materials.db",
+        "is_main": true
+      },
+      {
+        "name": "Лента уплотнительная терморасширяемая Thermopat BT-01 10*3 (м)",
+        "unit_price": 63.07,
+        "norm": 1.0,
+        "cost": 81.08798031865042,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Шпилька резьбовая М8 оц. (м)",
+        "unit_price": 76.98,
+        "norm": 1.0,
+        "cost": 72.11241217798595,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Гайка М8 оц. (кг)",
+        "unit_price": 181.16,
+        "norm": 1.0,
+        "cost": 11.843842906119686,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Скоба для стяжки фланцев (шт)",
+        "unit_price": 7.7,
+        "norm": 1.0,
+        "cost": 25.74773746424797,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Траверса 38*40*3000 (м)",
+        "unit_price": 135.81,
+        "norm": 1.0,
+        "cost": 177.73545064377683,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Прочие (418 поз.)",
+        "unit_price": 0.0,
+        "norm": 0.0,
+        "cost": 78.96521744813867,
+        "source": "m29.db",
+        "is_main": false
+      }
+    ],
+    "method": "full_calc",
+    "confidence": 0.36,
+    "color": "red",
+    "deviation_pct": 174.71161877202059,
+    "historical_median": 490.0,
+    "historical_range": [
+      370.0,
+      720.0
+    ],
+    "historical_count": 764,
+    "flags": [
+      "EXTREME_DEVIATION"
+    ],
+    "warnings": [],
+    "search_levels": {
+      "material_level": 1,
+      "norm_level": 1,
+      "labour_level": 1
+    },
+    "line_total": 0.0,
+    "elapsed_ms": 105.80325126647949,
+    "error": "",
+    "category": "hvac"
+  },
+  {
+    "index": 5,
+    "name": "Прокладка кабеля ВВГнг 3х2.5 в гофре",
+    "unit": "м",
+    "quantity": 0.0,
+    "decomposition": {
+      "original": "Прокладка кабеля ВВГнг 3х2.5 в гофре",
+      "section": "электро",
+      "work_type": "прокладка кабеля",
+      "work_category": "электромонтажные работы",
+      "main_material": {
+        "name": "кабель ВВГнг 3х2.5",
+        "search_terms": [
+          "ВВГнг* 3х2.5*",
+          "кабель* ВВГнг*",
+          "кабель* 3х2.5*",
+          "ВВГ* нг*"
+        ]
+      },
+      "secondary_materials": [
+        {
+          "name": "гофротруба ПВХ",
+          "search_terms": [
+            "гофр* ПВХ*",
+            "гофротруб*",
+            "труб* гофр*",
+            "гофр* труб*"
+          ]
+        },
+        {
+          "name": "крепёж для гофры",
+          "search_terms": [
+            "клипс* гофр*",
+            "крепеж* гофр*",
+            "скоб* крепеж*"
+          ]
+        }
+      ],
+      "parameters": {
+        "element": "кабельная линия",
+        "includes_material": false,
+        "extra": {
+          "cable_mark": "ВВГнг",
+          "cross_section": "3х2.5",
+          "routing_method": "в гофре"
+        }
+      },
+      "unit": "м",
+      "search_hints": {
+        "avr_terms": [
+          "прокладк* кабел* гофр*",
+          "прокладк* ВВГнг*",
+          "прокладк* кабел* 3х2.5*"
+        ],
+        "material_terms": [
+          "ВВГнг* 3х2.5*",
+          "кабель* ВВГнг* 3х2.5*",
+          "гофротруб*",
+          "гофр* ПВХ*"
+        ],
+        "m29_terms": [
+          "прокладк* кабел*",
+          "прокладк* ВВГнг*"
+        ]
+      }
+    },
+    "total_price": 182.24,
+    "labour_cost": 37.5,
+    "main_material_cost": 133.49,
+    "secondary_materials_cost": 11.25,
+    "materials_detail": [
+      {
+        "name": "кабель ВВГнг 3х2.5",
+        "unit_price": 133.49,
+        "norm": 1.0,
+        "cost": 133.49,
+        "source": "materials.db",
+        "is_main": true
+      },
+      {
+        "name": "Траверса для подвеса лотка АТ4 300 (2.0мм) EAE (шт)",
+        "unit_price": 121.62,
+        "norm": 1.0,
+        "cost": 99.79076923076923,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Дюбель (анкер) для легкого бетона MUD 8*60мм (шт)",
+        "unit_price": 3.75,
+        "norm": 1.0,
+        "cost": 7.75,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Кронштейн для лотка Омега 3 UKS EAE (шт)",
+        "unit_price": 65.64,
+        "norm": 1.0,
+        "cost": 13.44433734939759,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Перегородка для лотка 050 (0,8мм) UKS EAE (м)",
+        "unit_price": 120.04,
+        "norm": 1.0,
+        "cost": 60.02,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Угол для лотка гориз. 90*150*100 (шт)",
+        "unit_price": 441.0,
+        "norm": 1.0,
+        "cost": 10.22938144329897,
+        "source": "m29.db",
+        "is_main": false
+      },
+      {
+        "name": "Прочие (317 поз.)",
+        "unit_price": 0.0,
+        "norm": 0.0,
+        "cost": 41.553125,
+        "source": "m29.db",
+        "is_main": false
+      }
+    ],
+    "method": "full_calc",
+    "confidence": 0.252,
+    "color": "red",
+    "deviation_pct": 279.6666666666667,
+    "historical_median": 48.0,
+    "historical_range": [
+      40.0,
+      56.25
+    ],
+    "historical_count": 13,
+    "flags": [
+      "EXTREME_DEVIATION",
+      "WIDE_PRICE_RANGE"
+    ],
+    "warnings": [
+      "SECONDARY_CAPPED:233->11",
+      "WIDE_PRICE_RANGE"
+    ],
+    "search_levels": {
+      "material_level": 2,
+      "norm_level": 1,
+      "labour_level": 4
+    },
+    "line_total": 0.0,
+    "elapsed_ms": 21.922826766967773,
+    "error": "",
+    "category": "electrical"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "section_id": "25",
+  "section_name": "Устройство защитной стяжки фундаментной ж/б плиты и галтели",
+  "positions": [
+    {
+      "row_index": 91,
+      "name": "Устройство ц/п стяжки М150 фундаментной ж/б плиты, толщиной 40 мм",
+      "unit": "м2",
+      "qty_client": 2005,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 92,
+      "name": "Устройство галтели 75х75мм из ц/п раствора М150",
+      "unit": "мп",
+      "qty_client": 196,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    }
+  ]
+}

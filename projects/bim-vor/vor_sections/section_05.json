@@ -1,0 +1,26 @@
+{
+  "section_id": "05",
+  "section_name": "Установка ворот",
+  "positions": [
+    {
+      "row_index": 18,
+      "name": "Установка ворот",
+      "unit": "шт",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "LOW",
+      "status": "pending"
+    },
+    {
+      "row_index": 19,
+      "name": "Установка калиток",
+      "unit": "шт",
+      "qty_client": 2,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "LOW",
+      "status": "pending"
+    }
+  ]
+}

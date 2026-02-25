@@ -1,0 +1,247 @@
+{
+  "version": "1.0",
+  "description": "Test cases for BIM Semantic Layer - Russian BIM models",
+  "total": 40,
+  "cases": [
+    {
+      "type_name": "Монолитная стена Б25",
+      "category": "Walls",
+      "expected": "monolith_concrete",
+      "note": "Базовый тест — монолитный ж/б по марке бетона"
+    },
+    {
+      "type_name": "Газосиликатный блок D400 Ytong",
+      "category": "Walls",
+      "expected": "aac_block",
+      "note": "ГСБ по плотности и бренду"
+    },
+    {
+      "type_name": "Кладка кирпич керамический 1.5НФ",
+      "category": "Walls",
+      "expected": "brick_ceramic",
+      "note": "Керамический кирпич — keyword 'кладка кирпич'"
+    },
+    {
+      "type_name": "Плита перекрытия ПК 60-15",
+      "category": "Floors",
+      "expected": "floor_slab",
+      "note": "Типоразмер пустотной плиты"
+    },
+    {
+      "type_name": "Фундаментная плита монолитная B30",
+      "category": "StructuralFoundation",
+      "expected": "foundation_slab",
+      "note": "Плита по ключевому слову + марке бетона"
+    },
+    {
+      "type_name": "Колонна К1 600x600 B35",
+      "category": "Columns",
+      "expected": "structural_column",
+      "note": "Колонна — базовая конструкция"
+    },
+    {
+      "type_name": "Балка Б2 300x600 B25",
+      "category": "StructuralFraming",
+      "expected": "structural_beam",
+      "note": "Балка без слова 'марш'"
+    },
+    {
+      "type_name": "Ригель Р1 250x500",
+      "category": "StructuralFraming",
+      "expected": "structural_beam",
+      "note": "Ригель → structural_beam"
+    },
+    {
+      "type_name": "Лестничный марш ЛМ-57",
+      "category": "Stairs",
+      "expected": "stair_concrete",
+      "note": "КОНФЛИКТ МАРШ: должен идти в stair_concrete, НЕ structural_beam"
+    },
+    {
+      "type_name": "Марш ЛМ 1200x3600",
+      "category": "Stairs",
+      "expected": "stair_concrete",
+      "note": "Марш ЛМ — keyword 'марш лм'"
+    },
+    {
+      "type_name": "Лестница бетонная монолитная",
+      "category": "Stairs",
+      "expected": "stair_concrete",
+      "note": "Прямой keyword 'лестница бетон'"
+    },
+    {
+      "type_name": "Ступень лестничная ЛС-14",
+      "category": "Stairs",
+      "expected": "stair_concrete",
+      "note": "Keyword 'ступень'"
+    },
+    {
+      "type_name": "Металлоконструкции МК фермы кровли",
+      "category": "StructuralFraming",
+      "expected": "metal_structure",
+      "note": "МК — металлоконструкции в целом"
+    },
+    {
+      "type_name": "Двутавр 30Б1 ГОСТ",
+      "category": "StructuralFraming",
+      "expected": "metal_structure",
+      "note": "Keyword 'двутавр'"
+    },
+    {
+      "type_name": "Профиль МК колонна стальная",
+      "category": "StructuralFraming",
+      "expected": "metal_structure",
+      "note": "КОНФЛИКТ ПРОФИЛЬ: 'профиль мк' → metal_structure, НЕ gypsum_partition"
+    },
+    {
+      "type_name": "UD профиль 27/28 Knauf",
+      "category": "Walls",
+      "expected": "gypsum_partition",
+      "note": "КОНФЛИКТ ПРОФИЛЬ: 'ud профиль' → gypsum_partition"
+    },
+    {
+      "type_name": "CD профиль направляющий 60/27",
+      "category": "Walls",
+      "expected": "gypsum_partition",
+      "note": "CD профиль → gypsum_partition"
+    },
+    {
+      "type_name": "Перегородка ГКЛ Кнауф W111",
+      "category": "Walls",
+      "expected": "gypsum_partition",
+      "note": "Прямые keywords гкл + кнауф"
+    },
+    {
+      "type_name": "Штукатурка Ротбанд 20мм",
+      "category": "Walls",
+      "expected": "plaster_coating",
+      "note": "Новый паттерн — keyword 'ротбанд'"
+    },
+    {
+      "type_name": "Грунтовка Ceresit CT17",
+      "category": "Walls",
+      "expected": "primer_paint",
+      "note": "Новый паттерн — keyword 'грунтовка'"
+    },
+    {
+      "type_name": "Пароизоляция Изоспан B",
+      "category": "Roofs",
+      "expected": "vapor_barrier",
+      "note": "Новый паттерн — keyword 'изоспан'"
+    },
+    {
+      "type_name": "Подоконник ПВХ 350мм",
+      "category": "Windows",
+      "expected": "window_sill",
+      "note": "Новый паттерн — keyword 'подоконник'"
+    },
+    {
+      "type_name": "Плинтус напольный 60мм",
+      "category": "GenericModel",
+      "expected": "baseboard",
+      "note": "Новый паттерн — keyword 'плинтус'"
+    },
+    {
+      "type_name": "Профлист НС-35 оцинкованный",
+      "category": "Roofs",
+      "expected": "corrugated_sheet",
+      "note": "Новый паттерн — keyword 'профлист'"
+    },
+    {
+      "type_name": "Мягкая кровля Катепал Нордик",
+      "category": "Roofs",
+      "expected": "bitumen_roofing",
+      "note": "Новый паттерн — keyword 'катепал'"
+    },
+    {
+      "type_name": "Кирпич пустотелый ЛЗКМ М150",
+      "category": "Walls",
+      "expected": "hollow_brick",
+      "note": "Новый паттерн — приоритет 20"
+    },
+    {
+      "type_name": "Кирпич облицовочный поризован Braer",
+      "category": "Walls",
+      "expected": null,
+      "note": "Negative keyword 'облицов' — НЕ hollow_brick"
+    },
+    {
+      "type_name": "Кирпич полнотелый рядовой М200",
+      "category": "Walls",
+      "expected": "solid_brick",
+      "note": "Новый паттерн — keyword 'м-200'"
+    },
+    {
+      "type_name": "Керамзитобетонный блок КЗБ-300",
+      "category": "Walls",
+      "expected": "expanded_clay_concrete",
+      "note": "Новый паттерн — keyword 'кзб'"
+    },
+    {
+      "type_name": "Воздуховод дымоудаления ДУ-1000",
+      "category": "Ducts",
+      "expected": "smoke_exhaust",
+      "note": "Новый паттерн — keyword 'ду-', приоритет 20"
+    },
+    {
+      "type_name": "Лоток слаботочных систем СКС 100x60",
+      "category": "CableTray",
+      "expected": "low_current",
+      "note": "Новый паттерн — keyword 'скс'"
+    },
+    {
+      "type_name": "Молниеприемник МЗ-1 ГОСТ",
+      "category": "ElectricalEquipment",
+      "expected": "lightning_protection",
+      "note": "Новый паттерн — keyword 'молниеприемник'"
+    },
+    {
+      "type_name": "Контроллер BMS Siemens",
+      "category": "MechanicalEquipment",
+      "expected": "bms_automation",
+      "note": "Новый паттерн — keyword 'bms'"
+    },
+    {
+      "type_name": "Клапан противопожарный КПС-1",
+      "category": "MechanicalEquipment",
+      "expected": "fire_damper",
+      "note": "Новый паттерн — keyword 'клапан пожарный', приоритет 20"
+    },
+    {
+      "type_name": "Свайный ростверк Б25",
+      "category": "StructuralFoundation",
+      "expected": "pile_foundation",
+      "note": "keyword 'ростверк'"
+    },
+    {
+      "type_name": "Гидроизоляция техноэласт ЭПП",
+      "category": "Roofs",
+      "expected": "waterproofing",
+      "note": "Keyword 'техноэласт'"
+    },
+    {
+      "type_name": "Мембрана ТПО кровельная",
+      "category": "Roofs",
+      "expected": "roof_membrane",
+      "note": "Keyword 'тпо мембрана'"
+    },
+    {
+      "type_name": "Утеплитель Rockwool Facade Batts 140мм",
+      "category": "Walls",
+      "expected": "insulation",
+      "note": "Keyword 'rockwool'"
+    },
+    {
+      "type_name": "Окно ОВ 1200x1500 двустворчатое",
+      "category": "Windows",
+      "expected": "window",
+      "note": "Keyword 'окно'"
+    },
+    {
+      "type_name": "Воздуховод прямоугольный 400x200 оцинк",
+      "category": "Ducts",
+      "expected": "duct",
+      "note": "Keyword 'воздуховод'"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "section_id": "57",
+  "section_name": "Устройство крылец (входные группы №№1-4)",
+  "positions": [
+    {
+      "row_index": 229,
+      "name": "Устройство бетонной подготовки толщ. 100 мм под конструкций крылец надземной части из бетона В7,5",
+      "unit": "м3",
+      "qty_client": 6,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 230,
+      "name": "Бетонирование монолитных ж/б конструкций крылец надземной части из бетона В25 W6 F150",
+      "unit": "м3",
+      "qty_client": 30.6,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 231,
+      "name": "Армирование монолитных ж/б конструкций крылец надземной части",
+      "unit": "тн",
+      "qty_client": 3,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 232,
+      "name": "Устройство обмазочной гидроизоляции крылец битумно-полимерной мастикой (или аналог). Средний расход 0,3л/м2 (0,25 кг/м2)",
+      "unit": "м2",
+      "qty_client": 98.8,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 233,
+      "name": "Пеноплэкс ГЕО, б=100 мм",
+      "unit": "м2",
+      "qty_client": 80,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 234,
+      "name": "Пеноплэкс ГЕО, б=50 мм",
+      "unit": "м2",
+      "qty_client": 44,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 235,
+      "name": "Труба ПВХ ∅100 L=1500",
+      "unit": "мп",
+      "qty_client": 6,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 236,
+      "name": "Щебень средней фракции",
+      "unit": "м3",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    }
+  ]
+}

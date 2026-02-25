@@ -1,0 +1,1 @@
+ERROR: png not found in C:\Users\kuklev.d.s\clawd\tools

@@ -1,0 +1,36 @@
+{
+  "section_id": "64",
+  "section_name": "Рамы под оборудование ОВ",
+  "positions": [
+    {
+      "row_index": 266,
+      "name": "Труба 60х6 сталь С245",
+      "unit": "тн",
+      "qty_client": 11.16,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 267,
+      "name": "Прокат листовой, б=6 мм сталь С245",
+      "unit": "тн",
+      "qty_client": 0.24,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 268,
+      "name": "Шуруп М6 с шестиграннойголовкой на ПВХ-дюбелях",
+      "unit": "шт",
+      "qty_client": 600,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "LOW",
+      "status": "pending"
+    }
+  ]
+}

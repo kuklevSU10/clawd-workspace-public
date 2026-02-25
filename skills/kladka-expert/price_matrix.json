@@ -1,0 +1,451 @@
+{
+  "version": "1.0",
+  "date": "2026-02-20",
+  "description": "Ценовая матрица кладочных работ. Все цены в руб/м² (комплексные: материал + работа + расходники). Москва, 2024-2026.",
+  "source": "Калькуляция: ГЭСН + рыночные цены материалов + средние ставки бригад. Cross-check с ENCYCLOPEDIA_FINAL.md",
+  "units": {
+    "prices": "руб/м²",
+    "note": "Все цены КОМПЛЕКСНЫЕ: материал + работа + расходники (клей/раствор, арматура, сетки)"
+  },
+  "conversion_formulas": {
+    "m2_to_m3": "volume_m3 = area_m2 × thickness_m",
+    "m3_to_m2": "area_m2 = volume_m3 / thickness_m",
+    "price_m3_to_m2": "price_m2 = price_m3 × thickness_m",
+    "price_m2_to_m3": "price_m3 = price_m2 / thickness_m",
+    "examples": [
+      "Газобетон 200мм: 1 м² стены = 0.20 м³ блоков",
+      "Кирпич 120мм: 1 м² стены = 0.12 м³ кладки",
+      "КСЦ 190мм: 1 м² стены = 0.19 м³ камня"
+    ]
+  },
+  "materials": {
+    "kirpich_polnoteliy": {
+      "name": "Кирпич керамический полнотелый",
+      "thicknesses": {
+        "120mm": {
+          "thickness_m": 0.12,
+          "material_m2": 950,
+          "work_m2": 1700,
+          "consumables_m2": 350,
+          "total_m2": 3000,
+          "breakdown": {
+            "material": "51 шт × 14-19 руб/шт = 714-969 руб/м². Среднее ~950",
+            "work": "Кладка в полкирпича, перегородки: 1500-2000 руб/м²",
+            "consumables": "Раствор М100: ~250 руб/м², сетка армирующая: ~100 руб/м²"
+          },
+          "range": { "min": 2200, "typical": 3100, "max": 4000 },
+          "red_flag_above": 6000,
+          "red_flag_below": 1500
+        },
+        "250mm": {
+          "thickness_m": 0.25,
+          "material_m2": 2400,
+          "work_m2": 2800,
+          "consumables_m2": 800,
+          "total_m2": 6000,
+          "breakdown": {
+            "material": "102 шт × 19-28 руб/шт (с учётом боя 3%) ≈ 1940-2856. Среднее ~2400",
+            "work": "Кладка в кирпич, несущие стены: 2400-3200 руб/м²",
+            "consumables": "Раствор М100: ~550 руб/м², арматура/сетки: ~250 руб/м²"
+          },
+          "range": { "min": 4500, "typical": 6000, "max": 7500 },
+          "red_flag_above": 12000,
+          "red_flag_below": 3000
+        },
+        "380mm": {
+          "thickness_m": 0.38,
+          "material_m2": 3700,
+          "work_m2": 3500,
+          "consumables_m2": 1200,
+          "total_m2": 8400,
+          "breakdown": {
+            "material": "153 шт × 19-28 руб/шт ≈ 2907-4284. Среднее ~3700",
+            "work": "Кладка в 1.5 кирпича, несущие наружные: 3000-4000 руб/м²",
+            "consumables": "Раствор М100: ~850 руб/м², арматура: ~350 руб/м²"
+          },
+          "range": { "min": 6500, "typical": 8400, "max": 10500 },
+          "red_flag_above": 16000,
+          "red_flag_below": 4500
+        }
+      }
+    },
+    "kirpich_pustoteliy": {
+      "name": "Кирпич керамический пустотелый",
+      "thicknesses": {
+        "120mm": {
+          "thickness_m": 0.12,
+          "material_m2": 750,
+          "work_m2": 1600,
+          "consumables_m2": 300,
+          "total_m2": 2650,
+          "breakdown": {
+            "material": "51 шт × 12-17 руб/шт ≈ 612-867. Среднее ~750",
+            "work": "Кладка в полкирпича (пустотелый легче): 1400-1800 руб/м²",
+            "consumables": "Раствор: ~200 руб/м², сетка: ~100 руб/м²"
+          },
+          "range": { "min": 1900, "typical": 2650, "max": 3500 },
+          "red_flag_above": 5500,
+          "red_flag_below": 1300
+        },
+        "250mm": {
+          "thickness_m": 0.25,
+          "material_m2": 1900,
+          "work_m2": 2600,
+          "consumables_m2": 700,
+          "total_m2": 5200,
+          "breakdown": {
+            "material": "102 шт × 15-22 руб/шт ≈ 1530-2244. Среднее ~1900",
+            "work": "Кладка в кирпич: 2200-3000 руб/м²",
+            "consumables": "Раствор: ~500 руб/м², арматура: ~200 руб/м²"
+          },
+          "range": { "min": 3800, "typical": 5200, "max": 6500 },
+          "red_flag_above": 10000,
+          "red_flag_below": 2500
+        }
+      }
+    },
+    "gazobeton_d500": {
+      "name": "Газобетон автоклавный D500",
+      "thicknesses": {
+        "100mm": {
+          "thickness_m": 0.10,
+          "material_m2": 550,
+          "work_m2": 1400,
+          "consumables_m2": 250,
+          "total_m2": 2200,
+          "breakdown": {
+            "material": "0.1 м³ × 5000-6000 руб/м³ = 500-600. Среднее ~550",
+            "work": "Тонкая перегородка: 1200-1600 руб/м²",
+            "consumables": "Клей Ceresit CT21: ~120 руб/м², арматура/штроба: ~130 руб/м²"
+          },
+          "range": { "min": 1800, "typical": 2500, "max": 3500 },
+          "red_flag_above": 5000,
+          "red_flag_below": 1200
+        },
+        "150mm": {
+          "thickness_m": 0.15,
+          "material_m2": 825,
+          "work_m2": 1500,
+          "consumables_m2": 275,
+          "total_m2": 2600,
+          "breakdown": {
+            "material": "0.15 м³ × 5000-6000 руб/м³ = 750-900. Среднее ~825",
+            "work": "Перегородка средняя: 1300-1700 руб/м²",
+            "consumables": "Клей: ~140 руб/м², арматура: ~135 руб/м²"
+          },
+          "range": { "min": 2000, "typical": 2800, "max": 3500 },
+          "red_flag_above": 5500,
+          "red_flag_below": 1400
+        },
+        "200mm": {
+          "thickness_m": 0.20,
+          "material_m2": 1100,
+          "work_m2": 1700,
+          "consumables_m2": 350,
+          "total_m2": 3150,
+          "breakdown": {
+            "material": "0.2 м³ × 5000-6000 руб/м³ = 1000-1200. Среднее ~1100",
+            "work": "Стена/перегородка 200мм: 1500-1900 руб/м²",
+            "consumables": "Клей: ~160 руб/м², арматура: ~140 руб/м², U-блоки перемычки (доля): ~50 руб/м²"
+          },
+          "range": { "min": 2300, "typical": 3200, "max": 4500 },
+          "red_flag_above": 7000,
+          "red_flag_below": 1600
+        },
+        "250mm": {
+          "thickness_m": 0.25,
+          "material_m2": 1375,
+          "work_m2": 1800,
+          "consumables_m2": 400,
+          "total_m2": 3575,
+          "breakdown": {
+            "material": "0.25 м³ × 5000-6000 руб/м³ = 1250-1500. Среднее ~1375",
+            "work": "Стена 250мм: 1600-2000 руб/м²",
+            "consumables": "Клей: ~180 руб/м², арматура: ~160 руб/м², перемычки (доля): ~60 руб/м²"
+          },
+          "range": { "min": 2800, "typical": 3800, "max": 5500 },
+          "red_flag_above": 8000,
+          "red_flag_below": 2000
+        },
+        "300mm": {
+          "thickness_m": 0.30,
+          "material_m2": 1650,
+          "work_m2": 1900,
+          "consumables_m2": 450,
+          "total_m2": 4000,
+          "breakdown": {
+            "material": "0.3 м³ × 5000-6000 руб/м³ = 1500-1800. Среднее ~1650",
+            "work": "Несущая стена 300мм: 1700-2100 руб/м²",
+            "consumables": "Клей: ~200 руб/м², арматура: ~180 руб/м², перемычки: ~70 руб/м²"
+          },
+          "range": { "min": 3500, "typical": 5000, "max": 6500 },
+          "red_flag_above": 10000,
+          "red_flag_below": 2500
+        }
+      }
+    },
+    "gazobeton_d600": {
+      "name": "Газобетон автоклавный D600",
+      "note": "D600 на 10-15% дороже D500 (выше плотность, больше расход клея, тяжелее в работе)",
+      "thicknesses": {
+        "100mm": {
+          "thickness_m": 0.10,
+          "material_m2": 630,
+          "work_m2": 1500,
+          "consumables_m2": 270,
+          "total_m2": 2400,
+          "range": { "min": 1900, "typical": 2700, "max": 3800 },
+          "red_flag_above": 5500,
+          "red_flag_below": 1300
+        },
+        "200mm": {
+          "thickness_m": 0.20,
+          "material_m2": 1260,
+          "work_m2": 1800,
+          "consumables_m2": 390,
+          "total_m2": 3450,
+          "range": { "min": 2500, "typical": 3500, "max": 5000 },
+          "red_flag_above": 7500,
+          "red_flag_below": 1700
+        },
+        "250mm": {
+          "thickness_m": 0.25,
+          "material_m2": 1575,
+          "work_m2": 1900,
+          "consumables_m2": 425,
+          "total_m2": 3900,
+          "range": { "min": 3000, "typical": 4200, "max": 6000 },
+          "red_flag_above": 9000,
+          "red_flag_below": 2200
+        },
+        "300mm": {
+          "thickness_m": 0.30,
+          "material_m2": 1890,
+          "work_m2": 2000,
+          "consumables_m2": 510,
+          "total_m2": 4400,
+          "range": { "min": 3800, "typical": 5500, "max": 7200 },
+          "red_flag_above": 11000,
+          "red_flag_below": 2800
+        }
+      }
+    },
+    "pgp_standard": {
+      "name": "ПГП обычные (пазогребневые плиты)",
+      "thicknesses": {
+        "80mm": {
+          "thickness_m": 0.08,
+          "material_m2": 700,
+          "work_m2": 1500,
+          "consumables_m2": 300,
+          "total_m2": 2500,
+          "breakdown": {
+            "material": "~3.2 плиты/м² × 180-250 руб/шт = 576-800. Среднее ~700",
+            "work": "Монтаж ПГП: 1300-1700 руб/м²",
+            "consumables": "Клей гипсовый: ~120 руб/м², демпферная лента: ~50 руб/м², армирование: ~130 руб/м²"
+          },
+          "range": { "min": 2200, "typical": 2800, "max": 3500 },
+          "red_flag_above": 5000,
+          "red_flag_below": 1500
+        },
+        "100mm": {
+          "thickness_m": 0.10,
+          "material_m2": 850,
+          "work_m2": 1550,
+          "consumables_m2": 350,
+          "total_m2": 2750,
+          "range": { "min": 2400, "typical": 3000, "max": 3800 },
+          "red_flag_above": 5500,
+          "red_flag_below": 1700
+        }
+      }
+    },
+    "pgp_vlago": {
+      "name": "ПГПВ (пазогребневые плиты влагостойкие)",
+      "thicknesses": {
+        "80mm": {
+          "thickness_m": 0.08,
+          "material_m2": 900,
+          "work_m2": 1600,
+          "consumables_m2": 350,
+          "total_m2": 2850,
+          "breakdown": {
+            "material": "~3.2 плиты/м² × 240-320 руб/шт = 768-1024. Среднее ~900",
+            "work": "Монтаж ПГПВ (санузлы, влажные): 1400-1800 руб/м²",
+            "consumables": "Клей влагост.: ~150 руб/м², гидроизоляция примыканий: ~80 руб/м², армирование: ~120 руб/м²"
+          },
+          "range": { "min": 2500, "typical": 3200, "max": 4000 },
+          "red_flag_above": 6000,
+          "red_flag_below": 1800
+        },
+        "100mm": {
+          "thickness_m": 0.10,
+          "material_m2": 1100,
+          "work_m2": 1700,
+          "consumables_m2": 400,
+          "total_m2": 3200,
+          "range": { "min": 2800, "typical": 3500, "max": 4500 },
+          "red_flag_above": 6500,
+          "red_flag_below": 2000
+        }
+      }
+    },
+    "ksc_190": {
+      "name": "КСЦ/КСР — Керамзитобетонный стеновой камень",
+      "thicknesses": {
+        "190mm": {
+          "thickness_m": 0.19,
+          "material_m2": 910,
+          "work_m2": 1800,
+          "consumables_m2": 490,
+          "total_m2": 3200,
+          "breakdown": {
+            "material": "~13 шт/м² × 55-80 руб/шт = 715-1040. Среднее ~910",
+            "work": "Кладка КСЦ, межквартирные перегородки: 1500-2200 руб/м²",
+            "consumables": "Раствор М100: ~280 руб/м², арматура/сетки: ~130 руб/м², анкеровка: ~80 руб/м²"
+          },
+          "range": { "min": 3200, "typical": 4000, "max": 5000 },
+          "red_flag_above": 8000,
+          "red_flag_below": 2200
+        },
+        "390mm": {
+          "thickness_m": 0.39,
+          "material_m2": 2200,
+          "work_m2": 2500,
+          "consumables_m2": 800,
+          "total_m2": 5500,
+          "breakdown": {
+            "material": "~26 шт/м² (двойная кладка) × 65-90 руб/шт = 1690-2340. Среднее ~2200",
+            "work": "Кладка КСЦ 390, несущие наружные: 2200-2800 руб/м²",
+            "consumables": "Раствор: ~500 руб/м², арматура: ~200 руб/м², анкеровка: ~100 руб/м²"
+          },
+          "range": { "min": 4500, "typical": 6000, "max": 8000 },
+          "red_flag_above": 12000,
+          "red_flag_below": 3000
+        }
+      }
+    },
+    "keramzitobeton_peregorod": {
+      "name": "Керамзитобетонные перегородочные блоки",
+      "note": "Отличать от КСЦ стенового! Перегородочные — тонкие блоки 80-120мм",
+      "thicknesses": {
+        "80mm": {
+          "thickness_m": 0.08,
+          "material_m2": 500,
+          "work_m2": 1400,
+          "consumables_m2": 300,
+          "total_m2": 2200,
+          "breakdown": {
+            "material": "~12.5 шт/м² × 30-50 руб/шт = 375-625. Среднее ~500",
+            "work": "Тонкая кладка, перегородки: 1200-1600 руб/м²",
+            "consumables": "Раствор: ~200 руб/м², сетка: ~100 руб/м²"
+          },
+          "range": { "min": 1800, "typical": 2400, "max": 3200 },
+          "red_flag_above": 5000,
+          "red_flag_below": 1200
+        },
+        "190mm": {
+          "thickness_m": 0.19,
+          "material_m2": 850,
+          "work_m2": 1600,
+          "consumables_m2": 400,
+          "total_m2": 2850,
+          "range": { "min": 2500, "typical": 3200, "max": 4200 },
+          "red_flag_above": 6500,
+          "red_flag_below": 1700
+        }
+      }
+    },
+    "porotherm": {
+      "name": "Поризованный керамический камень (POROTHERM и аналоги)",
+      "thicknesses": {
+        "120mm": {
+          "thickness_m": 0.12,
+          "material_m2": 1200,
+          "work_m2": 1800,
+          "consumables_m2": 350,
+          "total_m2": 3350,
+          "range": { "min": 2500, "typical": 3350, "max": 4500 },
+          "red_flag_above": 7000,
+          "red_flag_below": 1800
+        },
+        "250mm": {
+          "thickness_m": 0.25,
+          "material_m2": 2500,
+          "work_m2": 2200,
+          "consumables_m2": 550,
+          "total_m2": 5250,
+          "range": { "min": 3800, "typical": 5250, "max": 7000 },
+          "red_flag_above": 10000,
+          "red_flag_below": 2800
+        },
+        "380mm": {
+          "thickness_m": 0.38,
+          "material_m2": 3200,
+          "work_m2": 2500,
+          "consumables_m2": 700,
+          "total_m2": 6400,
+          "breakdown": {
+            "material": "16 шт × 160-230 руб/шт ≈ 2560-3680. Среднее ~3200",
+            "work": "Кладка крупноформат 380мм: 2200-2800 руб/м²",
+            "consumables": "Тёплый раствор: ~450 руб/м², арматура: ~250 руб/м²"
+          },
+          "range": { "min": 3700, "typical": 4600, "max": 5600 },
+          "red_flag_above": 8000,
+          "red_flag_below": 2500
+        },
+        "510mm": {
+          "thickness_m": 0.51,
+          "material_m2": 4200,
+          "work_m2": 2800,
+          "consumables_m2": 850,
+          "total_m2": 7850,
+          "range": { "min": 5500, "typical": 7500, "max": 9500 },
+          "red_flag_above": 14000,
+          "red_flag_below": 4000
+        }
+      }
+    }
+  },
+  "surcharges": {
+    "exterior_walls": {
+      "coefficient": [1.05, 1.10],
+      "description": "Наружные стены vs внутренние. Причины: утепление торцов, сложные узлы примыканий, леса."
+    },
+    "shafts_cramped": {
+      "coefficient": [1.10, 1.20],
+      "description": "Кладка в шахтах (лифтовые, вентканалы). Стеснённость, малое пространство."
+    },
+    "fire_rating_ei45": {
+      "coefficient": [1.10, 1.20],
+      "description": "Противопожарная кладка EI45/EI60. Специальные блоки, заполнение швов."
+    },
+    "height_above_3m": {
+      "coefficient": [1.05, 1.15],
+      "description": "Высота кладки >3м. Леса, подача материалов."
+    },
+    "winter_conditions": {
+      "coefficient": [1.10, 1.20],
+      "description": "Зимние условия. Противоморозные добавки, обогрев."
+    },
+    "interflat_soundproof": {
+      "coefficient": [1.05, 1.10],
+      "description": "Межквартирные стены. Повышенные требования звукоизоляции (Rw≥52дБ)."
+    },
+    "seismic_zone": {
+      "coefficient": [1.10, 1.25],
+      "description": "Сейсмические районы. Дополнительное армирование, анкеровка."
+    }
+  },
+  "upper_third_rule": {
+    "description": "Для тендерной расценки берём ВЕРХНЮЮ ТРЕТЬ диапазона: min + (max - min) × 0.67",
+    "example": "КСЦ 190мм: min=3200, max=5000 → 3200 + (5000-3200)×0.67 = 4406 руб/м²",
+    "warning": "Верхняя треть применяется к ПРАВИЛЬНОМУ диапазону, а не к произвольной цифре!"
+  },
+  "sanity_check_rules": {
+    "rule_1": "Если цена > red_flag_above → ОТКЛОНИТЬ. Проверить единицы (м²/м³)",
+    "rule_2": "Если цена < red_flag_below → ПРЕДУПРЕЖДЕНИЕ. Проверить не занижена ли",
+    "rule_3": "Если средняя по всем позициям кладки вне 3100-5000 руб/м² → СТОП. Глобальная ошибка",
+    "rule_4": "Бюджетообразующая позиция (>20% итого) → тройная проверка обязательна"
+  }
+}

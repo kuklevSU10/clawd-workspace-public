@@ -1,0 +1,66 @@
+{
+  "section_id": "34",
+  "section_name": "Плита перекрытия над воздухозаборным каналом, толщиной 200мм",
+  "positions": [
+    {
+      "row_index": 124,
+      "name": "Бетонирование плиты перекрытия над воздухозаборным каналом из бетона В25 W6 F150",
+      "unit": "м3",
+      "qty_client": 2.85,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 125,
+      "name": "Армирование плиты перекрытия над воздухозаборным каналом",
+      "unit": "тн",
+      "qty_client": 0.39,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 126,
+      "name": "Монтаж уголка 100х8, ГОСТ 8509-93",
+      "unit": "кг",
+      "qty_client": 49,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 127,
+      "name": "Цементно-песчаный раствор М100",
+      "unit": "м3",
+      "qty_client": 0.01,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 128,
+      "name": "Анкерный состав БИРСС-59",
+      "unit": "м3",
+      "qty_client": 0.01,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 129,
+      "name": "Труба ф102х4,5, ГОСТ 10704-91",
+      "unit": "кг",
+      "qty_client": 12.76,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

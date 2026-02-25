@@ -1,0 +1,86 @@
+{
+  "section_id": "45",
+  "section_name": "Крыльца прочее (устройство дренажа крылец, засыпка подлестничных пространств песком, устр-во утепления)",
+  "positions": [
+    {
+      "row_index": 174,
+      "name": "Пеноплэкс ГЕО, б=50 мм",
+      "unit": "м2",
+      "qty_client": 10,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 175,
+      "name": "Труба ПВХ ∅100 L=1500",
+      "unit": "шт",
+      "qty_client": 3,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 176,
+      "name": "Щебень средней фракции",
+      "unit": "м3",
+      "qty_client": 1.25,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 177,
+      "name": "Шпонка Аквастоп ДЗС-140/50-2/40 с набухающим профилем",
+      "unit": "мп",
+      "qty_client": 15,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 178,
+      "name": "Компенсатор, полоса из оцинкованной стали* -0.9х300",
+      "unit": "мп",
+      "qty_client": 15,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 179,
+      "name": "Засыпка песчаным грунтом, Куп=0.95",
+      "unit": "м3",
+      "qty_client": 47.5,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 180,
+      "name": "Узлы ввода коммуникаций (установка сальников Dу 110, 273, 380, 400 и тд.) в т.ч. замоноличивание отверстий в местах прохода",
+      "unit": "компл",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 181,
+      "name": "Устройство воздухозаборных шахт, каналов и световых приямков",
+      "unit": "м3",
+      "qty_client": 40.3,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    }
+  ]
+}

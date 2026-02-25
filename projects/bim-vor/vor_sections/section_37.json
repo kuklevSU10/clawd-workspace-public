@@ -1,0 +1,36 @@
+{
+  "section_id": "37",
+  "section_name": "Лестничные площадки подземной части, толщиной 200мм",
+  "positions": [
+    {
+      "row_index": 141,
+      "name": "Бетонирование лестничных площадок подземной части из бетона В25 W6 F150",
+      "unit": "м3",
+      "qty_client": 6.71,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 142,
+      "name": "Армирование лестничных площадок подземной части, 81 кг/м3",
+      "unit": "тн",
+      "qty_client": 0.54,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 143,
+      "name": "Выходы из подвала",
+      "unit": "м3",
+      "qty_client": 43.1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    }
+  ]
+}

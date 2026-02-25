@@ -1,0 +1,651 @@
+{
+  "total_time": 0.47301292419433594,
+  "summary": {
+    "material_found": 20,
+    "norm_found": 20,
+    "labour_found": 20,
+    "total": 20
+  },
+  "results": [
+    {
+      "idx": 1,
+      "original": "Изготовление и монтаж металлоконструкций кладки: перемычек (03.23г)",
+      "unit": "т",
+      "section": "кладка",
+      "material": {
+        "found": true,
+        "price": 88520.0,
+        "unit": "т",
+        "count": 2,
+        "level": 1,
+        "query": "FTS exact: уголок* металл*",
+        "name": "Уголок 100*100*7 (м/п=10,79 кг) (тн) (см)"
+      },
+      "norm": {
+        "found": true,
+        "items": 2,
+        "total": 2,
+        "level": 1,
+        "query": "FTS work: перемычк* металл*",
+        "top_item": "Перемычка 3500х212х80 МЦ (шт) (см)=1.000"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 261923.36,
+        "median": 260060.1,
+        "unit": "т",
+        "count": 37,
+        "level": 1,
+        "query": "FTS+unit: перемычк* металл* [т]"
+      }
+    },
+    {
+      "idx": 2,
+      "original": "Кладка СТЕН: толщиной 250 мм из кирпича одинарного рядового (с разгрузкой, подач",
+      "unit": "м3",
+      "section": "кладка",
+      "material": {
+        "found": true,
+        "price": 16.85,
+        "unit": "шт",
+        "count": 244,
+        "level": 1,
+        "query": "FTS exact: кирпич* одинарн* рядов*",
+        "name": "Кирпич рядовой одинарный полнотелый М-250 250х120х"
+      },
+      "norm": {
+        "found": true,
+        "items": 165,
+        "total": 1000,
+        "level": 1,
+        "query": "FTS work: кладк* стен*",
+        "top_item": "Смесь сухая универсальная М-150 (кг)=3.200"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 13000.0,
+        "median": 7120.0,
+        "unit": "м3",
+        "count": 387,
+        "level": 1,
+        "query": "FTS+unit: кладк* стен* 250* [м3]"
+      }
+    },
+    {
+      "idx": 3,
+      "original": "Изготовление и монтаж металлоконструкций кладки: перемычек (09.23г)",
+      "unit": "т",
+      "section": "кладка",
+      "material": {
+        "found": true,
+        "price": 88520.0,
+        "unit": "т",
+        "count": 2,
+        "level": 1,
+        "query": "FTS exact: уголок* металл*",
+        "name": "Уголок 100*100*7 (м/п=10,79 кг) (тн) (см)"
+      },
+      "norm": {
+        "found": true,
+        "items": 2,
+        "total": 2,
+        "level": 1,
+        "query": "FTS work: перемычк* металл*",
+        "top_item": "Перемычка 3500х212х80 МЦ (шт) (см)=1.000"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 261923.36,
+        "median": 260060.1,
+        "unit": "т",
+        "count": 37,
+        "level": 1,
+        "query": "FTS+unit: перемычк* металл* [т]"
+      }
+    },
+    {
+      "idx": 4,
+      "original": "Кладка СТЕН: толщиной 190 мм : из легкобетонных блоков ( СКЦ ) полнотелых (с раз",
+      "unit": "м3",
+      "section": "кладка",
+      "material": {
+        "found": true,
+        "price": 85.0,
+        "unit": "шт",
+        "count": 275,
+        "level": 1,
+        "query": "FTS exact: СКЦ*",
+        "name": "Камень перегородочный \"Полигран 80 ПГП\" 2100-100-5"
+      },
+      "norm": {
+        "found": true,
+        "items": 165,
+        "total": 1000,
+        "level": 1,
+        "query": "FTS work: кладк* стен*",
+        "top_item": "Смесь сухая универсальная М-150 (кг)=3.200"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 7040.0,
+        "median": 7040.0,
+        "unit": "м3",
+        "count": 387,
+        "level": 1,
+        "query": "FTS+unit: кладк* стен* 190* [м3]"
+      }
+    },
+    {
+      "idx": 5,
+      "original": "Армирование бетонного основания под дороги, площадки (для благоустройства) армат",
+      "unit": "т",
+      "section": "благоустройство",
+      "material": {
+        "found": true,
+        "price": 47700.0,
+        "unit": "т",
+        "count": 500,
+        "level": 1,
+        "query": "FTS exact: арматур* А500*",
+        "name": "Арматура А-3 (А500) 25 (м/п=3,85 кг) (тн)"
+      },
+      "norm": {
+        "found": true,
+        "items": 80,
+        "total": 456,
+        "level": 1,
+        "query": "FTS work: армирован* основан*",
+        "top_item": "Фиброволокно (добавка к бетону) (кг)=1.000"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 800.0,
+        "median": 180.0,
+        "unit": "м2",
+        "count": 500,
+        "level": 4,
+        "query": "FTS only: армирован* основан*"
+      }
+    },
+    {
+      "idx": 6,
+      "original": "Доплата в зимний период  на ж/б конструкции (при среднемес. t ниже -1 °С) ( в т.",
+      "unit": "м3",
+      "section": "монолит",
+      "material": {
+        "found": true,
+        "price": 150.0,
+        "unit": "кг",
+        "count": 14,
+        "level": 1,
+        "query": "FTS exact: добавк* противоморозн*",
+        "name": "Противоморозная добавка (ПМД) (л)"
+      },
+      "norm": {
+        "found": true,
+        "items": 3,
+        "total": 27,
+        "level": 1,
+        "query": "FTS work: прогрев* бетон*",
+        "top_item": "Комплект прогревочный 25 м с/и (шт)=1.000"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 860.0,
+        "median": 70.0,
+        "unit": "м3",
+        "count": 12,
+        "level": 2,
+        "query": "FTS+unit: доплат* зимн* [м3]"
+      }
+    },
+    {
+      "idx": 7,
+      "original": "Устройство монолитной железобетонной лестницы вместе с переходной площадкой ( 05",
+      "unit": "м3",
+      "section": "монолит",
+      "material": {
+        "found": true,
+        "price": 7234.0,
+        "unit": "м3",
+        "count": 220,
+        "level": 1,
+        "query": "FTS exact: бетон* В25*",
+        "name": "Бетон М-350 (В25) (м3)"
+      },
+      "norm": {
+        "found": true,
+        "items": 34,
+        "total": 68,
+        "level": 1,
+        "query": "FTS work: лестниц* монолитн*",
+        "top_item": "Арматура А-3 (А500) 12 (м/п=0,888 кг) (т=1.000"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 22000.0,
+        "median": 12500.0,
+        "unit": "м3",
+        "count": 500,
+        "level": 1,
+        "query": "FTS+unit: монолитн* лестниц* [м3]"
+      }
+    },
+    {
+      "idx": 8,
+      "original": "Штукатурка поверхностей Откосов по маякам (сухими смесями) (05.23г)",
+      "unit": "м2",
+      "section": "отделка",
+      "material": {
+        "found": true,
+        "price": 12.5,
+        "unit": "кг",
+        "count": 251,
+        "level": 1,
+        "query": "FTS exact: смес* штукатур* сух*",
+        "name": "Штукатурка декоративная \"Бриз\" S1002-Y (кг)"
+      },
+      "norm": {
+        "found": true,
+        "items": 46,
+        "total": 461,
+        "level": 1,
+        "query": "FTS work: штукатурк* откос*",
+        "top_item": "Профиль маячковый (м)=1.200"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 650.0,
+        "median": 330.0,
+        "unit": "м2",
+        "count": 499,
+        "level": 1,
+        "query": "FTS+unit: штукатурк* откос* [м2]"
+      }
+    },
+    {
+      "idx": 9,
+      "original": "Штукатурка Стен по маякам ЦПС смесями (улучшенная, высококачественная), Механизи",
+      "unit": "м2",
+      "section": "отделка",
+      "material": {
+        "found": true,
+        "price": 12.5,
+        "unit": "кг",
+        "count": 252,
+        "level": 1,
+        "query": "FTS exact: смес* штукатур*",
+        "name": "Штукатурка декоративная \"Бриз\" S1002-Y (кг)"
+      },
+      "norm": {
+        "found": true,
+        "items": 111,
+        "total": 1000,
+        "level": 1,
+        "query": "FTS work: штукатур* стен*",
+        "top_item": "Профиль маячковый (м)=1.200"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 210.0,
+        "median": 210.0,
+        "unit": "м2",
+        "count": 500,
+        "level": 1,
+        "query": "FTS+unit: штукатур* стен* маяк* [м2]"
+      }
+    },
+    {
+      "idx": 10,
+      "original": "Устройство гидроизоляции горизонтальной: оклеечной 1-й слой на кровле (кровли жи",
+      "unit": "м2",
+      "section": "гидроизоляция",
+      "material": {
+        "found": true,
+        "price": 460.0,
+        "unit": "м2",
+        "count": 124,
+        "level": 1,
+        "query": "FTS exact: мембран* гидроизол*",
+        "name": "Мембрана гидроизоляционная ПВХ Logicbase V-SL 2 мм"
+      },
+      "norm": {
+        "found": true,
+        "items": 170,
+        "total": 1000,
+        "level": 1,
+        "query": "FTS work: гидроизоляц*",
+        "top_item": "Пропан 21 кг /50 л (шт)=0.007"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 105.0,
+        "median": 95.0,
+        "unit": "м2",
+        "count": 498,
+        "level": 1,
+        "query": "FTS+unit: гидроизоляц* горизонт* оклееч* [м2]"
+      }
+    },
+    {
+      "idx": 11,
+      "original": "Устройство гидроизоляции вертикальной: оклеечной 1-й слой на кровле автостоянки ",
+      "unit": "м2",
+      "section": "гидроизоляция",
+      "material": {
+        "found": true,
+        "price": 460.0,
+        "unit": "м2",
+        "count": 124,
+        "level": 1,
+        "query": "FTS exact: мембран* гидроизол*",
+        "name": "Мембрана гидроизоляционная ПВХ Logicbase V-SL 2 мм"
+      },
+      "norm": {
+        "found": true,
+        "items": 82,
+        "total": 846,
+        "level": 1,
+        "query": "FTS work: гидроизоляц* вертикальн*",
+        "top_item": "Пропан 21 кг /50 л (шт)=0.007"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 135.0,
+        "median": 120.0,
+        "unit": "м2",
+        "count": 500,
+        "level": 1,
+        "query": "FTS+unit: гидроизоляц* вертикальн* оклееч* [м2]"
+      }
+    },
+    {
+      "idx": 12,
+      "original": "Заполнение алюминиевых теплых витражей 1х этажей двухкамер. стеклопакетом (сред.",
+      "unit": "м2",
+      "section": "фасад",
+      "material": {
+        "found": true,
+        "price": 36610.86,
+        "unit": "шт",
+        "count": 478,
+        "level": 1,
+        "query": "FTS exact: стеклопакет* двухкамер*",
+        "name": "Стеклопакет 62мм 1126*826 (шт)"
+      },
+      "norm": {
+        "found": true,
+        "items": 724,
+        "total": 1000,
+        "level": 1,
+        "query": "FTS work: заполнен* витраж*",
+        "top_item": "Стеклопакет 62мм 1126*826 (шт)=1.000"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 900.0,
+        "median": 750.0,
+        "unit": "м2",
+        "count": 500,
+        "level": 1,
+        "query": "FTS+unit: заполнен* витраж* стеклопакет* [м2]"
+      }
+    },
+    {
+      "idx": 13,
+      "original": "Заполнение алюминиевых светопрозрачных конструкций стеклопакетом снаружи, РОБОТО",
+      "unit": "м2",
+      "section": "фасад",
+      "material": {
+        "found": true,
+        "price": 52095.765,
+        "unit": "шт",
+        "count": 500,
+        "level": 1,
+        "query": "FTS exact: стеклопакет*",
+        "name": "Стеклопакет 56мм 1586*946 (шт)"
+      },
+      "norm": {
+        "found": true,
+        "items": 723,
+        "total": 1000,
+        "level": 1,
+        "query": "FTS work: заполнен* светопрозрачн*",
+        "top_item": "Стеклопакет 62мм 1126*826 (шт)=1.000"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 900.0,
+        "median": 750.0,
+        "unit": "м2",
+        "count": 500,
+        "level": 1,
+        "query": "FTS+unit: заполнен* светопрозрачн* стеклопакет* [м2]"
+      }
+    },
+    {
+      "idx": 14,
+      "original": "Заполнение витражей решеткой вентиляционной с ламелями (03.23г)",
+      "unit": "м2",
+      "section": "фасад",
+      "material": {
+        "found": true,
+        "price": 1659.13,
+        "unit": "шт",
+        "count": 216,
+        "level": 1,
+        "query": "FTS exact: решетк* вентиляцион*",
+        "name": "Сетка метал. в рамке для воздуховода 200 (шт)"
+      },
+      "norm": {
+        "found": true,
+        "items": 72,
+        "total": 73,
+        "level": 1,
+        "query": "FTS work: заполнен* витраж* решетк*",
+        "top_item": "Решётка вентиляционная в рамном каркасе =1.000"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 300.0,
+        "median": 300.0,
+        "unit": "м2",
+        "count": 1,
+        "level": 1,
+        "query": "FTS+unit: заполнен* витраж* решетк* [м2]"
+      }
+    },
+    {
+      "idx": 15,
+      "original": "Установка решеток вентиляционных (всех типов) площадью до 1 м2 (04.24г)",
+      "unit": "шт",
+      "section": "овик",
+      "material": {
+        "found": true,
+        "price": 1659.13,
+        "unit": "шт",
+        "count": 216,
+        "level": 1,
+        "query": "FTS exact: решетк* вентиляцион*",
+        "name": "Сетка метал. в рамке для воздуховода 200 (шт)"
+      },
+      "norm": {
+        "found": true,
+        "items": 366,
+        "total": 465,
+        "level": 1,
+        "query": "FTS work: установк* решетк*",
+        "top_item": "Решетка щелевая 4APC 1500+Б+2КСДМ (шт)=1.000"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 610.0,
+        "median": 520.0,
+        "unit": "шт",
+        "count": 370,
+        "level": 1,
+        "query": "FTS+unit: установк* решетк* вентиляцион* [шт]"
+      }
+    },
+    {
+      "idx": 16,
+      "original": "Армирование бетонного основания под дороги, площадки (для благоустройства) сетко",
+      "unit": "м2",
+      "section": "благоустройство",
+      "material": {
+        "found": true,
+        "price": 163.0,
+        "unit": "м2",
+        "count": 101,
+        "level": 1,
+        "query": "FTS exact: сетк* дорожн*",
+        "name": "Сетка сварная (дорожная) яч. 100х100х3 (м2)"
+      },
+      "norm": {
+        "found": true,
+        "items": 80,
+        "total": 456,
+        "level": 1,
+        "query": "FTS work: армирован* основан*",
+        "top_item": "Фиброволокно (добавка к бетону) (кг)=1.000"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 20.0,
+        "median": 20.0,
+        "unit": "м2",
+        "count": 96,
+        "level": 1,
+        "query": "FTS+unit: армирован* основан* дорог* [м2]"
+      }
+    },
+    {
+      "idx": 17,
+      "original": "Устройство бетонного основания под дороги, площадки (без армирования) (09.23г)",
+      "unit": "м3",
+      "section": "благоустройство",
+      "material": {
+        "found": true,
+        "price": 6550.0,
+        "unit": "м3",
+        "count": 221,
+        "level": 1,
+        "query": "FTS exact: бетон* В15*",
+        "name": "Бетон М-200 (В15) (м3)"
+      },
+      "norm": {
+        "found": true,
+        "items": 54,
+        "total": 261,
+        "level": 1,
+        "query": "FTS work: бетон* основан* дорог*",
+        "top_item": "Бетон М-200 (В15) (м3)=1.000"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 800.0,
+        "median": 800.0,
+        "unit": "м3",
+        "count": 306,
+        "level": 1,
+        "query": "FTS+unit: устройств* бетон* основан* дорог* [м3]"
+      }
+    },
+    {
+      "idx": 18,
+      "original": "Установка дверных блоков двупольных металлических глухих (утепленных, противопож",
+      "unit": "шт",
+      "section": "прочее",
+      "material": {
+        "found": true,
+        "price": 48165.0,
+        "unit": "шт",
+        "count": 5,
+        "level": 1,
+        "query": "FTS exact: дверь* металлич* двупольн*",
+        "name": "Дверь метал. двупольная 2400*1270 EI 60 Д 17 Л (шт"
+      },
+      "norm": {
+        "found": true,
+        "items": 381,
+        "total": 1000,
+        "level": 1,
+        "query": "FTS work: установк* дверн* блок*",
+        "top_item": "Личинка для замка (Цилиндр механич.) (шт=1.000"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 1800.0,
+        "median": 1050.0,
+        "unit": "шт",
+        "count": 500,
+        "level": 1,
+        "query": "FTS+unit: установк* дверн* блок* двупольн* [шт]"
+      }
+    },
+    {
+      "idx": 19,
+      "original": "Установка дверных блоков однопольных металлических глухих (утепленных, противопо",
+      "unit": "шт",
+      "section": "прочее",
+      "material": {
+        "found": true,
+        "price": 24200.0,
+        "unit": "шт",
+        "count": 74,
+        "level": 1,
+        "query": "FTS exact: дверь* металлич* однопольн*",
+        "name": "Дверь метал. однопольная 2080*1160 EIS60 Д-34 Л (ш"
+      },
+      "norm": {
+        "found": true,
+        "items": 381,
+        "total": 1000,
+        "level": 1,
+        "query": "FTS work: установк* дверн* блок*",
+        "top_item": "Личинка для замка (Цилиндр механич.) (шт=1.000"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 800.0,
+        "median": 800.0,
+        "unit": "шт",
+        "count": 500,
+        "level": 1,
+        "query": "FTS+unit: установк* дверн* блок* однопольн* [шт]"
+      }
+    },
+    {
+      "idx": 20,
+      "original": "Монтаж алюминиевых витражных дверных блоков в составе витража (однопольных) (03.",
+      "unit": "шт",
+      "section": "фасад",
+      "material": {
+        "found": true,
+        "price": 39900.0,
+        "unit": "шт",
+        "count": 15,
+        "level": 3,
+        "query": "FTS partial: витраж* алюмин*",
+        "name": "Конструкция алюминиевая дверная (шт)"
+      },
+      "norm": {
+        "found": true,
+        "items": 181,
+        "total": 258,
+        "level": 1,
+        "query": "FTS work: монтаж* витраж* дверн*",
+        "top_item": "Саморез 4,8х80 (шт) (см)=20.000"
+      },
+      "labour": {
+        "found": true,
+        "recommended": 1500.0,
+        "median": 1000.0,
+        "unit": "шт",
+        "count": 500,
+        "level": 1,
+        "query": "FTS+unit: монтаж* витражн* дверн* [шт]"
+      }
+    }
+  ]
+}

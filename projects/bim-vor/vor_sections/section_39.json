@@ -1,0 +1,56 @@
+{
+  "section_id": "39",
+  "section_name": "Фундамент",
+  "positions": [
+    {
+      "row_index": 147,
+      "name": "Бетонирование фундаментной ж/б плиты из бетона B25 W6 F150",
+      "unit": "м3",
+      "qty_client": 3.87,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 148,
+      "name": "Армирование фундаментной ж/б плиты",
+      "unit": "тн",
+      "qty_client": 0.47,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 149,
+      "name": "Устройство битумного праймера 0,25кг/м2",
+      "unit": "м2",
+      "qty_client": 22,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 150,
+      "name": "Устройство оклеечной гидроизоляции \"Техноэласт Фундамент\", 2 слоя",
+      "unit": "м2",
+      "qty_client": 22,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 151,
+      "name": "Устройство мембраны \"PLANTER\"",
+      "unit": "м2",
+      "qty_client": 10,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

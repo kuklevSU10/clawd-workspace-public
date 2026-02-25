@@ -1,0 +1,142 @@
+[
+  {
+    "num": "1.8.2.3",
+    "name": "МОП (Оштукатуривание + Шпатлевание + Окраска)",
+    "unit": "кв.м",
+    "volume": 312.5,
+    "price_per_unit": 2500,
+    "row_total": 781250.0,
+    "price_type": "plaster",
+    "status": "YELLOW"
+  },
+  {
+    "num": "1.8.2.4",
+    "name": "ИТП (Оштукатуривание + Шпатлевание + Окраска)",
+    "unit": "кв.м",
+    "volume": 233.0,
+    "price_per_unit": 2500,
+    "row_total": 582500.0,
+    "price_type": "plaster",
+    "status": "YELLOW"
+  },
+  {
+    "num": "1.8.2.7",
+    "name": "Покраска сетей коммуникаций на потолке паркинга ( площадь потока 18 813,9 м2)",
+    "unit": "компл.",
+    "volume": 1.0,
+    "price_per_unit": 450,
+    "row_total": 450.0,
+    "price_type": "paint",
+    "status": "YELLOW"
+  },
+  {
+    "num": "1.8.2.9",
+    "name": "Отделка потолков в коридорах паркинга металлическими кассетами Эрдал",
+    "unit": "кв.м",
+    "volume": 1217.7,
+    "price_per_unit": 2500,
+    "row_total": 3044250.0,
+    "price_type": "by_m2",
+    "status": "YELLOW"
+  },
+  {
+    "num": "1.8.4.1",
+    "name": "Отделка пола автостоянки, тип П1",
+    "unit": "кв.м",
+    "volume": 18908.7,
+    "price_per_unit": 2500,
+    "row_total": 47271750.0,
+    "price_type": "by_m2",
+    "status": "YELLOW"
+  },
+  {
+    "num": "1.8.4.2",
+    "name": "Отделка пола рампы, тип П2, с поверхностным рисунком \"ёлочка\")",
+    "unit": "",
+    "volume": 221.0,
+    "price_per_unit": 3000,
+    "row_total": 663000.0,
+    "price_type": "unknown",
+    "status": "YELLOW"
+  },
+  {
+    "num": "1.8.4.4",
+    "name": "Отделка пола технических помещений, тип П5 (Гидропароизоляция 1 слой -пленка ПВХ",
+    "unit": "",
+    "volume": 452.5,
+    "price_per_unit": 3500,
+    "row_total": 1583750.0,
+    "price_type": "concrete",
+    "status": "YELLOW"
+  },
+  {
+    "num": "1.8.4.4.1",
+    "name": "Финишная отделка из функции помещения (плитка, наливной пол и т.д.) - 20мм",
+    "unit": "кв.м",
+    "volume": 452.5,
+    "price_per_unit": 5000,
+    "row_total": 2262500.0,
+    "price_type": "tiles",
+    "status": "YELLOW"
+  },
+  {
+    "num": "1.8.4.5",
+    "name": "Отделка пола техпространства подземного эт., стяжка цементно-песчаная М150, арми",
+    "unit": "кв.м",
+    "volume": 1133.1,
+    "price_per_unit": 145000,
+    "row_total": 164299500.0,
+    "price_type": "armatura",
+    "status": "YELLOW"
+  },
+  {
+    "num": "1.8.5.1",
+    "name": "Дизайнерская отделка полов, потолков, стен лифтового холла, отделка порталов лиф",
+    "unit": "м2",
+    "volume": 172.0,
+    "price_per_unit": 2500,
+    "row_total": 430000.0,
+    "price_type": "by_m2",
+    "status": "YELLOW"
+  },
+  {
+    "num": "2.6.2.5",
+    "name": "Отделка потолка паркинга - штукатурка t=10 мм, утеплитель ТЕХНОФАС (или аналог) ",
+    "unit": "кв.м",
+    "volume": 100.4,
+    "price_per_unit": 3500,
+    "row_total": 351400.0,
+    "price_type": "insulation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.4.147",
+    "name": "Комплект термопреобразователей сопротивления платиновых КТПТР-01",
+    "unit": "пар",
+    "volume": 8.0,
+    "price_per_unit": 3000,
+    "row_total": 24000.0,
+    "price_type": "unknown",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.6.3.10",
+    "name": "Труба для систем внутренней канализации Raupiano Plus Ø110 с шумопоглощающим опо",
+    "unit": "м.п.",
+    "volume": 10.0,
+    "price_per_unit": 1500,
+    "row_total": 15000.0,
+    "price_type": "pipes",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.6.3.11",
+    "name": "Труба для систем внутренней канализации Raupiano Plus Ø50 с шумопоглощающим опор",
+    "unit": "м.п.",
+    "volume": 20.0,
+    "price_per_unit": 1500,
+    "row_total": 30000.0,
+    "price_type": "pipes",
+    "status": "YELLOW"
+  }
+]

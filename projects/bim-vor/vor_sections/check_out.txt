@@ -1,0 +1,578 @@
+[
+  {
+    "section_id": "01",
+    "name": "Планировка территории",
+    "file": "section_01.json",
+    "row_start": 7,
+    "row_end": 8,
+    "positions_count": 1,
+    "bim_high": 0
+  },
+  {
+    "section_id": "02",
+    "name": "Временные сооружения",
+    "file": "section_02.json",
+    "row_start": 9,
+    "row_end": 10,
+    "positions_count": 1,
+    "bim_high": 0
+  },
+  {
+    "section_id": "03",
+    "name": "Дендрология",
+    "file": "section_03.json",
+    "row_start": 11,
+    "row_end": 12,
+    "positions_count": 1,
+    "bim_high": 0
+  },
+  {
+    "section_id": "04",
+    "name": "Устройство ограждения",
+    "file": "section_04.json",
+    "row_start": 15,
+    "row_end": 16,
+    "positions_count": 1,
+    "bim_high": 0
+  },
+  {
+    "section_id": "05",
+    "name": "Установка ворот",
+    "file": "section_05.json",
+    "row_start": 17,
+    "row_end": 19,
+    "positions_count": 2,
+    "bim_high": 0
+  },
+  {
+    "section_id": "06",
+    "name": "Установка информационных щитов",
+    "file": "section_06.json",
+    "row_start": 20,
+    "row_end": 24,
+    "positions_count": 4,
+    "bim_high": 1
+  },
+  {
+    "section_id": "07",
+    "name": "Устройство прочих технических средств организации дорожного движения на период строительства, в том числе:",
+    "file": "section_07.json",
+    "row_start": 25,
+    "row_end": 27,
+    "positions_count": 2,
+    "bim_high": 0
+  },
+  {
+    "section_id": "08",
+    "name": "Временные здания и сооружения",
+    "file": "section_08.json",
+    "row_start": 28,
+    "row_end": 31,
+    "positions_count": 3,
+    "bim_high": 0
+  },
+  {
+    "section_id": "09",
+    "name": "Устройство оснований",
+    "file": "section_09.json",
+    "row_start": 33,
+    "row_end": 36,
+    "positions_count": 3,
+    "bim_high": 0
+  },
+  {
+    "section_id": "10",
+    "name": "Устройство дорог и площадок",
+    "file": "section_10.json",
+    "row_start": 37,
+    "row_end": 40,
+    "positions_count": 3,
+    "bim_high": 0
+  },
+  {
+    "section_id": "11",
+    "name": "Временные инженерные сети",
+    "file": "section_11.json",
+    "row_start": 41,
+    "row_end": 45,
+    "positions_count": 4,
+    "bim_high": 0
+  },
+  {
+    "section_id": "12",
+    "name": "Организация работы подъемных механизмов",
+    "file": "section_12.json",
+    "row_start": 46,
+    "row_end": 50,
+    "positions_count": 4,
+    "bim_high": 0
+  },
+  {
+    "section_id": "13",
+    "name": "Демобилизация",
+    "file": "section_13.json",
+    "row_start": 51,
+    "row_end": 54,
+    "positions_count": 3,
+    "bim_high": 0
+  },
+  {
+    "section_id": "14",
+    "name": "Устройство ограждения котлована. Погружение шпунтового ограждения из труб",
+    "file": "section_14.json",
+    "row_start": 57,
+    "row_end": 59,
+    "positions_count": 2,
+    "bim_high": 0
+  },
+  {
+    "section_id": "15",
+    "name": "Устройство распорно-распределительной системы",
+    "file": "section_15.json",
+    "row_start": 60,
+    "row_end": 63,
+    "positions_count": 3,
+    "bim_high": 0
+  },
+  {
+    "section_id": "16",
+    "name": "Устройство деревянной забирки ограждения котлована",
+    "file": "section_16.json",
+    "row_start": 64,
+    "row_end": 66,
+    "positions_count": 2,
+    "bim_high": 0
+  },
+  {
+    "section_id": "17",
+    "name": "Демонтажные работы",
+    "file": "section_17.json",
+    "row_start": 67,
+    "row_end": 71,
+    "positions_count": 4,
+    "bim_high": 0
+  },
+  {
+    "section_id": "18",
+    "name": "Механизированная разработка грунта",
+    "file": "section_18.json",
+    "row_start": 73,
+    "row_end": 74,
+    "positions_count": 1,
+    "bim_high": 0
+  },
+  {
+    "section_id": "19",
+    "name": "Ручная доработка грунта",
+    "file": "section_19.json",
+    "row_start": 75,
+    "row_end": 76,
+    "positions_count": 1,
+    "bim_high": 0
+  },
+  {
+    "section_id": "20",
+    "name": "Вывоз, размещение",
+    "file": "section_20.json",
+    "row_start": 77,
+    "row_end": 78,
+    "positions_count": 1,
+    "bim_high": 0
+  },
+  {
+    "section_id": "21",
+    "name": "Обратная засыпка",
+    "file": "section_21.json",
+    "row_start": 79,
+    "row_end": 82,
+    "positions_count": 3,
+    "bim_high": 1
+  },
+  {
+    "section_id": "22",
+    "name": "Устройство бетонной подготовки",
+    "file": "section_22.json",
+    "row_start": 83,
+    "row_end": 84,
+    "positions_count": 1,
+    "bim_high": 1
+  },
+  {
+    "section_id": "23",
+    "name": "Устройство фундаментной ж/б плиты",
+    "file": "section_23.json",
+    "row_start": 85,
+    "row_end": 87,
+    "positions_count": 2,
+    "bim_high": 1
+  },
+  {
+    "section_id": "24",
+    "name": "Устройство швов бетонирования",
+    "file": "section_24.json",
+    "row_start": 88,
+    "row_end": 89,
+    "positions_count": 1,
+    "bim_high": 0
+  },
+  {
+    "section_id": "25",
+    "name": "Устройство защитной стяжки фундаментной ж/б плиты и галтели",
+    "file": "section_25.json",
+    "row_start": 90,
+    "row_end": 92,
+    "positions_count": 2,
+    "bim_high": 1
+  },
+  {
+    "section_id": "26",
+    "name": "Устройство горизонтальной гидроизоляции фундаментной плиты",
+    "file": "section_26.json",
+    "row_start": 93,
+    "row_end": 95,
+    "positions_count": 2,
+    "bim_high": 0
+  },
+  {
+    "section_id": "27",
+    "name": "Устройство вертикальной гидроизоляции фундаментной ж/б плиты",
+    "file": "section_27.json",
+    "row_start": 96,
+    "row_end": 100,
+    "positions_count": 4,
+    "bim_high": 1
+  },
+  {
+    "section_id": "28",
+    "name": "Устройство бетонной подготовки",
+    "file": "section_28.json",
+    "row_start": 101,
+    "row_end": 102,
+    "positions_count": 1,
+    "bim_high": 1
+  },
+  {
+    "section_id": "29",
+    "name": "Устройство ленточного фундамента",
+    "file": "section_29.json",
+    "row_start": 103,
+    "row_end": 105,
+    "positions_count": 2,
+    "bim_high": 1
+  },
+  {
+    "section_id": "30",
+    "name": "Устройство горизонтальной гидроизоляции ленточного фундамента",
+    "file": "section_30.json",
+    "row_start": 106,
+    "row_end": 107,
+    "positions_count": 1,
+    "bim_high": 0
+  },
+  {
+    "section_id": "31",
+    "name": "Устройство вертикальной гидроизоляции ленточного фундамента",
+    "file": "section_31.json",
+    "row_start": 108,
+    "row_end": 110,
+    "positions_count": 2,
+    "bim_high": 1
+  },
+  {
+    "section_id": "32",
+    "name": "Устройство монолитных ж/б вертикальных конструкций подземной части",
+    "file": "section_32.json",
+    "row_start": 111,
+    "row_end": 119,
+    "positions_count": 8,
+    "bim_high": 3
+  },
+  {
+    "section_id": "33",
+    "name": "Плита перекрытия над подвалом, толщиной 230мм",
+    "file": "section_33.json",
+    "row_start": 120,
+    "row_end": 122,
+    "positions_count": 2,
+    "bim_high": 1
+  },
+  {
+    "section_id": "34",
+    "name": "Плита перекрытия над воздухозаборным каналом, толщиной 200мм",
+    "file": "section_34.json",
+    "row_start": 123,
+    "row_end": 129,
+    "positions_count": 6,
+    "bim_high": 1
+  },
+  {
+    "section_id": "35",
+    "name": "Устройство гидроизоляции вертикальных конструкций подземной части",
+    "file": "section_35.json",
+    "row_start": 130,
+    "row_end": 136,
+    "positions_count": 6,
+    "bim_high": 0
+  },
+  {
+    "section_id": "36",
+    "name": "Лестничные марши подземной части, толщиной 200мм",
+    "file": "section_36.json",
+    "row_start": 137,
+    "row_end": 139,
+    "positions_count": 2,
+    "bim_high": 1
+  },
+  {
+    "section_id": "37",
+    "name": "Лестничные площадки подземной части, толщиной 200мм",
+    "file": "section_37.json",
+    "row_start": 140,
+    "row_end": 143,
+    "positions_count": 3,
+    "bim_high": 1
+  },
+  {
+    "section_id": "38",
+    "name": "Устройство бетонной подготовки лестничных маршей выходов из подвала и площадок",
+    "file": "section_38.json",
+    "row_start": 144,
+    "row_end": 145,
+    "positions_count": 1,
+    "bim_high": 1
+  },
+  {
+    "section_id": "39",
+    "name": "Фундамент",
+    "file": "section_39.json",
+    "row_start": 146,
+    "row_end": 151,
+    "positions_count": 5,
+    "bim_high": 1
+  },
+  {
+    "section_id": "40",
+    "name": "Лестничные марши выходов из подвала",
+    "file": "section_40.json",
+    "row_start": 152,
+    "row_end": 154,
+    "positions_count": 2,
+    "bim_high": 1
+  },
+  {
+    "section_id": "41",
+    "name": "Устройство монолитных ж/б вертикальных конструкций выходов из подвала (стены, парапет толщ. 200 мм.)",
+    "file": "section_41.json",
+    "row_start": 155,
+    "row_end": 157,
+    "positions_count": 2,
+    "bim_high": 1
+  },
+  {
+    "section_id": "42",
+    "name": "Плита покрытия",
+    "file": "section_42.json",
+    "row_start": 158,
+    "row_end": 163,
+    "positions_count": 5,
+    "bim_high": 1
+  },
+  {
+    "section_id": "43",
+    "name": "Устройство гидроизоляции вертикальных конструкций выходов из подвала",
+    "file": "section_43.json",
+    "row_start": 164,
+    "row_end": 170,
+    "positions_count": 6,
+    "bim_high": 0
+  },
+  {
+    "section_id": "44",
+    "name": "Устройство гидроизоляции лестниц выходов из подвала",
+    "file": "section_44.json",
+    "row_start": 171,
+    "row_end": 172,
+    "positions_count": 1,
+    "bim_high": 0
+  },
+  {
+    "section_id": "45",
+    "name": "Крыльца прочее (устройство дренажа крылец, засыпка подлестничных пространств песком, устр-во утепления)",
+    "file": "section_45.json",
+    "row_start": 173,
+    "row_end": 181,
+    "positions_count": 8,
+    "bim_high": 0
+  },
+  {
+    "section_id": "46",
+    "name": "Устройство бетонной подготовки воздухозаборных шахт, каналов и световых приямков",
+    "file": "section_46.json",
+    "row_start": 182,
+    "row_end": 183,
+    "positions_count": 1,
+    "bim_high": 1
+  },
+  {
+    "section_id": "47",
+    "name": "Устройство фундаментов воздухозаборных шахт, каналов и световых приямков, толщиной 300 мм",
+    "file": "section_47.json",
+    "row_start": 184,
+    "row_end": 186,
+    "positions_count": 2,
+    "bim_high": 1
+  },
+  {
+    "section_id": "48",
+    "name": "Устройство монолитных ж/б вертикальных конструкций воздухозаборных шахт, каналов и световых приямков",
+    "file": "section_48.json",
+    "row_start": 187,
+    "row_end": 189,
+    "positions_count": 2,
+    "bim_high": 1
+  },
+  {
+    "section_id": "49",
+    "name": "Плиты покрытия воздухозаборных каналов, толщиной 200мм",
+    "file": "section_49.json",
+    "row_start": 190,
+    "row_end": 192,
+    "positions_count": 2,
+    "bim_high": 1
+  },
+  {
+    "section_id": "50",
+    "name": "Устройство горизонтальной гидроизоляции фундаментов воздухозаборных шахт, каналов и световых приямков",
+    "file": "section_50.json",
+    "row_start": 193,
+    "row_end": 197,
+    "positions_count": 4,
+    "bim_high": 0
+  },
+  {
+    "section_id": "51",
+    "name": "Устройство вертикальной гидроизоляции ж/б вертикальных конструкций воздухозаборных шахт, каналов и световых приямков",
+    "file": "section_51.json",
+    "row_start": 198,
+    "row_end": 201,
+    "positions_count": 3,
+    "bim_high": 0
+  },
+  {
+    "section_id": "52",
+    "name": "Устройство деформационных швов",
+    "file": "section_52.json",
+    "row_start": 202,
+    "row_end": 206,
+    "positions_count": 4,
+    "bim_high": 0
+  },
+  {
+    "section_id": "53",
+    "name": "Устройство закладных деталей  воздухозаборной шахты №2",
+    "file": "section_53.json",
+    "row_start": 207,
+    "row_end": 210,
+    "positions_count": 2,
+    "bim_high": 1
+  },
+  {
+    "section_id": "54",
+    "name": "Устройство монолитных ж/б вертикальных конструкций надземной части (в т.ч. парапетов)",
+    "file": "section_54.json",
+    "row_start": 213,
+    "row_end": 217,
+    "positions_count": 4,
+    "bim_high": 2
+  },
+  {
+    "section_id": "55",
+    "name": "Устройство монолитных ж/б перекрытий и балок надземной части",
+    "file": "section_55.json",
+    "row_start": 218,
+    "row_end": 222,
+    "positions_count": 4,
+    "bim_high": 2
+  },
+  {
+    "section_id": "56",
+    "name": "Устройство монолитных ж/б конструкций лестничных маршей и площадок надземной части",
+    "file": "section_56.json",
+    "row_start": 223,
+    "row_end": 227,
+    "positions_count": 4,
+    "bim_high": 2
+  },
+  {
+    "section_id": "57",
+    "name": "Устройство крылец (входные группы №№1-4)",
+    "file": "section_57.json",
+    "row_start": 228,
+    "row_end": 236,
+    "positions_count": 8,
+    "bim_high": 1
+  },
+  {
+    "section_id": "58",
+    "name": "Устройство наружных ограждающих конструкций",
+    "file": "section_58.json",
+    "row_start": 237,
+    "row_end": 241,
+    "positions_count": 3,
+    "bim_high": 3
+  },
+  {
+    "section_id": "59",
+    "name": "Деформационные швы",
+    "file": "section_59.json",
+    "row_start": 242,
+    "row_end": 246,
+    "positions_count": 3,
+    "bim_high": 2
+  },
+  {
+    "section_id": "60",
+    "name": "Фахверк в кирпичных перегородках",
+    "file": "section_60.json",
+    "row_start": 248,
+    "row_end": 252,
+    "positions_count": 4,
+    "bim_high": 0
+  },
+  {
+    "section_id": "61",
+    "name": "Элементы крепления перегородок к ж.б. конструкциям, 381 точек крепления",
+    "file": "section_61.json",
+    "row_start": 253,
+    "row_end": 254,
+    "positions_count": 1,
+    "bim_high": 0
+  },
+  {
+    "section_id": "62",
+    "name": "Элементы крепления перегородок к потолку",
+    "file": "section_62.json",
+    "row_start": 255,
+    "row_end": 259,
+    "positions_count": 4,
+    "bim_high": 0
+  },
+  {
+    "section_id": "63",
+    "name": "Спецификации металлических элементов перемычек",
+    "file": "section_63.json",
+    "row_start": 260,
+    "row_end": 264,
+    "positions_count": 4,
+    "bim_high": 0
+  },
+  {
+    "section_id": "64",
+    "name": "Рамы под оборудование ОВ",
+    "file": "section_64.json",
+    "row_start": 265,
+    "row_end": 268,
+    "positions_count": 3,
+    "bim_high": 0
+  }
+]

@@ -1,0 +1,1892 @@
+[
+  {
+    "num": "1.7.2.1",
+    "name": "Стена внутренняя из керамзитобетонных блоков - 80 мм",
+    "unit": "куб.м",
+    "volume": 59.3,
+    "price_per_unit": 3500,
+    "row_total": 207550.0,
+    "price_type": "concrete",
+    "status": "YELLOW"
+  },
+  {
+    "num": "1.7.2.2",
+    "name": "Стена внутренняя из керамзитобетонных блоков - 190 мм",
+    "unit": "куб.м",
+    "volume": 239.1,
+    "price_per_unit": 3500,
+    "row_total": 836850.0,
+    "price_type": "concrete",
+    "status": "YELLOW"
+  },
+  {
+    "num": "1.8.2.9",
+    "name": "Отделка потолков в коридорах паркинга металлическими кассетами Эрдал",
+    "unit": "кв.м",
+    "volume": 1217.7,
+    "price_per_unit": 2500,
+    "row_total": 3044250.0,
+    "price_type": "by_m2",
+    "status": "YELLOW"
+  },
+  {
+    "num": "1.8.5.1",
+    "name": "Дизайнерская отделка полов, потолков, стен лифтового холла, отделка порталов лиф",
+    "unit": "м2",
+    "volume": 172.0,
+    "price_per_unit": 2500,
+    "row_total": 430000.0,
+    "price_type": "by_m2",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.10",
+    "name": "Воздуховод круглого сечения ø630",
+    "unit": "м.п.",
+    "volume": 33.0,
+    "price_per_unit": 2000,
+    "row_total": 66000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.11",
+    "name": "Воздуховод круглого сечения ø710",
+    "unit": "м.п.",
+    "volume": 12.5,
+    "price_per_unit": 2000,
+    "row_total": 25000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.12",
+    "name": "Воздуховод прямоугольного сечения 100x100",
+    "unit": "м.п.",
+    "volume": 312.0,
+    "price_per_unit": 2000,
+    "row_total": 624000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.13",
+    "name": "Воздуховод прямоугольного сечения 150x100",
+    "unit": "м.п.",
+    "volume": 176.0,
+    "price_per_unit": 2000,
+    "row_total": 352000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.14",
+    "name": "Воздуховод прямоугольного сечения 200x100",
+    "unit": "м.п.",
+    "volume": 131.0,
+    "price_per_unit": 2000,
+    "row_total": 262000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.16",
+    "name": "Воздуховод прямоугольного сечения 400x100",
+    "unit": "м.п.",
+    "volume": 55.6,
+    "price_per_unit": 2000,
+    "row_total": 111200.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.17",
+    "name": "Воздуховод прямоугольного сечения 150x150",
+    "unit": "м.п.",
+    "volume": 37.0,
+    "price_per_unit": 2000,
+    "row_total": 74000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.18",
+    "name": "Воздуховод прямоугольного сечения 200x150",
+    "unit": "м.п.",
+    "volume": 83.5,
+    "price_per_unit": 2000,
+    "row_total": 167000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.19",
+    "name": "Воздуховод прямоугольного сечения 250x150",
+    "unit": "м.п.",
+    "volume": 58.5,
+    "price_per_unit": 2000,
+    "row_total": 117000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.24",
+    "name": "Воздуховод прямоугольного сечения 200x200",
+    "unit": "м.п.",
+    "volume": 1022.0,
+    "price_per_unit": 2000,
+    "row_total": 2044000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.25",
+    "name": "Воздуховод прямоугольного сечения 250x200",
+    "unit": "м.п.",
+    "volume": 65.5,
+    "price_per_unit": 2000,
+    "row_total": 131000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.26",
+    "name": "Воздуховод прямоугольного сечения 300x200",
+    "unit": "м.п.",
+    "volume": 70.0,
+    "price_per_unit": 2000,
+    "row_total": 140000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.27",
+    "name": "Воздуховод прямоугольного сечения 350x200",
+    "unit": "м.п.",
+    "volume": 4.7,
+    "price_per_unit": 2000,
+    "row_total": 9400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.31",
+    "name": "Воздуховод прямоугольного сечения 250x100",
+    "unit": "м.п.",
+    "volume": 9.5,
+    "price_per_unit": 2000,
+    "row_total": 19000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.32",
+    "name": "Воздуховод прямоугольного сечения 250x250",
+    "unit": "м.п.",
+    "volume": 202.5,
+    "price_per_unit": 2000,
+    "row_total": 405000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.33",
+    "name": "Воздуховод прямоугольного сечения 300x250",
+    "unit": "м.п.",
+    "volume": 116.5,
+    "price_per_unit": 2000,
+    "row_total": 233000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.34",
+    "name": "Воздуховод прямоугольного сечения 350x250",
+    "unit": "м.п.",
+    "volume": 153.0,
+    "price_per_unit": 2000,
+    "row_total": 306000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.35",
+    "name": "Воздуховод прямоугольного сечения 400x250",
+    "unit": "м.п.",
+    "volume": 102.5,
+    "price_per_unit": 2000,
+    "row_total": 205000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.36",
+    "name": "Воздуховод прямоугольного сечения 450x250",
+    "unit": "м.п.",
+    "volume": 132.0,
+    "price_per_unit": 2000,
+    "row_total": 264000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.38",
+    "name": "Воздуховод прямоугольного сечения 650x250",
+    "unit": "м.п.",
+    "volume": 46.5,
+    "price_per_unit": 2000,
+    "row_total": 93000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.39",
+    "name": "Воздуховод прямоугольного сечения 1000x250",
+    "unit": "м.п.",
+    "volume": 71.0,
+    "price_per_unit": 2000,
+    "row_total": 142000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.40",
+    "name": "Воздуховод прямоугольного сечения 300x300",
+    "unit": "м.п.",
+    "volume": 219.5,
+    "price_per_unit": 2000,
+    "row_total": 439000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.41",
+    "name": "Воздуховод прямоугольного сечения 350x300",
+    "unit": "м.п.",
+    "volume": 39.0,
+    "price_per_unit": 2000,
+    "row_total": 78000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.42",
+    "name": "Воздуховод прямоугольного сечения 400x300",
+    "unit": "м.п.",
+    "volume": 98.2,
+    "price_per_unit": 2000,
+    "row_total": 196400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.43",
+    "name": "Воздуховод прямоугольного сечения 500x300",
+    "unit": "м.п.",
+    "volume": 47.7,
+    "price_per_unit": 2000,
+    "row_total": 95400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.44",
+    "name": "Воздуховод прямоугольного сечения 600x300",
+    "unit": "м.п.",
+    "volume": 2.0,
+    "price_per_unit": 2000,
+    "row_total": 4000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.48",
+    "name": "Воздуховод прямоугольного сечения 350x350",
+    "unit": "м.п.",
+    "volume": 79.5,
+    "price_per_unit": 2000,
+    "row_total": 159000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.49",
+    "name": "Воздуховод прямоугольного сечения 500x350",
+    "unit": "м.п.",
+    "volume": 40.5,
+    "price_per_unit": 2000,
+    "row_total": 81000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.50",
+    "name": "Воздуховод прямоугольного сечения 600x350",
+    "unit": "м.п.",
+    "volume": 11.6,
+    "price_per_unit": 2000,
+    "row_total": 23200.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.51",
+    "name": "Воздуховод прямоугольного сечения 400x200",
+    "unit": "м.п.",
+    "volume": 100.5,
+    "price_per_unit": 2000,
+    "row_total": 201000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.52",
+    "name": "Воздуховод прямоугольного сечения 400x350",
+    "unit": "м.п.",
+    "volume": 9.5,
+    "price_per_unit": 2000,
+    "row_total": 19000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.53",
+    "name": "Воздуховод прямоугольного сечения 400x400",
+    "unit": "м.п.",
+    "volume": 6.0,
+    "price_per_unit": 2000,
+    "row_total": 12000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.55",
+    "name": "Воздуховод прямоугольного сечения 500x400",
+    "unit": "м.п.",
+    "volume": 21.5,
+    "price_per_unit": 2000,
+    "row_total": 43000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.56",
+    "name": "Воздуховод прямоугольного сечения 600x400",
+    "unit": "м.п.",
+    "volume": 92.0,
+    "price_per_unit": 2000,
+    "row_total": 184000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.57",
+    "name": "Воздуховод прямоугольного сечения 700x400",
+    "unit": "м.п.",
+    "volume": 16.4,
+    "price_per_unit": 2000,
+    "row_total": 32800.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.60",
+    "name": "Воздуховод прямоугольного сечения 450x300",
+    "unit": "м.п.",
+    "volume": 111.0,
+    "price_per_unit": 2000,
+    "row_total": 222000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.61",
+    "name": "Воздуховод прямоугольного сечения 450x350",
+    "unit": "м.п.",
+    "volume": 37.0,
+    "price_per_unit": 2000,
+    "row_total": 74000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.64",
+    "name": "Воздуховод прямоугольного сечения 600x450",
+    "unit": "м.п.",
+    "volume": 97.6,
+    "price_per_unit": 2000,
+    "row_total": 195200.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.65",
+    "name": "Воздуховод прямоугольного сечения 700x450",
+    "unit": "м.п.",
+    "volume": 107.2,
+    "price_per_unit": 2000,
+    "row_total": 214400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.66",
+    "name": "Воздуховод прямоугольного сечения 500x250",
+    "unit": "м.п.",
+    "volume": 72.1,
+    "price_per_unit": 2000,
+    "row_total": 144200.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.68",
+    "name": "Воздуховод прямоугольного сечения 550x500",
+    "unit": "м.п.",
+    "volume": 4.7,
+    "price_per_unit": 2000,
+    "row_total": 9400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.69",
+    "name": "Воздуховод прямоугольного сечения 600x500",
+    "unit": "м.п.",
+    "volume": 98.5,
+    "price_per_unit": 2000,
+    "row_total": 197000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.70",
+    "name": "Воздуховод прямоугольного сечения 650x500",
+    "unit": "м.п.",
+    "volume": 52.1,
+    "price_per_unit": 2000,
+    "row_total": 104200.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.71",
+    "name": "Воздуховод прямоугольного сечения 700x500",
+    "unit": "м.п.",
+    "volume": 235.2,
+    "price_per_unit": 2000,
+    "row_total": 470400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.72",
+    "name": "Воздуховод прямоугольного сечения 1000x500",
+    "unit": "м.п.",
+    "volume": 16.2,
+    "price_per_unit": 2000,
+    "row_total": 32400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.73",
+    "name": "Воздуховод прямоугольного сечения 550x250",
+    "unit": "м.п.",
+    "volume": 29.0,
+    "price_per_unit": 2000,
+    "row_total": 58000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.74",
+    "name": "Воздуховод прямоугольного сечения 550x300",
+    "unit": "м.п.",
+    "volume": 97.0,
+    "price_per_unit": 2000,
+    "row_total": 194000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.75",
+    "name": "Воздуховод прямоугольного сечения 550x350",
+    "unit": "м.п.",
+    "volume": 6.6,
+    "price_per_unit": 2000,
+    "row_total": 13200.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.76",
+    "name": "Воздуховод прямоугольного сечения 550x400",
+    "unit": "м.п.",
+    "volume": 36.5,
+    "price_per_unit": 2000,
+    "row_total": 73000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.77",
+    "name": "Воздуховод прямоугольного сечения 550x450",
+    "unit": "м.п.",
+    "volume": 11.0,
+    "price_per_unit": 2000,
+    "row_total": 22000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.78",
+    "name": "Воздуховод прямоугольного сечения 550x550",
+    "unit": "м.п.",
+    "volume": 82.2,
+    "price_per_unit": 2000,
+    "row_total": 164400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.79",
+    "name": "Воздуховод прямоугольного сечения 600x550",
+    "unit": "м.п.",
+    "volume": 103.7,
+    "price_per_unit": 2000,
+    "row_total": 207400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.81",
+    "name": "Воздуховод прямоугольного сечения 900x550",
+    "unit": "м.п.",
+    "volume": 6.0,
+    "price_per_unit": 2000,
+    "row_total": 12000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.83",
+    "name": "Воздуховод прямоугольного сечения 1050x550",
+    "unit": "м.п.",
+    "volume": 5.0,
+    "price_per_unit": 2000,
+    "row_total": 10000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.84",
+    "name": "Воздуховод прямоугольного сечения 600x600",
+    "unit": "м.п.",
+    "volume": 3.5,
+    "price_per_unit": 2000,
+    "row_total": 7000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.85",
+    "name": "Воздуховод прямоугольного сечения 650x600",
+    "unit": "м.п.",
+    "volume": 76.0,
+    "price_per_unit": 2000,
+    "row_total": 152000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.86",
+    "name": "Воздуховод прямоугольного сечения 700x600",
+    "unit": "м.п.",
+    "volume": 2.0,
+    "price_per_unit": 2000,
+    "row_total": 4000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.87",
+    "name": "Воздуховод прямоугольного сечения 800x600",
+    "unit": "м.п.",
+    "volume": 12.5,
+    "price_per_unit": 2000,
+    "row_total": 25000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.88",
+    "name": "Воздуховод прямоугольного сечения 900x600",
+    "unit": "м.п.",
+    "volume": 126.2,
+    "price_per_unit": 2000,
+    "row_total": 252400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.89",
+    "name": "Воздуховод прямоугольного сечения 1000x600",
+    "unit": "м.п.",
+    "volume": 326.8,
+    "price_per_unit": 2000,
+    "row_total": 653600.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.90",
+    "name": "Воздуховод прямоугольного сечения 1050x600",
+    "unit": "м.п.",
+    "volume": 333.6,
+    "price_per_unit": 2000,
+    "row_total": 667200.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.91",
+    "name": "Воздуховод прямоугольного сечения 1150x600",
+    "unit": "м.п.",
+    "volume": 0.2,
+    "price_per_unit": 2000,
+    "row_total": 400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.92",
+    "name": "Воздуховод прямоугольного сечения 650x400",
+    "unit": "м.п.",
+    "volume": 18.0,
+    "price_per_unit": 2000,
+    "row_total": 36000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.93",
+    "name": "Воздуховод прямоугольного сечения 650x450",
+    "unit": "м.п.",
+    "volume": 18.0,
+    "price_per_unit": 2000,
+    "row_total": 36000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.94",
+    "name": "Воздуховод прямоугольного сечения 650x650",
+    "unit": "м.п.",
+    "volume": 11.0,
+    "price_per_unit": 2000,
+    "row_total": 22000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.98",
+    "name": "Воздуховод прямоугольного сечения 1000x700",
+    "unit": "м.п.",
+    "volume": 9.5,
+    "price_per_unit": 2000,
+    "row_total": 19000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.99",
+    "name": "Воздуховод прямоугольного сечения 1050x700",
+    "unit": "м.п.",
+    "volume": 20.0,
+    "price_per_unit": 2000,
+    "row_total": 40000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.100",
+    "name": "Воздуховод прямоугольного сечения 750x450",
+    "unit": "м.п.",
+    "volume": 23.0,
+    "price_per_unit": 2000,
+    "row_total": 46000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.101",
+    "name": "Воздуховод прямоугольного сечения 750x500",
+    "unit": "м.п.",
+    "volume": 22.0,
+    "price_per_unit": 2000,
+    "row_total": 44000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.102",
+    "name": "Воздуховод прямоугольного сечения 750x600",
+    "unit": "м.п.",
+    "volume": 25.0,
+    "price_per_unit": 2000,
+    "row_total": 50000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.106",
+    "name": "Воздуховод прямоугольного сечения 800x400",
+    "unit": "м.п.",
+    "volume": 3.0,
+    "price_per_unit": 2000,
+    "row_total": 6000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.107",
+    "name": "Воздуховод прямоугольного сечения 800x450",
+    "unit": "м.п.",
+    "volume": 6.5,
+    "price_per_unit": 2000,
+    "row_total": 13000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.108",
+    "name": "Воздуховод прямоугольного сечения 800x500",
+    "unit": "м.п.",
+    "volume": 44.0,
+    "price_per_unit": 2000,
+    "row_total": 88000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.109",
+    "name": "Воздуховод прямоугольного сечения 800x550",
+    "unit": "м.п.",
+    "volume": 16.7,
+    "price_per_unit": 2000,
+    "row_total": 33400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.110",
+    "name": "Воздуховод прямоугольного сечения 800x800",
+    "unit": "м.п.",
+    "volume": 22.5,
+    "price_per_unit": 2000,
+    "row_total": 45000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.112",
+    "name": "Воздуховод прямоугольного сечения 850x400",
+    "unit": "м.п.",
+    "volume": 6.5,
+    "price_per_unit": 2000,
+    "row_total": 13000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.113",
+    "name": "Воздуховод прямоугольного сечения 850x450",
+    "unit": "м.п.",
+    "volume": 46.0,
+    "price_per_unit": 2000,
+    "row_total": 92000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.114",
+    "name": "Воздуховод прямоугольного сечения 850x600",
+    "unit": "м.п.",
+    "volume": 17.0,
+    "price_per_unit": 2000,
+    "row_total": 34000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.117",
+    "name": "Воздуховод прямоугольного сечения 900x500",
+    "unit": "м.п.",
+    "volume": 18.0,
+    "price_per_unit": 2000,
+    "row_total": 36000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.118",
+    "name": "Воздуховод прямоугольного сечения 900x800",
+    "unit": "м.п.",
+    "volume": 104.5,
+    "price_per_unit": 2000,
+    "row_total": 209000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.119",
+    "name": "Воздуховод прямоугольного сечения 1050x900",
+    "unit": "м.п.",
+    "volume": 16.0,
+    "price_per_unit": 2000,
+    "row_total": 32000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.120",
+    "name": "Воздуховод прямоугольного сечения 1700x900",
+    "unit": "м.п.",
+    "volume": 6.7,
+    "price_per_unit": 2000,
+    "row_total": 13400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.121",
+    "name": "Воздуховод прямоугольного сечения 950x400",
+    "unit": "м.п.",
+    "volume": 18.0,
+    "price_per_unit": 2000,
+    "row_total": 36000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.123",
+    "name": "Воздуховод прямоугольного сечения 950x600",
+    "unit": "м.п.",
+    "volume": 18.0,
+    "price_per_unit": 2000,
+    "row_total": 36000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.125",
+    "name": "Воздуховод прямоугольного сечения 1000x650",
+    "unit": "м.п.",
+    "volume": 20.0,
+    "price_per_unit": 2000,
+    "row_total": 40000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.126",
+    "name": "Воздуховод прямоугольного сечения 1000x800",
+    "unit": "м.п.",
+    "volume": 9.0,
+    "price_per_unit": 2000,
+    "row_total": 18000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.128",
+    "name": "Воздуховод прямоугольного сечения 1050x1000",
+    "unit": "м.п.",
+    "volume": 27.0,
+    "price_per_unit": 2000,
+    "row_total": 54000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.129",
+    "name": "Воздуховод прямоугольного сечения 1100x1000",
+    "unit": "м.п.",
+    "volume": 13.1,
+    "price_per_unit": 2000,
+    "row_total": 26200.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.130",
+    "name": "Воздуховод прямоугольного сечения 1150x1000",
+    "unit": "м.п.",
+    "volume": 82.0,
+    "price_per_unit": 2000,
+    "row_total": 164000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.132",
+    "name": "Воздуховод прямоугольного сечения 1050x750",
+    "unit": "м.п.",
+    "volume": 4.0,
+    "price_per_unit": 2000,
+    "row_total": 8000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.133",
+    "name": "Воздуховод прямоугольного сечения 1050x800",
+    "unit": "м.п.",
+    "volume": 6.5,
+    "price_per_unit": 2000,
+    "row_total": 13000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.134",
+    "name": "Воздуховод прямоугольного сечения 1050x1050",
+    "unit": "м.п.",
+    "volume": 4.0,
+    "price_per_unit": 2000,
+    "row_total": 8000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.136",
+    "name": "Воздуховод прямоугольного сечения 1250x1050",
+    "unit": "м.п.",
+    "volume": 4.2,
+    "price_per_unit": 2000,
+    "row_total": 8400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.138",
+    "name": "Воздуховод прямоугольного сечения 1100x600",
+    "unit": "м.п.",
+    "volume": 9.5,
+    "price_per_unit": 2000,
+    "row_total": 19000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.139",
+    "name": "Воздуховод прямоугольного сечения 1100x650",
+    "unit": "м.п.",
+    "volume": 9.5,
+    "price_per_unit": 2000,
+    "row_total": 19000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.141",
+    "name": "Воздуховод прямоугольного сечения 1150x650",
+    "unit": "м.п.",
+    "volume": 23.5,
+    "price_per_unit": 2000,
+    "row_total": 47000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.142",
+    "name": "Воздуховод прямоугольного сечения 1150x700",
+    "unit": "м.п.",
+    "volume": 4.7,
+    "price_per_unit": 2000,
+    "row_total": 9400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.143",
+    "name": "Воздуховод прямоугольного сечения 1150x1050",
+    "unit": "м.п.",
+    "volume": 5.6,
+    "price_per_unit": 2000,
+    "row_total": 11200.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.145",
+    "name": "Воздуховод прямоугольного сечения 1200x600",
+    "unit": "м.п.",
+    "volume": 425.0,
+    "price_per_unit": 2000,
+    "row_total": 850000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.151",
+    "name": "Воздуховод прямоугольного сечения 1300x550",
+    "unit": "м.п.",
+    "volume": 146.4,
+    "price_per_unit": 2000,
+    "row_total": 292800.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.152",
+    "name": "Воздуховод прямоугольного сечения 1300x600",
+    "unit": "м.п.",
+    "volume": 33.7,
+    "price_per_unit": 2000,
+    "row_total": 67400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.154",
+    "name": "Воздуховод прямоугольного сечения 1300x1100",
+    "unit": "м.п.",
+    "volume": 0.7,
+    "price_per_unit": 2000,
+    "row_total": 1400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.159",
+    "name": "Воздуховод прямоугольного сечения 1450x500",
+    "unit": "м.п.",
+    "volume": 80.1,
+    "price_per_unit": 2000,
+    "row_total": 160200.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.162",
+    "name": "Воздуховод прямоугольного сечения 1500x650",
+    "unit": "м.п.",
+    "volume": 150.0,
+    "price_per_unit": 2000,
+    "row_total": 300000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.163",
+    "name": "Воздуховод прямоугольного сечения 1500x800",
+    "unit": "м.п.",
+    "volume": 54.5,
+    "price_per_unit": 2000,
+    "row_total": 109000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.164",
+    "name": "Воздуховод прямоугольного сечения 1500x1000",
+    "unit": "м.п.",
+    "volume": 16.7,
+    "price_per_unit": 2000,
+    "row_total": 33400.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.165",
+    "name": "Воздуховод прямоугольного сечения 1600x500",
+    "unit": "м.п.",
+    "volume": 80.0,
+    "price_per_unit": 2000,
+    "row_total": 160000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.167",
+    "name": "Воздуховод прямоугольного сечения 1700x600",
+    "unit": "м.п.",
+    "volume": 1.6,
+    "price_per_unit": 2000,
+    "row_total": 3200.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.168",
+    "name": "Воздуховод прямоугольного сечения 1700x1100",
+    "unit": "м.п.",
+    "volume": 0.8,
+    "price_per_unit": 2000,
+    "row_total": 1600.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.172",
+    "name": "Воздуховод прямоугольного сечения 1800x500",
+    "unit": "м.п.",
+    "volume": 78.6,
+    "price_per_unit": 2000,
+    "row_total": 157200.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.173",
+    "name": "Воздуховод прямоугольного сечения 1800x1100",
+    "unit": "м.п.",
+    "volume": 4.3,
+    "price_per_unit": 2000,
+    "row_total": 8600.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.174",
+    "name": "Воздуховод прямоугольного сечения 1900x1050",
+    "unit": "м.п.",
+    "volume": 0.8,
+    "price_per_unit": 2000,
+    "row_total": 1600.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.177",
+    "name": "Воздуховод прямоугольного сечения 2050x600",
+    "unit": "м.п.",
+    "volume": 0.6,
+    "price_per_unit": 2000,
+    "row_total": 1200.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.178",
+    "name": "Воздуховод прямоугольного сечения 2050x1050",
+    "unit": "м.п.",
+    "volume": 0.8,
+    "price_per_unit": 2000,
+    "row_total": 1600.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.179",
+    "name": "Воздуховод прямоугольного сечения 2100x600",
+    "unit": "м.п.",
+    "volume": 0.6,
+    "price_per_unit": 2000,
+    "row_total": 1200.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.180",
+    "name": "Воздуховод прямоугольного сечения 2100x1050",
+    "unit": "м.п.",
+    "volume": 0.6,
+    "price_per_unit": 2000,
+    "row_total": 1200.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.182",
+    "name": "Воздуховод прямоугольного сечения 2200x1050",
+    "unit": "м.п.",
+    "volume": 2.3,
+    "price_per_unit": 2000,
+    "row_total": 4600.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.184",
+    "name": "Воздуховод прямоугольного сечения 2400x1100",
+    "unit": "м.п.",
+    "volume": 7.8,
+    "price_per_unit": 2000,
+    "row_total": 15600.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.186",
+    "name": "Воздуховод прямоугольного сечения 2500x600",
+    "unit": "м.п.",
+    "volume": 1.0,
+    "price_per_unit": 2000,
+    "row_total": 2000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.188",
+    "name": "Воздуховод прямоугольного сечения 2600x600",
+    "unit": "м.п.",
+    "volume": 0.6,
+    "price_per_unit": 2000,
+    "row_total": 1200.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.2.192",
+    "name": "Оцинкованный материал для окожушивания воздуховодов 1 мм",
+    "unit": "м2",
+    "volume": 40.0,
+    "price_per_unit": 3500,
+    "row_total": 140000.0,
+    "price_type": "ductwork",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.5.15",
+    "name": "Решетка противодымной вентиляции 2400х1100",
+    "unit": "шт.",
+    "volume": 10.0,
+    "price_per_unit": 25000,
+    "row_total": 250000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.5.36",
+    "name": "Решетка общеобменной вентиляции 300х200",
+    "unit": "шт.",
+    "volume": 18.0,
+    "price_per_unit": 25000,
+    "row_total": 450000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.5.37",
+    "name": "Решетка общеобменной вентиляции 200х150",
+    "unit": "шт.",
+    "volume": 20.0,
+    "price_per_unit": 25000,
+    "row_total": 500000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.5.38",
+    "name": "Решетка общеобменной вентиляции 200х100",
+    "unit": "шт.",
+    "volume": 30.0,
+    "price_per_unit": 25000,
+    "row_total": 750000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.5.39",
+    "name": "Решетка общеобменной вентиляции 100х100",
+    "unit": "шт.",
+    "volume": 66.0,
+    "price_per_unit": 25000,
+    "row_total": 1650000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.5.42",
+    "name": "Решетка общеобменной вентиляции 150х100",
+    "unit": "шт.",
+    "volume": 118.0,
+    "price_per_unit": 25000,
+    "row_total": 2950000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.5.43",
+    "name": "Решетка общеобменной вентиляции 400х250",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.5.46",
+    "name": "Решетка общеобменной вентиляции 500х250",
+    "unit": "шт.",
+    "volume": 191.0,
+    "price_per_unit": 25000,
+    "row_total": 4775000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.5.51",
+    "name": "Решетка общеобменной вентиляции 700х500",
+    "unit": "шт.",
+    "volume": 8.0,
+    "price_per_unit": 25000,
+    "row_total": 200000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.1.5.52",
+    "name": "Решетка общеобменной вентиляции 200х200",
+    "unit": "шт.",
+    "volume": 302.0,
+    "price_per_unit": 25000,
+    "row_total": 7550000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.4.5",
+    "name": "Пластинчатый т/о системы отопления; Q=5,034 Гкал/ч, S=74,448 м2  НН№43 Ридан",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 5000,
+    "row_total": 5000.0,
+    "price_type": "by_sht",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.4.6",
+    "name": "Пластинчатый т/о системы вентиляции; Q=3,070 Гкал/ч, S=45,551 м2 НН№41 Ридан",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.4.10",
+    "name": "Насос циркуляционный системы отопления; G=254,69 м3/ч, H=28,83 м, N=30 кВт c вын",
+    "unit": "шт.",
+    "volume": 2.0,
+    "price_per_unit": 5000,
+    "row_total": 10000.0,
+    "price_type": "by_sht",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.4.11",
+    "name": "Насос циркуляционный системы вентиляции; G=124,05 м3/ч, H=29,68 м, N=15,0 кВт c ",
+    "unit": "шт.",
+    "volume": 2.0,
+    "price_per_unit": 25000,
+    "row_total": 50000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.4.131",
+    "name": "Трубка петлевая 90 градусов G1/2-G1/2(внутр.-наруж.) прямая",
+    "unit": "шт.",
+    "volume": 4.0,
+    "price_per_unit": 5000,
+    "row_total": 20000.0,
+    "price_type": "by_sht",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.6.4.101",
+    "name": "Опорная труба SML для стояков без опорного кольца DN100",
+    "unit": "шт.",
+    "volume": 2.0,
+    "price_per_unit": 5000,
+    "row_total": 10000.0,
+    "price_type": "pipes",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.7.46",
+    "name": "Соединительные детали трубопроводов стальные неоцинкованные DN65",
+    "unit": "шт.",
+    "volume": 690.0,
+    "price_per_unit": 5000,
+    "row_total": 3450000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.7.47",
+    "name": "Соединительные детали трубопроводов стальные неоцинкованные DN80",
+    "unit": "шт.",
+    "volume": 200.0,
+    "price_per_unit": 5000,
+    "row_total": 1000000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.7.48",
+    "name": "Соединительные детали трубопроводов стальные неоцинкованные DN125",
+    "unit": "шт.",
+    "volume": 62.0,
+    "price_per_unit": 5000,
+    "row_total": 310000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.7.49",
+    "name": "Соединительные детали трубопроводов стальные неоцинкованные DN150",
+    "unit": "шт.",
+    "volume": 180.0,
+    "price_per_unit": 5000,
+    "row_total": 900000.0,
+    "price_type": "cable",
+    "status": "YELLOW"
+  },
+  {
+    "num": "3.10.6",
+    "name": "Монтаж колодца смотрового Ø1000, из сб. ж/бетонных элементов по ГОСТ 8020-2016",
+    "unit": "шт.",
+    "volume": 11.0,
+    "price_per_unit": 3500,
+    "row_total": 38500.0,
+    "price_type": "concrete",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.241",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.242",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.243",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.244",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.245",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.246",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.247",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.248",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.249",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.250",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.251",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.252",
+    "name": "Шкаф управления противодымной вентиляцией с калорифером",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.253",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.254",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.255",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.256",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.257",
+    "name": "Шкаф управления противодымной вентиляцией с калорифером",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.258",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.259",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.260",
+    "name": "Шкаф управления противодымной вентиляцией с калорифером",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.261",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.262",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.263",
+    "name": "Шкаф управления противодымной вентиляцией с калорифером",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.264",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.265",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.266",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.267",
+    "name": "Шкаф управления противодымной вентиляцией с калорифером",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.268",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.269",
+    "name": "Шкаф управления противодымной вентиляцией с калорифером",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.270",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.271",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.272",
+    "name": "Шкаф управления противодымной вентиляцией с калорифером",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.273",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.274",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.275",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.276",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.277",
+    "name": "Шкаф управления противодымной вентиляцией с калорифером",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.278",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.1.279",
+    "name": "Шкаф управления противодымной вентиляцией",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.1.10.3",
+    "name": "Вентиляционный блок «TEHSTRONG VB» (100×100×55 мм)",
+    "unit": "шт.",
+    "volume": 186.0,
+    "price_per_unit": 25000,
+    "row_total": 4650000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.3.21",
+    "name": "Устройство подачи программ вещания с усилителем ОУ 9101 «первичный» УППВ 1918 М1",
+    "unit": "шт.",
+    "volume": 1.0,
+    "price_per_unit": 25000,
+    "row_total": 25000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.3.22",
+    "name": "Устройство подачи программ вещания с усилителем ОУ 9101 «последующий» УППВ 1918 ",
+    "unit": "шт.",
+    "volume": 3.0,
+    "price_per_unit": 25000,
+    "row_total": 75000.0,
+    "price_type": "ventilation",
+    "status": "YELLOW"
+  },
+  {
+    "num": "4.2.8.1",
+    "name": "Щит автоматизации вентиляции, ЩА-П, ЩА-В, ЩА-ПВ в сборе",
+    "unit": "шт",
+    "volume": 17.0,
+    "price_per_unit": 15000,
+    "row_total": 255000.0,
+    "price_type": "electrical_equip",
+    "status": "YELLOW"
+  }
+]

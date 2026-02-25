@@ -1,0 +1,10 @@
+{"section_id":"32","status":"completed","positions":[
+  {"row_index":112,"status":"done","volume":42.55,"element_count":63,"attempts":1},
+  {"row_index":113,"status":"not_in_bim"},
+  {"row_index":114,"status":"warning","volume":0.0,"element_count":0,"attempts":1,"note":"No concrete 250mm walls underground in BIM"},
+  {"row_index":115,"status":"not_in_bim"},
+  {"row_index":116,"status":"done","volume":116.643,"element_count":59,"attempts":1},
+  {"row_index":117,"status":"not_in_bim"},
+  {"row_index":118,"status":"not_in_bim"},
+  {"row_index":119,"status":"not_in_bim"}
+]}

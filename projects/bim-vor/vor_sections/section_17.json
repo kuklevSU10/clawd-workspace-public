@@ -1,0 +1,46 @@
+{
+  "section_id": "17",
+  "section_name": "Демонтажные работы",
+  "positions": [
+    {
+      "row_index": 68,
+      "name": "Демонтаж деревянной забирки ограждения котлована",
+      "unit": "м3",
+      "qty_client": 2.7,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 69,
+      "name": "Демонтаж шпунтового ограждения из труб ∅219х8, L=7400мм (18 23 шт)",
+      "unit": "тн",
+      "qty_client": 6.29,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 70,
+      "name": "Демонтаж распорно-распределительной системы",
+      "unit": "тн",
+      "qty_client": 1.49,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 71,
+      "name": "Обратная засыпка скважин после демонтажа распорно-распределительной системы Купл.=0,95",
+      "unit": "м3",
+      "qty_client": 5.01,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    }
+  ]
+}

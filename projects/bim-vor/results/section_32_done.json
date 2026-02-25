@@ -1,0 +1,86 @@
+{
+  "section_id": "32",
+  "section_name": "Монолитные ж/б конструкции ПОДЗЕМНОЙ части",
+  "status": "completed",
+  "underground_levels": [
+    {"name": "Этаж 1", "elev_m": -0.15, "id": 9124}
+  ],
+  "linked_files_checked": [
+    {"name": "Холодов 4-кровля Поликлиника (2).rvt", "underground_levels": 0, "relevant_elements": 0},
+    {"name": "Жук Поликлиника ПЧ.0006.rvt", "underground_levels": 2, "relevant_elements": 0}
+  ],
+  "positions": [
+    {
+      "row": 112,
+      "description": "Бетонирование колонн подземной части 400x400 и 500x500, В30",
+      "unit": "м3",
+      "qty_client": 42.7,
+      "qty_bim": 42.55,
+      "ratio": 0.996,
+      "status": "done",
+      "elements": 63,
+      "types": ["400x400 мм"],
+      "note": "Отличное совпадение BIM и ВОР"
+    },
+    {
+      "row": 113,
+      "description": "Армирование колонн",
+      "status": "not_in_bim"
+    },
+    {
+      "row": 114,
+      "description": "Бетонирование монолитных стен подземной части 250мм, В30 W6 F150",
+      "unit": "м3",
+      "qty_client": 210.04,
+      "qty_bim": 0.0,
+      "ratio": 0.0,
+      "status": "warning",
+      "elements": 0,
+      "types": [],
+      "note": "WARNING: В BIM нет бетонных стен 250мм на подземном уровне! Все стены 250мм underground — кирпичные (СУ10_Наружняя_Кирпич_250: 15 эл, 49.3 м3). Возможно: (1) стены не смоделированы, (2) стены в другой модели, (3) расхождение ВОР vs проект"
+    },
+    {
+      "row": 115,
+      "description": "Армирование стен 250мм",
+      "status": "not_in_bim"
+    },
+    {
+      "row": 116,
+      "description": "Бетонирование монолитных стен подземной части 200мм, В30 W6 F150",
+      "unit": "м3",
+      "qty_client": 132.66,
+      "qty_bim": 116.643,
+      "ratio": 0.879,
+      "status": "done",
+      "elements": 59,
+      "types": ["СУ10_Внутренняя_Бетон_200"],
+      "note": "Разумное совпадение. Разница -12% может быть за счёт проёмов/пересечений"
+    },
+    {
+      "row": 117,
+      "description": "Армирование стен 200мм",
+      "status": "not_in_bim"
+    },
+    {
+      "row": 118,
+      "description": "Труба 273х5",
+      "status": "not_in_bim"
+    },
+    {
+      "row": 119,
+      "description": "Труба асбестоцементная 150",
+      "status": "not_in_bim"
+    }
+  ],
+  "excel_written": {
+    "workbook": "2025-12-16_*.xlsx",
+    "sheet": "ВОР (прил.5) Этап 1",
+    "cells": [
+      {"row": 112, "col": 5, "value": 42.55},
+      {"row": 114, "col": 5, "value": 0},
+      {"row": 116, "col": 5, "value": 116.643}
+    ]
+  },
+  "colorized_elements": 122,
+  "colorize_description": "63 columns + 59 walls 200mm = 122 elements set to 70% transparency"
+}

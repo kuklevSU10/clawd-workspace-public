@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Опездол - Мониторинг субагентов</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0d1117;
+            color: #c9d1d9;
+            padding: 20px;
+        }
+        .header {
+            background: linear-gradient(135deg, #1f6feb 0%, #0969da 100%);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+        .header h1 { font-size: 24px; margin-bottom: 5px; }
+        .header .subtitle { opacity: 0.8; font-size: 14px; }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .stat-card {
+            background: #161b22;
+            padding: 15px;
+            border-radius: 6px;
+            border: 1px solid #30363d;
+        }
+        .stat-card .label { font-size: 12px; opacity: 0.6; margin-bottom: 5px; }
+        .stat-card .value { font-size: 24px; font-weight: bold; }
+        .agents {
+            display: grid;
+            gap: 15px;
+        }
+        .agent-card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 20px;
+            transition: all 0.3s;
+        }
+        .agent-card:hover {
+            border-color: #1f6feb;
+            box-shadow: 0 0 10px rgba(31, 111, 235, 0.3);
+        }
+        .agent-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .agent-label {
+            font-size: 18px;
+            font-weight: bold;
+            color: #58a6ff;
+        }
+        .status {
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .status.running { background: #238636; color: white; }
+        .status.timeout { background: #f85149; color: white; }
+        .status.done { background: #1f6feb; color: white; }
+        .agent-task {
+            background: #0d1117;
+            padding: 12px;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            font-size: 14px;
+            line-height: 1.6;
+            border-left: 3px solid #1f6feb;
+        }
+        .agent-meta {
+            display: flex;
+            gap: 20px;
+            font-size: 13px;
+            opacity: 0.7;
+        }
+        .meta-item { display: flex; align-items: center; gap: 5px; }
+        .refresh-info {
+            text-align: center;
+            padding: 10px;
+            opacity: 0.5;
+            font-size: 12px;
+        }
+        .emoji { font-size: 20px; }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        .loading { animation: pulse 2s infinite; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🚀 Опездол - Панель субагентов</h1>
+        <div class="subtitle">Мониторинг параллельных задач в реальном времени</div>
+    </div>
+
+    <div class="stats">
+        <div class="stat-card">
+            <div class="label">Всего субагентов</div>
+            <div class="value" id="total-agents">-</div>
+        </div>
+        <div class="stat-card">
+            <div class="label">Активных</div>
+            <div class="value" id="active-agents">-</div>
+        </div>
+        <div class="stat-card">
+            <div class="label">Последнее обновление</div>
+            <div class="value" id="last-update" style="font-size: 16px;">-</div>
+        </div>
+    </div>
+
+    <div class="agents" id="agents-container">
+        <div class="loading">Загрузка данных...</div>
+    </div>
+
+    <div class="refresh-info">
+        Автообновление каждую секунду • Данные из status.json
+    </div>
+
+    <script>
+        async function loadStatus() {
+            try {
+                const response = await fetch('status.json?t=' + Date.now());
+                const data = await response.json();
+                
+                document.getElementById('total-agents').textContent = data.agents.length;
+                document.getElementById('active-agents').textContent = 
+                    data.agents.filter(a => a.status === 'running').length;
+                document.getElementById('last-update').textContent = 
+                    new Date(data.timestamp).toLocaleTimeString('ru-RU');
+
+                const container = document.getElementById('agents-container');
+                container.innerHTML = '';
+
+                if (data.agents.length === 0) {
+                    container.innerHTML = '<div style="text-align:center;padding:40px;opacity:0.5;">Нет активных субагентов</div>';
+                    return;
+                }
+
+                data.agents.forEach(agent => {
+                    const card = document.createElement('div');
+                    card.className = 'agent-card';
+                    
+                    const statusClass = agent.status === 'running' ? 'running' : 
+                                       agent.status === 'timeout' ? 'timeout' : 'done';
+                    
+                    const taskPreview = agent.task.length > 200 ? 
+                                       agent.task.substring(0, 200) + '...' : agent.task;
+
+                    card.innerHTML = `
+                        <div class="agent-header">
+                            <div class="agent-label">${agent.label || agent.sessionKey.split(':').pop()}</div>
+                            <div class="status ${statusClass}">${agent.status}</div>
+                        </div>
+                        <div class="agent-task">${taskPreview}</div>
+                        <div class="agent-meta">
+                            <div class="meta-item">
+                                <span class="emoji">📊</span>
+                                <span>${agent.tokens} токенов</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="emoji">💬</span>
+                                <span>${agent.messages} сообщений</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="emoji">🕐</span>
+                                <span>${agent.lastUpdate}</span>
+                            </div>
+                        </div>
+                    `;
+                    container.appendChild(card);
+                });
+            } catch (error) {
+                console.error('Ошибка загрузки:', error);
+                document.getElementById('agents-container').innerHTML = 
+                    '<div style="text-align:center;padding:40px;color:#f85149;">Ошибка загрузки данных</div>';
+            }
+        }
+
+        // Загружаем сразу и потом каждую секунду
+        loadStatus();
+        setInterval(loadStatus, 1000);
+    </script>
+</body>
+</html>

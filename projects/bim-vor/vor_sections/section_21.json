@@ -1,0 +1,36 @@
+{
+  "section_id": "21",
+  "section_name": "Обратная засыпка",
+  "positions": [
+    {
+      "row_index": 80,
+      "name": "Обратная засыпка песчаным грунтом, Куп=0.95",
+      "unit": "м3",
+      "qty_client": 1980,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 81,
+      "name": "Обратная засыпка  песчаным грунтом, Куп=0.95 - основание под выходы из подвала",
+      "unit": "м3",
+      "qty_client": 40,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 82,
+      "name": "Фундаментная ж/б плита",
+      "unit": "м3",
+      "qty_client": 1002,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "section_id": "04",
+  "section_name": "Устройство ограждения",
+  "positions": [
+    {
+      "row_index": 16,
+      "name": "Устройство временного ограждения на блоках, типа 3БН (1), 3АН (в зоне тротуара)",
+      "unit": "мп",
+      "qty_client": 359,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    }
+  ]
+}

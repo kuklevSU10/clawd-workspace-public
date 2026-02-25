@@ -1,0 +1,12 @@
+{
+  "name": "clawd-workspace",
+  "version": "1.0.0",
+  "description": "Clawd workspace with SQLite caching for Google Sheets",
+  "type": "module",
+  "scripts": {
+    "sync-sheets": "node scripts/sync-sheets-to-sqlite.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.6.2"
+  }
+}

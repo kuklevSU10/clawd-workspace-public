@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skills": {
+    "automation-workflows": {
+      "version": "0.1.0",
+      "installedAt": 1771230012500
+    },
+    "weather": {
+      "version": "1.0.0",
+      "installedAt": 1771230014308
+    },
+    "deep-researcher": {
+      "version": "1.0.0",
+      "installedAt": 1771231154352
+    },
+    "eightctl": {
+      "version": "1.0.0",
+      "installedAt": 1771254637881
+    },
+    "model-usage": {
+      "version": "1.0.0",
+      "installedAt": 1771254670980
+    },
+    "gifgrep": {
+      "version": "1.0.1",
+      "installedAt": 1771254680714
+    }
+  }
+}

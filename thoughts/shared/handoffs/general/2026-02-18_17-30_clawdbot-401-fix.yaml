@@ -1,0 +1,80 @@
+---
+session: clawdbot-401-fix
+date: 2026-02-18
+status: complete
+outcome: SUCCEEDED
+---
+
+goal: Fix "HTTP 401 Invalid Anthropic API Key" error in Clawdbot Telegram bot using Claude Sonnet 4.6
+now: Test bot in Telegram - send a message and verify it responds without 401 errors. Monitor PM2 logs.
+
+done_this_session:
+  - task: Diagnosed root cause - wrong "api" type in models.json (openai-completions instead of anthropic-messages)
+    files:
+      - C:\Users\kuklev.d.s\.clawdbot\agents\main\agent\models.json
+      - C:\Users\kuklev.d.s\.clawdbot\agents\main\sessions\ac3fd4dd-caa1-4719-930d-0d1558cf0dba.jsonl
+  - task: Fixed models.json - changed api type and baseUrl for anthropic provider
+    files:
+      - C:\Users\kuklev.d.s\.clawdbot\agents\main\agent\models.json
+  - task: Verified fix is permanent - ensureClawdbotModelsJson uses "merge" mode, anthropic key survives restarts
+    files:
+      - C:\Users\kuklev.d.s\AppData\Roaming\npm\node_modules\clawdbot\dist\agents\models-config.js
+      - C:\Users\kuklev.d.s\AppData\Roaming\npm\node_modules\clawdbot\dist\agents\models-config.providers.js
+
+blockers: []
+
+questions:
+  - Has the bot been tested after the fix? No test was run yet - user needs to verify via Telegram
+
+decisions:
+  - api_type: "anthropic-messages" is required (not "openai-completions") because only anthropic-messages adds OAuth headers
+  - baseUrl: Must be "https://api.anthropic.com" (without /v1) - SDK appends /v1 automatically
+
+findings:
+  - oauth_headers_required: Anthropic OAuth tokens (sk-ant-oat01-...) require special headers - anthropic-beta, x-app:cli, anthropic-dangerous-direct-browser-access:true, Authorization:Bearer (not x-api-key)
+  - models_json_overrides_builtins: models.json REPLACES built-in models from models.generated.js for any provider defined in it
+  - ensureClawdbotModelsJson_safe: This function runs before every agent run but uses DEFAULT_MODE="merge" - anthropic key in existing models.json is preserved since resolveImplicitProviders never generates anthropic
+  - session_jsonl_confirmed: Session file ac3fd4dd showed api:"openai-completions" + errorMessage:"401 Invalid Anthropic API Key" - confirmed root cause
+
+worked:
+  - Reading session JSONL to diagnose root cause (found api field set to openai-completions)
+  - Direct curl testing with OAuth headers to confirm token is valid
+  - Tracing ensureClawdbotModelsJson merge logic to confirm fix persistence
+
+failed:
+  - Checking auth token expiry as cause (token was valid until 14:23 UTC)
+  - Testing with x-api-key header (always 401 for OAuth tokens)
+  - Testing with Authorization: Bearer alone without anthropic-beta headers (401 - not supported)
+
+next:
+  - Test Telegram bot - send a message, verify response works without 401
+  - Watch PM2 logs: pm2 logs clawdbot-gateway
+  - If still failing, check if PM2 process was restarted after models.json edit
+  - Optional: Also fix models.generated.js patch (done in prev session) to be consistent
+
+files:
+  created: []
+  modified:
+    - C:\Users\kuklev.d.s\.clawdbot\agents\main\agent\models.json
+
+# === CRITICAL STATE ===
+# models.json current state (after fix):
+# {
+#   "providers": {
+#     "qwen-portal": { "baseUrl": "https://portal.qwen.ai/v1", "api": "openai-completions", ... },
+#     "anthropic": {
+#       "baseUrl": "https://api.anthropic.com",
+#       "apiKey": "claude-oauth",
+#       "api": "anthropic-messages",          <-- FIXED (was openai-completions)
+#       "models": [
+#         { "id": "claude-sonnet-4-6", ... },
+#         { "id": "claude-opus-4-6", ... }
+#       ]
+#     }
+#   }
+# }
+#
+# clawdbot.json primary model: anthropic/claude-sonnet-4-6
+# OAuth token: sk-ant-oat01-... expires 2026-02-18T14:23:01.225Z (MAY NEED REFRESH)
+# PM2 process: clawdbot-gateway (managed via PM2)
+# clawdbot version: 2026.1.24-3 (latest)

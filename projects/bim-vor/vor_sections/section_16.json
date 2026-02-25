@@ -1,0 +1,26 @@
+{
+  "section_id": "16",
+  "section_name": "Устройство деревянной забирки ограждения котлована",
+  "positions": [
+    {
+      "row_index": 65,
+      "name": "Устройство деревянной забирки ограждения котлована",
+      "unit": "м3",
+      "qty_client": 2.7,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 66,
+      "name": "Устройство уголка 50х5мм для монтажа деревянной забирки",
+      "unit": "тн",
+      "qty_client": 0.66,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

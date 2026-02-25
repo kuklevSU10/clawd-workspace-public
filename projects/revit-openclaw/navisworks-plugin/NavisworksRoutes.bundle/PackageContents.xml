@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0" Version="1.0.0"
+  ProductCode="{3F7A1B2C-4D5E-6F7A-8B9C-0D1E2F3A4B5C}"
+  Name="NavisworksRoutes" Description="NW Routes Server — HTTP API for MCP integration" Author="SU10">
+
+  <CompanyDetails Name="SU10"/>
+
+  <RuntimeRequirements OS="Win64" Platform="NW" SeriesMin="NW2020" SeriesMax="*"/>
+
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="NW"/>
+    <ComponentEntry LoadOnCommandInvocation="False" LoadOnNavisworksStartup="True"
+      AppName="NavisworksRoutes" ModuleName="./Contents/NavisworksRoutes.dll">
+    </ComponentEntry>
+  </Components>
+
+</ApplicationPackage>

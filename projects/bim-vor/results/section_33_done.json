@@ -1,0 +1,55 @@
+{
+  "section": "33",
+  "name": "Плита перекрытия над подвалом 230мм",
+  "status": "DONE",
+  "scenario": "A",
+  "timestamp": "2026-02-25T10:00:00",
+  "rows": {
+    "121": {
+      "description": "Бетонирование плиты перекрытия над подвалом В25 W6 F150",
+      "unit": "м3",
+      "qty_client": 386,
+      "qty_bim": 324.098,
+      "delta": -61.902,
+      "delta_pct": "-16.0%",
+      "elements": [
+        {
+          "id": 554263,
+          "type": "СУ10_Перекрытие_Плита_Бетон_230",
+          "level": "Этаж 2",
+          "level_elev_m": 3.75,
+          "vol_m3": 324.098,
+          "area_m2": 1409.122,
+          "reassigned_from": "sec_23",
+          "transparency_set": true
+        }
+      ],
+      "note": "Плита на Этаж 2 (+3.75м) переназначена с sec_23 на sec_33. Это перекрытие НАД подвалом (пол 1-го этажа)."
+    },
+    "122": {
+      "description": "Армирование плиты",
+      "status": "SKIP"
+    }
+  },
+  "registry_changes": {
+    "id_554263": {
+      "before": {"section": "23", "row": 86, "vol_m3": 347.2},
+      "after": {"section": "33", "row": 121, "vol_m3": 324.098}
+    },
+    "id_550772_vol_fix": {"before": 347.2, "after": 397.213},
+    "id_603225_vol_fix": {"before": 347.2, "after": 320.285}
+  },
+  "analysis": {
+    "total_floors_in_model": 3,
+    "all_type": "СУ10_Перекрытие_Плита_Бетон_230",
+    "level_2_count": 1,
+    "level_3_count": 2,
+    "level_1_count": 0,
+    "level_2_vol": 324.098,
+    "level_3_vol": 717.498,
+    "total_vol": 1041.596,
+    "sec_23_remaining_vol": 717.498,
+    "sec_23_vor_qty": 1002,
+    "warning": "sec_23 has Level 3 floors (717.5m³) but ВОР claims 1002m³ for foundation slab. Level 3 floors are NOT foundation — they may belong to sec_55 (above-ground slabs). Foundation slab (Level 1) is NOT modeled as OST_Floors."
+  }
+}

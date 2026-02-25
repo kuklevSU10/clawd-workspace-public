@@ -1,0 +1,68 @@
+{
+  "date": "2026-02-25",
+  "fixes_applied": [
+    {
+      "task": 1,
+      "priority": "P0",
+      "description": "Element Allocation Registry created",
+      "elements_registered": 125,
+      "breakdown": {
+        "section_23": 3,
+        "section_32": 122
+      },
+      "details": "3 floors (sec 23), 63 columns + 59 walls_200 (sec 32). walls_250 = 0 (empty in model)."
+    },
+    {
+      "task": 2,
+      "priority": "P0",
+      "description": "Linked files and 250mm walls diagnosed",
+      "walls_250_found": 0,
+      "linked_files": [
+        {"name": "Kholodov 4-roof Poliklinika (2)", "elements": 10569, "walls_250": 0},
+        {"name": "Zhuk Poliklinika PCh.0006", "elements": 8150, "walls_250": 0}
+      ],
+      "host_walls_250": 0,
+      "conclusion": "No 250mm walls exist anywhere in the model (host + 2 linked files)"
+    },
+    {
+      "task": 3,
+      "priority": "P1",
+      "description": "row_114 marked as NOT_IN_MODEL",
+      "action": "E114 set to 0, F114 marked 'NOT_IN_MODEL - no 250mm walls in BIM, requires verification'",
+      "section_32_bim_updated": true
+    },
+    {
+      "task": 4,
+      "priority": "P1",
+      "description": "section_expert_helpers.py created",
+      "path": "bim_cache/section_expert_helpers.py",
+      "functions": ["load_registry", "check_allocated", "allocate_elements", "get_allocated_ids", "get_registry_summary"]
+    }
+  ],
+  "remaining_issues": [
+    {
+      "id": "WALL_250_MISSING",
+      "severity": "WARN",
+      "description": "250mm walls for row_114 not in BIM model — may be modeled later or in a different file. Requires manual verification with the design team."
+    },
+    {
+      "id": "LEVELS_FLOOR_GAP",
+      "severity": "INFO",
+      "description": "Level 1 (underground, -0.15m) has 0 Floors but 436 Walls + 63 Columns. Level 4 (11.55m) has no elements assigned via collectors. Section 23 floors may be assigned to Level 2/3."
+    },
+    {
+      "id": "SECTIONS_PENDING",
+      "severity": "INFO",
+      "description": "Sections 33, 54, 55 not yet processed. Element allocation registry ready for them."
+    }
+  ],
+  "model_info": {
+    "levels": [
+      {"name": "Level 1", "elevation_m": -0.15, "underground": true},
+      {"name": "Level 2", "elevation_m": 3.75, "underground": false},
+      {"name": "Level 3", "elevation_m": 7.65, "underground": false},
+      {"name": "Level 4", "elevation_m": 11.55, "underground": false}
+    ],
+    "linked_files_count": 2
+  }
+}

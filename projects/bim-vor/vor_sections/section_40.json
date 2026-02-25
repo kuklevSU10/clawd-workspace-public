@@ -1,0 +1,26 @@
+{
+  "section_id": "40",
+  "section_name": "Лестничные марши выходов из подвала",
+  "positions": [
+    {
+      "row_index": 153,
+      "name": "Бетонирование лестничных маршей из бетона В25 W6 F150",
+      "unit": "м3",
+      "qty_client": 9.25,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 154,
+      "name": "Армирование лестничных маршей",
+      "unit": "тн",
+      "qty_client": 1.2,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

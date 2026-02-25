@@ -1,0 +1,42 @@
+Total records: 3225
+Unique mat_types: ['', 'вспом', 'основ']
+Unique row_types: ['Разделитель', 'мат', 'раб', 'суб-мат', 'суб-раб']
+
+--- Sample kladka records ---
+
+Record: ВВР-0-10 Противопожарные шторы, EI60, не требуют орошения водой, исполнение рулонное, сплошное, автоматическое (с электроприводом);проём 3,5Ш*2,5В; монтаж внакладку
+  unit: шт
+  sr: mat_type='основ' row_type='суб-мат' unit=шт price=144000.0 coeff=1
+  sr: mat_type='' row_type='суб-раб' unit=шт price=30000.0 coeff=1
+
+Record: ВВР-0-11 Противопожарные шторы, EI60, не требуют орошения водой, исполнение рулонное, сплошное, автоматическое (с электроприводом);проём 6,1Ш*3,3В; монтаж внакладку
+  unit: шт
+  sr: mat_type='основ' row_type='суб-мат' unit=шт price=291200.0 coeff=1
+  sr: mat_type='' row_type='суб-раб' unit=шт price=45000.0 coeff=1
+
+Record: Кладка наружных стен из газобетонных блоков Ytong (или аналог) на клею плотность D600 - 100 мм
+  unit: куб.м
+  sr: mat_type='' row_type='суб-раб' unit=м2 price=2424.0 coeff=
+  sr: mat_type='основ' row_type='суб-мат' unit=м3 price=6300.0 coeff=0.11
+  sr: mat_type='вспом' row_type='суб-мат' unit=шт price=1.4 coeff=0.7
+  sr: mat_type='вспом' row_type='суб-мат' unit=кг price=9.5 coeff=4.2
+  sr: mat_type='вспом' row_type='суб-мат' unit=м price=17.8 coeff=0.11
+  sr: mat_type='вспом' row_type='суб-мат' unit=м2 price=70.29 coeff=0.47
+
+Record: Кладка наружных стен из газобетонных блоков Ytong (или аналог) на клею плотность D600 - 200 мм
+  unit: куб.м
+  sr: mat_type='' row_type='суб-раб' unit=м3 price=11872.0 coeff=
+  sr: mat_type='основ' row_type='суб-мат' unit=м3 price=6300.0 coeff=1.1
+  sr: mat_type='вспом' row_type='суб-мат' unit=шт price=1.4 coeff=3.15
+  sr: mat_type='вспом' row_type='суб-мат' unit=кг price=9.5 coeff=42
+  sr: mat_type='вспом' row_type='суб-мат' unit=м price=17.8 coeff=0.47
+  sr: mat_type='вспом' row_type='суб-мат' unit=м2 price=70.29 coeff=1.63
+
+Record: Кладка наружных стен из газобетонных блоков Ytong (или аналог) на клею плотность D600 - 250 мм
+  unit: куб.м
+  sr: mat_type='' row_type='суб-раб' unit=м3 price=11872.0 coeff=
+  sr: mat_type='основ' row_type='суб-мат' unit=м3 price=6300.0 coeff=1.1
+  sr: mat_type='вспом' row_type='суб-мат' unit=шт price=1.4 coeff=3.15
+  sr: mat_type='вспом' row_type='суб-мат' unit=кг price=9.5 coeff=42
+  sr: mat_type='вспом' row_type='суб-мат' unit=м price=17.8 coeff=0.47
+  sr: mat_type='вспом' row_type='суб-мат' unit=м2 price=70.29 coeff=1.63

@@ -1,0 +1,42 @@
+[
+  {
+    "tool": "bim_inspect",
+    "status": "PASS",
+    "detail": "Returned dict with keys: ['error']"
+  },
+  {
+    "tool": "bim_search",
+    "status": "PASS",
+    "detail": "Returned 500 elements"
+  },
+  {
+    "tool": "bim_query",
+    "status": "PASS",
+    "detail": "Query OK: {'query': 'all walls', 'interpreted': {'category': 'Walls', 'pattern_id': None, 'pattern_label': None, 'filters': [], 'level': '', 'height': None, 'diameter_mm': None}, 'results': {'total_area_m2': 69"
+  },
+  {
+    "tool": "bim_summary",
+    "status": "WARN",
+    "detail": "total_elements=0, expected ~26548. Keys: ['structural', 'architectural', '_unrecognized', '_meta']"
+  },
+  {
+    "tool": "bim_catalog_linked",
+    "status": "PASS",
+    "detail": "Catalog from linked: {'error': 'Link not found: ФХ_ADMK_S1.1-1.2_RD_KR_R22_очищено.rvt : 2 : позиция <Не общедоступное>', 'link_title': 'ФХ_ADMK_S1.1-1.2_RD_KR_R22_очищено.rvt : 2 : позиция <Не общедоступное>'}"
+  },
+  {
+    "tool": "bim_export_excel",
+    "status": "PASS",
+    "detail": "Excel file: C:\\Users\\kuklev.d.s\\clawd\\exports\\bim_1771861405.xlsx (5229 bytes)"
+  },
+  {
+    "tool": "execute_revit_code",
+    "status": "PASS",
+    "detail": "Wall count = 18992 (approach 2)"
+  },
+  {
+    "tool": "bim_links",
+    "status": "FAIL",
+    "detail": "Tool does not exist in MCP server! Not registered."
+  }
+]

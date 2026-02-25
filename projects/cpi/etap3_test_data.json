@@ -1,0 +1,611 @@
+{
+  "total_time": 0.8668191432952881,
+  "count": 20,
+  "results": [
+    {
+      "idx": 1,
+      "original": "Изготовление и монтаж металлоконструкций кладки: перемычек (03.23г)",
+      "unit": "т",
+      "section": "кладка",
+      "method": "full_calc",
+      "total_price": 277888.76,
+      "labour_cost": 260060.1,
+      "main_material_cost": 8914.33,
+      "secondary_materials_cost": 8914.33,
+      "materials_count": 2,
+      "calc_confidence": 0.81,
+      "calc_warnings": [
+        "WIDE_PRICE_RANGE"
+      ],
+      "hist_median": 260991.73,
+      "hist_range": [
+        50000.0,
+        261923.36
+      ],
+      "hist_count": 34,
+      "deviation_pct": 6.5,
+      "val_confidence": 0.765,
+      "color": "yellow",
+      "flags": [
+        "WIDE_PRICE_RANGE"
+      ],
+      "is_valid": true
+    },
+    {
+      "idx": 2,
+      "original": "Кладка СТЕН: толщиной 250 мм из кирпича одинарного рядового (с разгрузкой, подач",
+      "unit": "м3",
+      "section": "кладка",
+      "method": "full_calc",
+      "total_price": 8847.54,
+      "labour_cost": 7120.0,
+      "main_material_cost": 1360.32,
+      "secondary_materials_cost": 367.22,
+      "materials_count": 7,
+      "calc_confidence": 0.9,
+      "calc_warnings": [],
+      "hist_median": 5000.04,
+      "hist_range": [
+        3600.0,
+        7120.0
+      ],
+      "hist_count": 213,
+      "deviation_pct": 76.9,
+      "val_confidence": 0.36,
+      "color": "red",
+      "flags": [
+        "EXTREME_DEVIATION"
+      ],
+      "is_valid": false
+    },
+    {
+      "idx": 3,
+      "original": "Изготовление и монтаж металлоконструкций кладки: перемычек (09.23г)",
+      "unit": "т",
+      "section": "кладка",
+      "method": "full_calc",
+      "total_price": 277888.76,
+      "labour_cost": 260060.1,
+      "main_material_cost": 8914.33,
+      "secondary_materials_cost": 8914.33,
+      "materials_count": 2,
+      "calc_confidence": 0.81,
+      "calc_warnings": [
+        "WIDE_PRICE_RANGE"
+      ],
+      "hist_median": 260991.73,
+      "hist_range": [
+        50000.0,
+        261923.36
+      ],
+      "hist_count": 34,
+      "deviation_pct": 6.5,
+      "val_confidence": 0.765,
+      "color": "yellow",
+      "flags": [
+        "WIDE_PRICE_RANGE"
+      ],
+      "is_valid": true
+    },
+    {
+      "idx": 4,
+      "original": "Кладка СТЕН: толщиной 190 мм : из легкобетонных блоков ( СКЦ ) полнотелых (с раз",
+      "unit": "м3",
+      "section": "кладка",
+      "method": "full_calc",
+      "total_price": 7440.4,
+      "labour_cost": 7040.0,
+      "main_material_cost": 33.18,
+      "secondary_materials_cost": 367.22,
+      "materials_count": 7,
+      "calc_confidence": 0.9,
+      "calc_warnings": [],
+      "hist_median": 7040.0,
+      "hist_range": [
+        5000.04,
+        7040.0
+      ],
+      "hist_count": 348,
+      "deviation_pct": 5.7,
+      "val_confidence": 0.9,
+      "color": "green",
+      "flags": [],
+      "is_valid": true
+    },
+    {
+      "idx": 5,
+      "original": "Армирование бетонного основания под дороги, площадки (для благоустройства) армат",
+      "unit": "т",
+      "section": "благоустройство",
+      "method": "full_calc",
+      "total_price": 1428.77,
+      "labour_cost": 800.0,
+      "main_material_cost": 388.77,
+      "secondary_materials_cost": 240.0,
+      "materials_count": 7,
+      "calc_confidence": 0.9,
+      "calc_warnings": [
+        "SECONDARY_CAPPED:16941->240",
+        "WIDE_PRICE_RANGE"
+      ],
+      "hist_median": 900.0,
+      "hist_range": [
+        40.0,
+        1500.0
+      ],
+      "hist_count": 277,
+      "deviation_pct": 58.8,
+      "val_confidence": 0.252,
+      "color": "red",
+      "flags": [
+        "EXTREME_DEVIATION",
+        "WIDE_PRICE_RANGE"
+      ],
+      "is_valid": false
+    },
+    {
+      "idx": 6,
+      "original": "Доплата в зимний период  на ж/б конструкции (при среднемес. t ниже -1 °С) ( в т.",
+      "unit": "м3",
+      "section": "монолит",
+      "method": "full_calc",
+      "total_price": 45091.0,
+      "labour_cost": 70.0,
+      "main_material_cost": 45000.0,
+      "secondary_materials_cost": 21.0,
+      "materials_count": 2,
+      "calc_confidence": 0.9,
+      "calc_warnings": [
+        "SECONDARY_CAPPED:185->21",
+        "MATERIAL_DOMINATES",
+        "WIDE_PRICE_RANGE"
+      ],
+      "hist_median": 70.0,
+      "hist_range": [
+        47.5,
+        170.0
+      ],
+      "hist_count": 11,
+      "deviation_pct": 64315.7,
+      "val_confidence": 0.229,
+      "color": "red",
+      "flags": [
+        "PRICE_BELOW_MATERIAL",
+        "EXTREME_DEVIATION",
+        "WIDE_PRICE_RANGE"
+      ],
+      "is_valid": false
+    },
+    {
+      "idx": 7,
+      "original": "Устройство монолитной железобетонной лестницы вместе с переходной площадкой ( 05",
+      "unit": "м3",
+      "section": "монолит",
+      "method": "full_calc",
+      "total_price": 28591.43,
+      "labour_cost": 12500.0,
+      "main_material_cost": 12341.43,
+      "secondary_materials_cost": 3750.0,
+      "materials_count": 7,
+      "calc_confidence": 0.9,
+      "calc_warnings": [
+        "SECONDARY_CAPPED:22827->3750",
+        "WIDE_PRICE_RANGE"
+      ],
+      "hist_median": 12500.0,
+      "hist_range": [
+        12000.0,
+        22000.0
+      ],
+      "hist_count": 485,
+      "deviation_pct": 128.7,
+      "val_confidence": 0.36,
+      "color": "red",
+      "flags": [
+        "EXTREME_DEVIATION",
+        "WIDE_PRICE_RANGE"
+      ],
+      "is_valid": false
+    },
+    {
+      "idx": 8,
+      "original": "Штукатурка поверхностей Откосов по маякам (сухими смесями) (05.23г)",
+      "unit": "м2",
+      "section": "отделка",
+      "method": "full_calc",
+      "total_price": 544.23,
+      "labour_cost": 330.0,
+      "main_material_cost": 84.65,
+      "secondary_materials_cost": 129.59,
+      "materials_count": 7,
+      "calc_confidence": 0.9,
+      "calc_warnings": [
+        "WIDE_PRICE_RANGE"
+      ],
+      "hist_median": 374.85,
+      "hist_range": [
+        65.0,
+        845.0
+      ],
+      "hist_count": 804,
+      "deviation_pct": 45.2,
+      "val_confidence": 0.63,
+      "color": "red",
+      "flags": [
+        "WIDE_PRICE_RANGE"
+      ],
+      "is_valid": false
+    },
+    {
+      "idx": 9,
+      "original": "Штукатурка Стен по маякам ЦПС смесями (улучшенная, высококачественная), Механизи",
+      "unit": "м2",
+      "section": "отделка",
+      "method": "full_calc",
+      "total_price": 370.52,
+      "labour_cost": 210.0,
+      "main_material_cost": 74.97,
+      "secondary_materials_cost": 85.55,
+      "materials_count": 7,
+      "calc_confidence": 0.9,
+      "calc_warnings": [
+        "WIDE_PRICE_RANGE"
+      ],
+      "hist_median": 273.31,
+      "hist_range": [
+        273.0,
+        327.6
+      ],
+      "hist_count": 824,
+      "deviation_pct": 35.6,
+      "val_confidence": 0.63,
+      "color": "red",
+      "flags": [
+        "WIDE_PRICE_RANGE"
+      ],
+      "is_valid": false
+    },
+    {
+      "idx": 10,
+      "original": "Устройство гидроизоляции горизонтальной: оклеечной 1-й слой на кровле (кровли жи",
+      "unit": "м2",
+      "section": "гидроизоляция",
+      "method": "full_calc",
+      "total_price": 1388.46,
+      "labour_cost": 95.0,
+      "main_material_cost": 1264.96,
+      "secondary_materials_cost": 28.5,
+      "materials_count": 7,
+      "calc_confidence": 0.9,
+      "calc_warnings": [
+        "SECONDARY_CAPPED:378->28",
+        "MATERIAL_DOMINATES",
+        "WIDE_PRICE_RANGE"
+      ],
+      "hist_median": 133.0,
+      "hist_range": [
+        105.0,
+        133.0
+      ],
+      "hist_count": 787,
+      "deviation_pct": 944.0,
+      "val_confidence": 0.27,
+      "color": "red",
+      "flags": [
+        "PRICE_BELOW_MATERIAL",
+        "EXTREME_DEVIATION",
+        "WIDE_PRICE_RANGE"
+      ],
+      "is_valid": false
+    },
+    {
+      "idx": 11,
+      "original": "Устройство гидроизоляции вертикальной: оклеечной 1-й слой на кровле автостоянки",
+      "unit": "м2",
+      "section": "гидроизоляция",
+      "method": "full_calc",
+      "total_price": 1177.98,
+      "labour_cost": 120.0,
+      "main_material_cost": 1021.98,
+      "secondary_materials_cost": 36.0,
+      "materials_count": 7,
+      "calc_confidence": 0.9,
+      "calc_warnings": [
+        "SECONDARY_CAPPED:446->36",
+        "MATERIAL_DOMINATES",
+        "WIDE_PRICE_RANGE"
+      ],
+      "hist_median": 168.0,
+      "hist_range": [
+        144.0,
+        202.5
+      ],
+      "hist_count": 463,
+      "deviation_pct": 601.2,
+      "val_confidence": 0.36,
+      "color": "red",
+      "flags": [
+        "EXTREME_DEVIATION",
+        "WIDE_PRICE_RANGE"
+      ],
+      "is_valid": false
+    },
+    {
+      "idx": 12,
+      "original": "Заполнение алюминиевых теплых витражей 1х этажей двухкамер. стеклопакетом (сред.",
+      "unit": "м2",
+      "section": "фасад",
+      "method": "full_calc",
+      "total_price": 4711.3,
+      "labour_cost": 750.0,
+      "main_material_cost": 3408.0,
+      "secondary_materials_cost": 553.3,
+      "materials_count": 7,
+      "calc_confidence": 0.9,
+      "calc_warnings": [
+        "WIDE_PRICE_RANGE"
+      ],
+      "hist_median": 1000.0,
+      "hist_range": [
+        750.0,
+        1849.97
+      ],
+      "hist_count": 783,
+      "deviation_pct": 371.1,
+      "val_confidence": 0.36,
+      "color": "red",
+      "flags": [
+        "EXTREME_DEVIATION",
+        "WIDE_PRICE_RANGE"
+      ],
+      "is_valid": false
+    },
+    {
+      "idx": 13,
+      "original": "Заполнение алюминиевых светопрозрачных конструкций стеклопакетом снаружи, РОБОТО",
+      "unit": "м2",
+      "section": "фасад",
+      "method": "full_calc",
+      "total_price": 4711.3,
+      "labour_cost": 750.0,
+      "main_material_cost": 3408.0,
+      "secondary_materials_cost": 553.3,
+      "materials_count": 7,
+      "calc_confidence": 0.9,
+      "calc_warnings": [
+        "WIDE_PRICE_RANGE"
+      ],
+      "hist_median": 1000.0,
+      "hist_range": [
+        750.0,
+        1849.97
+      ],
+      "hist_count": 783,
+      "deviation_pct": 371.1,
+      "val_confidence": 0.36,
+      "color": "red",
+      "flags": [
+        "EXTREME_DEVIATION",
+        "WIDE_PRICE_RANGE"
+      ],
+      "is_valid": false
+    },
+    {
+      "idx": 14,
+      "original": "Заполнение витражей решеткой вентиляционной с ламелями (03.23г)",
+      "unit": "м2",
+      "section": "фасад",
+      "method": "full_calc",
+      "total_price": 1700.03,
+      "labour_cost": 300.0,
+      "main_material_cost": 1310.03,
+      "secondary_materials_cost": 90.0,
+      "materials_count": 7,
+      "calc_confidence": 0.54,
+      "calc_warnings": [
+        "SECONDARY_CAPPED:5330->90",
+        "WIDE_PRICE_RANGE"
+      ],
+      "hist_median": 600.0,
+      "hist_range": [
+        600.0,
+        600.0
+      ],
+      "hist_count": 1,
+      "deviation_pct": 183.3,
+      "val_confidence": 0.216,
+      "color": "red",
+      "flags": [
+        "EXTREME_DEVIATION",
+        "WIDE_PRICE_RANGE"
+      ],
+      "is_valid": false
+    },
+    {
+      "idx": 15,
+      "original": "Установка решеток вентиляционных (всех типов) площадью до 1 м2 (04.24г)",
+      "unit": "шт",
+      "section": "овик",
+      "method": "full_calc",
+      "total_price": 1380.78,
+      "labour_cost": 520.0,
+      "main_material_cost": 704.78,
+      "secondary_materials_cost": 156.0,
+      "materials_count": 7,
+      "calc_confidence": 0.9,
+      "calc_warnings": [
+        "SECONDARY_CAPPED:11700->156",
+        "WIDE_PRICE_RANGE"
+      ],
+      "hist_median": 520.0,
+      "hist_range": [
+        420.0,
+        624.0
+      ],
+      "hist_count": 333,
+      "deviation_pct": 165.5,
+      "val_confidence": 0.36,
+      "color": "red",
+      "flags": [
+        "EXTREME_DEVIATION",
+        "WIDE_PRICE_RANGE"
+      ],
+      "is_valid": false
+    },
+    {
+      "idx": 16,
+      "original": "Армирование бетонного основания под дороги, площадки (для благоустройства) сетко",
+      "unit": "м2",
+      "section": "благоустройство",
+      "method": "full_calc",
+      "total_price": 218.96,
+      "labour_cost": 20.0,
+      "main_material_cost": 192.96,
+      "secondary_materials_cost": 6.0,
+      "materials_count": 7,
+      "calc_confidence": 0.9,
+      "calc_warnings": [
+        "SECONDARY_CAPPED:16941->6",
+        "MATERIAL_DOMINATES",
+        "WIDE_PRICE_RANGE"
+      ],
+      "hist_median": 20.0,
+      "hist_range": [
+        20.0,
+        22.5
+      ],
+      "hist_count": 87,
+      "deviation_pct": 994.8,
+      "val_confidence": 0.36,
+      "color": "red",
+      "flags": [
+        "EXTREME_DEVIATION",
+        "WIDE_PRICE_RANGE"
+      ],
+      "is_valid": false
+    },
+    {
+      "idx": 17,
+      "original": "Устройство бетонного основания под дороги, площадки (без армирования) (09.23г)",
+      "unit": "м3",
+      "section": "благоустройство",
+      "method": "full_calc",
+      "total_price": 8481.02,
+      "labour_cost": 800.0,
+      "main_material_cost": 7441.02,
+      "secondary_materials_cost": 240.0,
+      "materials_count": 7,
+      "calc_confidence": 0.9,
+      "calc_warnings": [
+        "SECONDARY_CAPPED:13117->240",
+        "MATERIAL_DOMINATES",
+        "WIDE_PRICE_RANGE"
+      ],
+      "hist_median": 800.0,
+      "hist_range": [
+        800.0,
+        1364.0
+      ],
+      "hist_count": 276,
+      "deviation_pct": 960.1,
+      "val_confidence": 0.36,
+      "color": "red",
+      "flags": [
+        "EXTREME_DEVIATION",
+        "WIDE_PRICE_RANGE"
+      ],
+      "is_valid": false
+    },
+    {
+      "idx": 18,
+      "original": "Установка дверных блоков двупольных металлических глухих (утепленных, противопож",
+      "unit": "шт",
+      "section": "прочее",
+      "method": "full_calc",
+      "total_price": 2435.0,
+      "labour_cost": 1050.0,
+      "main_material_cost": 1070.0,
+      "secondary_materials_cost": 315.0,
+      "materials_count": 7,
+      "calc_confidence": 0.81,
+      "calc_warnings": [
+        "SECONDARY_CAPPED:3586->315"
+      ],
+      "hist_median": 2100.0,
+      "hist_range": [
+        465.0,
+        4950.0
+      ],
+      "hist_count": 548,
+      "deviation_pct": 16.0,
+      "val_confidence": 0.765,
+      "color": "yellow",
+      "flags": [],
+      "is_valid": true
+    },
+    {
+      "idx": 19,
+      "original": "Установка дверных блоков однопольных металлических глухих (утепленных, противопо",
+      "unit": "шт",
+      "section": "прочее",
+      "method": "full_calc",
+      "total_price": 49686.12,
+      "labour_cost": 800.0,
+      "main_material_cost": 48646.12,
+      "secondary_materials_cost": 240.0,
+      "materials_count": 7,
+      "calc_confidence": 0.9,
+      "calc_warnings": [
+        "SECONDARY_CAPPED:3586->240",
+        "MATERIAL_DOMINATES"
+      ],
+      "hist_median": 1200.0,
+      "hist_range": [
+        800.0,
+        2365.56
+      ],
+      "hist_count": 891,
+      "deviation_pct": 4040.5,
+      "val_confidence": 0.27,
+      "color": "red",
+      "flags": [
+        "PRICE_BELOW_MATERIAL",
+        "EXTREME_DEVIATION"
+      ],
+      "is_valid": false
+    },
+    {
+      "idx": 20,
+      "original": "Монтаж алюминиевых витражных дверных блоков в составе витража (однопольных) (03.",
+      "unit": "шт",
+      "section": "фасад",
+      "method": "full_calc",
+      "total_price": 25064.78,
+      "labour_cost": 1000.0,
+      "main_material_cost": 23764.78,
+      "secondary_materials_cost": 300.0,
+      "materials_count": 7,
+      "calc_confidence": 0.9,
+      "calc_warnings": [
+        "SECONDARY_CAPPED:19519->300",
+        "MATERIAL_DOMINATES",
+        "WIDE_PRICE_RANGE"
+      ],
+      "hist_median": 1500.0,
+      "hist_range": [
+        1200.0,
+        3600.0
+      ],
+      "hist_count": 553,
+      "deviation_pct": 1571.0,
+      "val_confidence": 0.189,
+      "color": "red",
+      "flags": [
+        "PRICE_BELOW_MATERIAL",
+        "EXTREME_DEVIATION",
+        "WIDE_PRICE_RANGE"
+      ],
+      "is_valid": false
+    }
+  ]
+}

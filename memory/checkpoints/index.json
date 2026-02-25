@@ -1,0 +1,44 @@
+{
+  "checkpoints": [
+    {
+      "id": "ckpt_20260218_184603",
+      "label": "Система чекпоинтов создана + contextPruning включён",
+      "project": "infra",
+      "ts": "2026-02-18T18:46:03.140711",
+      "file": "C:\\Users\\kuklev.d.s\\clawd\\memory\\checkpoints\\ckpt_20260218_184603.md",
+      "next_step": "Старт расценки Кладка ЖК Муза"
+    },
+    {
+      "id": "ckpt_20260218_193034",
+      "label": "Этап 1: ВОР прочитан, кладка найдена, NB открыт",
+      "project": "tender_muza_kladka",
+      "ts": "2026-02-18T19:30:34.740910",
+      "file": "C:\\Users\\kuklev.d.s\\clawd\\memory\\checkpoints\\ckpt_20260218_193034.md",
+      "next_step": "Доделать чистую выборку кладки -> запустить вопросы в NotebookLM (Этап 2)"
+    },
+    {
+      "id": "ckpt_20260218_195505",
+      "label": "Этап 2 ЗАВЕРШЁН: NotebookLM 10 вопросов получены",
+      "project": "tender_muza_kladka",
+      "ts": "2026-02-18T19:55:05.758841",
+      "file": "C:\\Users\\kuklev.d.s\\clawd\\memory\\checkpoints\\ckpt_20260218_195505.md",
+      "next_step": "Этап 3: обогащение ВОР данными из NB контекста -> 02_vor_enriched.json"
+    },
+    {
+      "id": "ckpt_20260218_200033",
+      "label": "Этап 1.5: позиции кладки перенесены в ВОР тренировочный",
+      "project": "tender_muza_kladka",
+      "ts": "2026-02-18T20:00:33.393141",
+      "file": "C:\\Users\\kuklev.d.s\\clawd\\memory\\checkpoints\\ckpt_20260218_200033.md",
+      "next_step": "Этап 3: обогащение ВОР данными из NB контекста"
+    },
+    {
+      "id": "ckpt_20260218_200856",
+      "label": "Перед Этапом 3: Sonnet запущен на обогащение ВОР",
+      "project": "tender_muza_kladka",
+      "ts": "2026-02-18T20:08:56.025036",
+      "file": "C:\\Users\\kuklev.d.s\\clawd\\memory\\checkpoints\\ckpt_20260218_200856.md",
+      "next_step": "Дождаться Sonnet Этап 3 -> Opus ревью -> Этап 4 расценка AVR"
+    }
+  ]
+}

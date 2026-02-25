@@ -1,0 +1,16 @@
+{
+  "section_id": "22",
+  "section_name": "Устройство бетонной подготовки",
+  "positions": [
+    {
+      "row_index": 84,
+      "name": "Устройство бетонной подготовки фундаментной ж/б плиты из бетона В7,5 толщиной 100 мм",
+      "unit": "м3",
+      "qty_client": 295,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    }
+  ]
+}

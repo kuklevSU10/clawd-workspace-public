@@ -1,0 +1,16 @@
+{
+  "section_id": "19",
+  "section_name": "Ручная доработка грунта",
+  "positions": [
+    {
+      "row_index": 76,
+      "name": "Ручная доработка грунта",
+      "unit": "м3",
+      "qty_client": 666.5,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    }
+  ]
+}

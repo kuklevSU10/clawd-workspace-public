@@ -1,0 +1,26 @@
+{
+  "section_id": "36",
+  "section_name": "Лестничные марши подземной части, толщиной 200мм",
+  "positions": [
+    {
+      "row_index": 138,
+      "name": "Бетонирование лестничных маршей подземной части из бетона В25 W6 F150",
+      "unit": "м3",
+      "qty_client": 8.91,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 139,
+      "name": "Армирование лестничных маршей подземной части, 136 кг/м3",
+      "unit": "тн",
+      "qty_client": 1.21,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

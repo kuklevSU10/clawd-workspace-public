@@ -1,0 +1,2951 @@
+{
+  "version": "1.0",
+  "description": "BIM Semantic Layer - building patterns knowledge base",
+  "patterns": [
+    {
+      "id": "baseboard",
+      "label": "Плинтус",
+      "group": "architectural",
+      "keywords": [
+        "плинтус",
+        "наличник",
+        "галтель"
+      ],
+      "regex": [],
+      "categories": [
+        "GenericModel",
+        "Furniture"
+      ],
+      "unit": "m",
+      "priority": 8,
+      "negative_keywords": []
+    },
+    {
+      "id": "bitumen_roofing",
+      "label": "Мягкая кровля",
+      "group": "architectural",
+      "keywords": [
+        "мягкая кровля",
+        "битумная черепица",
+        "катепал",
+        "рубероид"
+      ],
+      "regex": [],
+      "categories": [
+        "Roofs",
+        "GenericModel"
+      ],
+      "unit": "m2",
+      "priority": 12,
+      "negative_keywords": []
+    },
+    {
+      "id": "corrugated_sheet",
+      "label": "Профлист",
+      "group": "architectural",
+      "keywords": [
+        "профлист",
+        "профнастил",
+        "нс-",
+        "металлочерепица"
+      ],
+      "regex": [],
+      "categories": [
+        "Roofs",
+        "Walls",
+        "GenericModel"
+      ],
+      "unit": "m2",
+      "priority": 15,
+      "negative_keywords": []
+    },
+    {
+      "id": "plaster_coating",
+      "label": "Штукатурка",
+      "group": "architectural",
+      "keywords": [
+        "штукатурка",
+        "штукат",
+        "гипсовая штукатурка",
+        "цементная штукатурка",
+        "ротбанд"
+      ],
+      "regex": [],
+      "categories": [
+        "Walls",
+        "Ceilings",
+        "GenericModel"
+      ],
+      "unit": "m2",
+      "priority": 12,
+      "negative_keywords": []
+    },
+    {
+      "id": "primer_paint",
+      "label": "Грунтовка/покраска",
+      "group": "architectural",
+      "keywords": [
+        "грунтовка",
+        "краска",
+        "покраска",
+        "окраска",
+        "эмаль"
+      ],
+      "regex": [],
+      "categories": [
+        "Walls",
+        "Ceilings",
+        "Floors",
+        "GenericModel"
+      ],
+      "unit": "m2",
+      "priority": 8,
+      "negative_keywords": []
+    },
+    {
+      "id": "vapor_barrier",
+      "label": "Пароизоляция",
+      "group": "architectural",
+      "keywords": [
+        "пароизоляция",
+        "паро",
+        "изоспан",
+        "пленка пароизол"
+      ],
+      "regex": [],
+      "categories": [
+        "Floors",
+        "Roofs",
+        "GenericModel"
+      ],
+      "unit": "m2",
+      "priority": 15,
+      "negative_keywords": []
+    },
+    {
+      "id": "window_sill",
+      "label": "Подоконники",
+      "group": "architectural",
+      "keywords": [
+        "подоконник",
+        "откос",
+        "слив оконный"
+      ],
+      "regex": [],
+      "categories": [
+        "Windows",
+        "GenericModel"
+      ],
+      "unit": "pcs",
+      "priority": 15,
+      "negative_keywords": []
+    },
+    {
+      "id": "acoustic_panel",
+      "label": "Акустические панели",
+      "group": "architectural.acoustic",
+      "keywords": [
+        "акустическая панель",
+        "acoustic panel",
+        "звукоизоляция",
+        "звукопоглощение",
+        "акустический потолок"
+      ],
+      "regex": [],
+      "unit": "m2",
+      "categories": [
+        "Ceilings",
+        "Walls"
+      ],
+      "priority": 9,
+      "negative_keywords": []
+    },
+    {
+      "id": "casework",
+      "label": "Встроенная мебель / Шкафы",
+      "group": "architectural.casework",
+      "keywords": [
+        "встроенный шкаф",
+        "casework",
+        "гардероб",
+        "антресоль",
+        "шкаф-купе"
+      ],
+      "unit": "count",
+      "categories": [
+        "Casework"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "ceiling_suspended",
+      "label": "Подвесные потолки",
+      "group": "architectural.ceiling_suspended",
+      "keywords": [
+        "подвесной потолок",
+        "армстронг",
+        "потолок armstrong",
+        "гкл потолок",
+        "грильято",
+        "кассетный потолок"
+      ],
+      "unit": "m2",
+      "categories": [
+        "Ceilings"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "ceiling_tile",
+      "label": "Плиточный подвесной потолок (Armstrong)",
+      "group": "architectural.ceiling_tile",
+      "keywords": [
+        "armstrong",
+        "армстронг",
+        "плита потолочная",
+        "mineral fiber ceiling",
+        "минеральный потолок",
+        "кассетный потолок"
+      ],
+      "regex": [],
+      "unit": "m2",
+      "categories": [
+        "Ceilings"
+      ],
+      "priority": 11,
+      "negative_keywords": []
+    },
+    {
+      "id": "column_casing",
+      "label": "Облицовка колонн",
+      "group": "architectural.column_casing",
+      "keywords": [
+        "облицовка колонн",
+        "column casing",
+        "обшивка колонны",
+        "column cover",
+        "декоративная колонна"
+      ],
+      "regex": [],
+      "unit": "m2",
+      "categories": [
+        "Columns",
+        "StructuralColumns"
+      ],
+      "priority": 9,
+      "negative_keywords": []
+    },
+    {
+      "id": "curtain_wall",
+      "label": "Витражное остекление / Навесной фасад",
+      "group": "architectural.curtain_wall",
+      "keywords": [
+        "витраж",
+        "вф ",
+        "навесной фасад",
+        "curtain wall",
+        "фасадное остекление",
+        "алюминиевый фасад"
+      ],
+      "unit": "m2",
+      "categories": [
+        "Walls",
+        "CurtainWallPanels"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "door_automatic",
+      "label": "Автоматические двери",
+      "group": "architectural.door_automatic",
+      "keywords": [
+        "автоматическая дверь",
+        "automatic door",
+        "раздвижная дверь",
+        "sliding door",
+        "revolving door"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "Doors",
+        "SpecialtyEquipment"
+      ],
+      "priority": 12,
+      "negative_keywords": []
+    },
+    {
+      "id": "door_exterior",
+      "label": "Двери входные / Наружные",
+      "group": "architectural.door_exterior",
+      "keywords": [
+        "входная",
+        "наружная дверь",
+        "де ",
+        "дб ",
+        "exterior door",
+        "дверь входн",
+        "противопожарная дверь",
+        "пд "
+      ],
+      "unit": "count",
+      "categories": [
+        "Doors"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "door_interior",
+      "label": "Двери внутренние",
+      "group": "architectural.door_interior",
+      "keywords": [
+        "дверь внутр",
+        "дв ",
+        "до ",
+        "дг ",
+        "interior door",
+        "дверь межкомн",
+        "внутренняя дверь"
+      ],
+      "unit": "count",
+      "categories": [
+        "Doors"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "elevator",
+      "label": "Лифты",
+      "group": "architectural.elevator",
+      "keywords": [
+        "лифт",
+        "лф ",
+        "elevator",
+        "подъёмник",
+        "эскалатор",
+        "лифтовое оборудов"
+      ],
+      "unit": "count",
+      "categories": [
+        "MechanicalEquipment",
+        "GenericModel"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "facade_system",
+      "label": "Фасадная система (вентфасад)",
+      "group": "architectural.facade",
+      "keywords": [
+        "вентфасад",
+        "навесной вент",
+        "вентилируемый фасад",
+        "facade system",
+        "нвф ",
+        "облицовка фасад"
+      ],
+      "unit": "m2",
+      "categories": [
+        "Walls",
+        "CurtainWallPanels"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "fire_door",
+      "label": "Противопожарные двери / ворота",
+      "group": "architectural.fire_door",
+      "keywords": [
+        "противопожарн",
+        "пп дверь",
+        "пп ворота",
+        "fire door",
+        "eiw ",
+        "ei60",
+        "ei90",
+        "ei30"
+      ],
+      "unit": "count",
+      "categories": [
+        "Doors"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "floor_covering",
+      "label": "Напольные покрытия",
+      "group": "architectural.floor_covering",
+      "keywords": [
+        "плитка пол",
+        "ламинат",
+        "паркет",
+        "линолеум",
+        "carpet",
+        "эпокси пол",
+        "наливной пол"
+      ],
+      "unit": "m2",
+      "categories": [
+        "Floors"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "floor_epoxy",
+      "label": "Наливные полы (эпоксидные)",
+      "group": "architectural.floor_epoxy",
+      "keywords": [
+        "наливной пол",
+        "эпоксидный пол",
+        "epoxy floor",
+        "полиуретановый пол",
+        "polyurethane floor",
+        "промышленный пол"
+      ],
+      "regex": [],
+      "unit": "m2",
+      "categories": [
+        "Floors"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "floor_screeding",
+      "label": "Стяжка пола",
+      "group": "architectural.floor_screeding",
+      "keywords": [
+        "стяжка",
+        "цпс",
+        "screed",
+        "полусухая стяжка",
+        "бетонная стяжка"
+      ],
+      "unit": "m3",
+      "categories": [
+        "Floors"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "floor_tile_finish",
+      "label": "Плитка напольная",
+      "group": "architectural.floor_tile",
+      "keywords": [
+        "плитка напольная",
+        "керамогранит",
+        "floor tile",
+        "керамика",
+        "плитка керамическая",
+        "мозаика пол"
+      ],
+      "regex": [],
+      "unit": "m2",
+      "categories": [
+        "Floors"
+      ],
+      "priority": 9,
+      "negative_keywords": [
+        "стена",
+        "wall",
+        "фасад"
+      ]
+    },
+    {
+      "id": "generic_furniture",
+      "label": "Мебель общая",
+      "group": "architectural.furniture",
+      "keywords": [
+        "стол",
+        "стул",
+        "шкаф",
+        "мебель",
+        "furniture",
+        "диван",
+        "кресло"
+      ],
+      "unit": "count",
+      "categories": [
+        "Furniture",
+        "FurnitureSystems"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "cabinet_shelf",
+      "label": "Шкафы и стеллажи",
+      "group": "architectural.furniture_cabinet",
+      "keywords": [
+        "шкаф",
+        "cabinet",
+        "тумба",
+        "стеллаж",
+        "полка",
+        "шкаф для одежды"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "Furniture",
+        "Casework"
+      ],
+      "priority": 8,
+      "negative_keywords": []
+    },
+    {
+      "id": "chair_seat",
+      "label": "Стулья и кресла",
+      "group": "architectural.furniture_chair",
+      "keywords": [
+        "стул",
+        "кресло",
+        "chair",
+        "сиденье",
+        "кресло офисное",
+        "стул посетителя"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "Furniture"
+      ],
+      "priority": 8,
+      "negative_keywords": []
+    },
+    {
+      "id": "desk_table",
+      "label": "Столы и парты",
+      "group": "architectural.furniture_table",
+      "keywords": [
+        "стол",
+        "table",
+        "desk",
+        "парта",
+        "стол рабочий",
+        "стол переговорный"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "Furniture"
+      ],
+      "priority": 8,
+      "negative_keywords": []
+    },
+    {
+      "id": "gate",
+      "label": "Ворота / Рольставни",
+      "group": "architectural.gate",
+      "keywords": [
+        "ворота",
+        "рольставни",
+        "рулонные ворота",
+        "gate",
+        "door gate",
+        "вр ",
+        "секционные ворота"
+      ],
+      "unit": "count",
+      "categories": [
+        "Doors"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "insulation",
+      "label": "Утеплители / Теплоизоляция",
+      "group": "architectural.insulation",
+      "keywords": [
+        "утеплитель",
+        "теплоизоляц",
+        "минвата",
+        "эппс",
+        "пеноплекс",
+        "rockwool",
+        "knauf insulation",
+        "izover",
+        "пенополистирол",
+        "базальт"
+      ],
+      "unit": "m3",
+      "categories": [
+        "Walls",
+        "Floors",
+        "Roofs"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "gypsum_partition",
+      "label": "Перегородки ГКЛ/ГВЛ",
+      "group": "architectural.partition_gypsum",
+      "keywords": [
+        "гкл",
+        "гвл",
+        "кнауф",
+        "гипсокартон",
+        "гипс перегородка",
+        "knauf",
+        "drywall",
+        "гипсовая перегор",
+        "ud профиль",
+        "cd профиль",
+        "uw профиль",
+        "cw профиль",
+        "профиль гкл",
+        "профиль кнауф"
+      ],
+      "unit": "m2",
+      "categories": [
+        "Walls"
+      ],
+      "priority": 15,
+      "negative_keywords": []
+    },
+    {
+      "id": "railing",
+      "label": "Ограждения / Перила",
+      "group": "architectural.railing",
+      "keywords": [
+        "ограждение",
+        "перила",
+        "поручень",
+        "railing",
+        "ог ",
+        "пер ",
+        "handrial",
+        "balustrade"
+      ],
+      "unit": "m",
+      "categories": [
+        "StairsRailing",
+        "Stairs"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "suspended_floor",
+      "label": "Фальшпол / Поднятый пол",
+      "group": "architectural.raised_floor",
+      "keywords": [
+        "фальшпол",
+        "поднятый пол",
+        "raised floor",
+        "computer floor",
+        "фальш-пол",
+        "технологический пол"
+      ],
+      "regex": [],
+      "unit": "m2",
+      "categories": [
+        "Floors"
+      ],
+      "priority": 11,
+      "negative_keywords": []
+    },
+    {
+      "id": "ramp",
+      "label": "Пандусы",
+      "group": "architectural.ramp",
+      "keywords": [
+        "пандус",
+        "ramp",
+        "пд ",
+        "наклонная плоскость",
+        "пандус бетон"
+      ],
+      "unit": "m2",
+      "categories": [
+        "Ramps"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "roof_membrane",
+      "label": "Кровля (мембрана/рулонная)",
+      "group": "architectural.roof_membrane",
+      "keywords": [
+        "мембрана",
+        "кровельная мембран",
+        "рулонная кровля",
+        "membrane roof",
+        "пвх мембрана",
+        "тпо мембрана"
+      ],
+      "unit": "m2",
+      "categories": [
+        "Roofs"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "sandwich_panel",
+      "label": "Сэндвич-панели",
+      "group": "architectural.sandwich_panel",
+      "keywords": [
+        "сэндвич",
+        "сэндвич-панел",
+        "sandwich",
+        "сп ",
+        "трёхслойная панель",
+        "sp "
+      ],
+      "unit": "m2",
+      "categories": [
+        "Walls",
+        "Roofs"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "sanitary_fixture",
+      "label": "Сантехнические приборы (архитектура)",
+      "group": "architectural.sanitary",
+      "keywords": [
+        "сантехприбор",
+        "умывальник",
+        "унитаз",
+        "ванна",
+        "душевая кабина",
+        "душевой поддон"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "Furniture",
+        "PlumbingFixtures"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "skylight_roof",
+      "label": "Световые фонари",
+      "group": "architectural.skylight",
+      "keywords": [
+        "световой фонарь",
+        "skylight",
+        "зенитный фонарь",
+        "купол световой",
+        "roof window",
+        "roof lantern"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "Roofs",
+        "Windows"
+      ],
+      "priority": 11,
+      "negative_keywords": []
+    },
+    {
+      "id": "stair_concrete",
+      "label": "Лестницы бетонные",
+      "group": "architectural.stair_concrete",
+      "keywords": [
+        "лестница бетон",
+        "лм ",
+        "марш бетон",
+        "бетонная лестница",
+        "concrete stair",
+        "лмб",
+        "лм-",
+        "лм_",
+        "лестничный марш",
+        "марш лм",
+        "ступень"
+      ],
+      "unit": "count",
+      "categories": [
+        "Stairs"
+      ],
+      "priority": 20,
+      "negative_keywords": []
+    },
+    {
+      "id": "stair_metal",
+      "label": "Лестницы металлические",
+      "group": "architectural.stair_metal",
+      "keywords": [
+        "лестница метал",
+        "лмк",
+        "металлическая лестница",
+        "metal stair",
+        "пожарная лестница",
+        "пл ",
+        "лм-м",
+        "лестница мет"
+      ],
+      "unit": "count",
+      "categories": [
+        "Stairs"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "wall_cladding",
+      "label": "Облицовка стен",
+      "group": "architectural.wall_cladding",
+      "keywords": [
+        "облицовка",
+        "плитка стен",
+        "панель стен",
+        "декоративная штукатурк",
+        "stone cladding",
+        "камень облиц"
+      ],
+      "unit": "m2",
+      "categories": [
+        "Walls"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "wall_panel_gkl",
+      "label": "Стеновые панели ГКЛ",
+      "group": "architectural.wall_panel_gkl",
+      "keywords": [
+        "стеновая панель ГКЛ",
+        "гипсокартон",
+        "GKL",
+        "ГКЛ",
+        "Кнауф стена",
+        "knauf wall",
+        "перегородка ГКЛ"
+      ],
+      "regex": [],
+      "unit": "m2",
+      "categories": [
+        "Walls"
+      ],
+      "priority": 10,
+      "negative_keywords": [
+        "несущая",
+        "монолит",
+        "кирпич",
+        "потолок"
+      ]
+    },
+    {
+      "id": "wall_tile_finish",
+      "label": "Плитка настенная",
+      "group": "architectural.wall_tile",
+      "keywords": [
+        "плитка настенная",
+        "wall tile",
+        "кафель",
+        "облицовка стен плиткой",
+        "декоративная плитка"
+      ],
+      "regex": [],
+      "unit": "m2",
+      "categories": [
+        "Walls"
+      ],
+      "priority": 9,
+      "negative_keywords": [
+        "пол",
+        "floor",
+        "кровля"
+      ]
+    },
+    {
+      "id": "waterproofing",
+      "label": "Гидроизоляция",
+      "group": "architectural.waterproofing",
+      "keywords": [
+        "гидроизоляц",
+        "ги ",
+        "waterproof",
+        "битум",
+        "рубероид",
+        "техноэласт",
+        "гидростеклоиз"
+      ],
+      "unit": "m2",
+      "categories": [
+        "Floors",
+        "Roofs",
+        "Walls"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "window",
+      "label": "Окна",
+      "group": "architectural.window",
+      "keywords": [
+        "окно",
+        "ок ",
+        "окна",
+        "window",
+        "ов ",
+        "остекление окон"
+      ],
+      "unit": "count",
+      "categories": [
+        "Windows"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "access_control",
+      "label": "Системы контроля доступа (СКУД)",
+      "group": "electrical.access_control",
+      "keywords": [
+        "СКУД",
+        "считыватель",
+        "турникет",
+        "карт-ридер",
+        "access control",
+        "card reader",
+        "электромагнитный замок"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "DataDevices",
+        "ElectricalEquipment"
+      ],
+      "priority": 11,
+      "negative_keywords": []
+    },
+    {
+      "id": "audio_system",
+      "label": "Аудио и оповещение",
+      "group": "electrical.audio",
+      "keywords": [
+        "громкоговоритель",
+        "speaker",
+        "оповещение",
+        "СОУЭ",
+        "звуковой оповещатель",
+        "horn speaker"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "DataDevices"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "busway",
+      "label": "Шинопроводы",
+      "group": "electrical.busduct",
+      "keywords": [
+        "шинопровод",
+        "шина",
+        "busway",
+        "busduct",
+        "токопровод",
+        "магистральный шинопровод"
+      ],
+      "regex": [],
+      "unit": "m",
+      "categories": [
+        "ElectricalEquipment"
+      ],
+      "priority": 12,
+      "negative_keywords": []
+    },
+    {
+      "id": "cable_wire",
+      "label": "Кабели и провода",
+      "group": "electrical.cable",
+      "keywords": [
+        "кабель",
+        "cable",
+        "wire",
+        "провод",
+        "ВВГ",
+        "NYM",
+        "КВВ",
+        "кабельная линия"
+      ],
+      "regex": [
+        "ВВГ\\d",
+        "КВВ\\d"
+      ],
+      "unit": "m",
+      "categories": [
+        "Conduits",
+        "CableTrays"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "cctv_camera",
+      "label": "Видеонаблюдение (CCTV)",
+      "group": "electrical.cctv",
+      "keywords": [
+        "камера видеонаблюдения",
+        "CCTV",
+        "IP камера",
+        "видеокамера",
+        "camera surveillance",
+        "PTZ камера"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "DataDevices"
+      ],
+      "priority": 11,
+      "negative_keywords": []
+    },
+    {
+      "id": "data_rack",
+      "label": "Серверные шкафы и стойки",
+      "group": "electrical.data_rack",
+      "keywords": [
+        "серверный шкаф",
+        "rack",
+        "стойка 19",
+        "коммутационный шкаф",
+        "патч-панель",
+        "patch panel"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "ElectricalEquipment"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "emergency_lighting",
+      "label": "Аварийное и эвакуационное освещение",
+      "group": "electrical.emergency_light",
+      "keywords": [
+        "аварийный светильник",
+        "эвакуационный светильник",
+        "emergency light",
+        "exit sign",
+        "световой указатель выход"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "LightingFixtures"
+      ],
+      "priority": 13,
+      "negative_keywords": []
+    },
+    {
+      "id": "grounding_system",
+      "label": "Заземление и молниезащита",
+      "group": "electrical.grounding",
+      "keywords": [
+        "заземление",
+        "молниезащита",
+        "lightning protection",
+        "ground bus",
+        "шина заземления",
+        "контур заземления"
+      ],
+      "regex": [],
+      "unit": "m",
+      "categories": [
+        "ElectricalEquipment"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "elec_meter",
+      "label": "Счётчики электроэнергии",
+      "group": "electrical.meter",
+      "keywords": [
+        "счётчик электроэнергии",
+        "electricity meter",
+        "electric meter",
+        "ПУЭ",
+        "прибор учёта электр"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "ElectricalEquipment"
+      ],
+      "priority": 11,
+      "negative_keywords": []
+    },
+    {
+      "id": "sensor_device",
+      "label": "Датчики и извещатели",
+      "group": "electrical.sensor",
+      "keywords": [
+        "датчик",
+        "sensor",
+        "ПИ ",
+        "пожарный извещатель",
+        "дымовой датчик",
+        "smoke detector",
+        "датчик движения"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "DataDevices",
+        "ElectricalEquipment"
+      ],
+      "priority": 11,
+      "negative_keywords": []
+    },
+    {
+      "id": "elec_socket",
+      "label": "Розетки и штепсели",
+      "group": "electrical.socket",
+      "keywords": [
+        "розетка",
+        "socket",
+        "outlet",
+        "РС ",
+        "штепсель",
+        "силовая розетка"
+      ],
+      "regex": [
+        "РС-\\d"
+      ],
+      "unit": "count",
+      "categories": [
+        "ElectricalFixtures"
+      ],
+      "priority": 11,
+      "negative_keywords": []
+    },
+    {
+      "id": "elec_switch",
+      "label": "Выключатели и переключатели",
+      "group": "electrical.switch",
+      "keywords": [
+        "выключатель",
+        "переключатель",
+        "switch",
+        "ВК ",
+        "пакетный выключатель",
+        "circuit breaker"
+      ],
+      "regex": [
+        "ВК-\\d"
+      ],
+      "unit": "count",
+      "categories": [
+        "ElectricalFixtures"
+      ],
+      "priority": 11,
+      "negative_keywords": []
+    },
+    {
+      "id": "ups_system",
+      "label": "ИБП и дизель-генераторы",
+      "group": "electrical.ups",
+      "keywords": [
+        "ИБП",
+        "UPS",
+        "источник бесперебойного питания",
+        "дизель-генератор",
+        "ДГУ"
+      ],
+      "regex": [
+        "ИБП-\\d",
+        "ДГУ-\\d"
+      ],
+      "unit": "count",
+      "categories": [
+        "ElectricalEquipment"
+      ],
+      "priority": 12,
+      "negative_keywords": []
+    },
+    {
+      "id": "anchor_bolt",
+      "label": "Анкерные болты и закладные",
+      "group": "generic.anchor_bolt",
+      "keywords": [
+        "анкер",
+        "болт",
+        "anchor",
+        "закладная деталь",
+        "закладная",
+        "анкерный болт",
+        "шпилька"
+      ],
+      "regex": [
+        "М\\d{2}"
+      ],
+      "unit": "count",
+      "categories": [
+        "GenericModels"
+      ],
+      "priority": 8,
+      "negative_keywords": []
+    },
+    {
+      "id": "technology_equipment",
+      "label": "Технологическое оборудование",
+      "group": "generic.equipment",
+      "keywords": [
+        "оборудование технолог",
+        "apparatus tech",
+        "установка технологическая",
+        "технологический аппарат"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "GenericModels",
+        "MechanicalEquipment"
+      ],
+      "priority": 7,
+      "negative_keywords": []
+    },
+    {
+      "id": "loading_dock",
+      "label": "Погрузочные доки",
+      "group": "generic.loading_dock",
+      "keywords": [
+        "погрузочный доп",
+        "loading dock",
+        "пандус погрузочный",
+        "dock leveler",
+        "докшелтер"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "GenericModels",
+        "SpecialtyEquipment"
+      ],
+      "priority": 9,
+      "negative_keywords": []
+    },
+    {
+      "id": "generic_model",
+      "label": "Общие модели / Нераспознанное",
+      "group": "generic.other",
+      "keywords": [
+        "generic",
+        "обобщённый",
+        "модель"
+      ],
+      "unit": "count",
+      "categories": [
+        "GenericModel"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "parking_space",
+      "label": "Парковочные места",
+      "group": "generic.parking",
+      "keywords": [
+        "парковочное место",
+        "парковка",
+        "parking",
+        "машиноместо",
+        "паркинг",
+        "автостоянка"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "Parking"
+      ],
+      "priority": 9,
+      "negative_keywords": []
+    },
+    {
+      "id": "roof_drain",
+      "label": "Кровельные воронки",
+      "group": "generic.roof_drain",
+      "keywords": [
+        "кровельная воронка",
+        "водосточная воронка",
+        "roof drain",
+        "водосточный лоток",
+        "водоотвод кровля"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "PipeAccessory",
+        "GenericModels"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "room_space",
+      "label": "Помещения и зоны",
+      "group": "generic.room_tag",
+      "keywords": [
+        "помещение",
+        "room",
+        "зона",
+        "пространство",
+        "space",
+        "area",
+        "зона обслуживания"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "Rooms",
+        "Spaces"
+      ],
+      "priority": 5,
+      "negative_keywords": []
+    },
+    {
+      "id": "sign_signage",
+      "label": "Вывески и указатели",
+      "group": "generic.signage",
+      "keywords": [
+        "вывеска",
+        "указатель",
+        "signage",
+        "sign",
+        "табличка",
+        "эвакуационный знак"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "GenericModels",
+        "SpecialtyEquipment"
+      ],
+      "priority": 5,
+      "negative_keywords": []
+    },
+    {
+      "id": "stair_flight",
+      "label": "Лестничные марши",
+      "group": "generic.stair_flight",
+      "keywords": [
+        "лестничный марш",
+        "stair flight",
+        "лм лестница",
+        "марш лестн"
+      ],
+      "regex": [
+        "ЛМ-\\d+"
+      ],
+      "unit": "count",
+      "categories": [
+        "Stairs"
+      ],
+      "priority": 11,
+      "negative_keywords": [
+        "площадка"
+      ]
+    },
+    {
+      "id": "stair_landing",
+      "label": "Лестничные площадки",
+      "group": "generic.stair_landing",
+      "keywords": [
+        "лестничная площадка",
+        "landing",
+        "ЛП ",
+        "площадка лестн",
+        "марш площадка",
+        "stair landing"
+      ],
+      "regex": [
+        "ЛП-\\d+"
+      ],
+      "unit": "m2",
+      "categories": [
+        "Stairs",
+        "Floors"
+      ],
+      "priority": 11,
+      "negative_keywords": []
+    },
+    {
+      "id": "utility_shaft",
+      "label": "Шахты и короба инженерные",
+      "group": "generic.utility_shaft",
+      "keywords": [
+        "шахта",
+        "shaft",
+        "инженерный короб",
+        "кабельный короб",
+        "вентиляционная шахта",
+        "лифтовая шахта"
+      ],
+      "regex": [],
+      "unit": "m",
+      "categories": [
+        "GenericModels"
+      ],
+      "priority": 9,
+      "negative_keywords": []
+    },
+    {
+      "id": "bms_automation",
+      "label": "Автоматика BMS",
+      "group": "mep",
+      "keywords": [
+        "автоматика",
+        "bms",
+        "асуо",
+        "диспетчеризация",
+        "контроллер"
+      ],
+      "regex": [],
+      "categories": [
+        "MechanicalEquipment",
+        "ElectricalEquipment",
+        "GenericModel"
+      ],
+      "unit": "pcs",
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "fire_damper",
+      "label": "Противопожарные клапаны",
+      "group": "mep",
+      "keywords": [
+        "клапан пожарный",
+        "противопожарный клапан",
+        "огнезащитный клапан"
+      ],
+      "regex": [],
+      "categories": [
+        "MechanicalEquipment",
+        "Ducts",
+        "GenericModel"
+      ],
+      "unit": "pcs",
+      "priority": 20,
+      "negative_keywords": []
+    },
+    {
+      "id": "lightning_protection",
+      "label": "Молниезащита",
+      "group": "mep",
+      "keywords": [
+        "молниезащита",
+        "заземление",
+        "молниеотвод",
+        "молниеприемник"
+      ],
+      "regex": [],
+      "categories": [
+        "ElectricalEquipment",
+        "GenericModel"
+      ],
+      "unit": "pcs",
+      "priority": 15,
+      "negative_keywords": []
+    },
+    {
+      "id": "low_current",
+      "label": "Слаботочные системы",
+      "group": "mep",
+      "keywords": [
+        "слаботочн",
+        "скс",
+        "домофон",
+        "видеонаблюдение",
+        "лвс"
+      ],
+      "regex": [],
+      "categories": [
+        "CableTray",
+        "Conduit",
+        "ElectricalFixtures",
+        "GenericModel"
+      ],
+      "unit": "m",
+      "priority": 15,
+      "negative_keywords": []
+    },
+    {
+      "id": "smoke_exhaust",
+      "label": "Дымоудаление",
+      "group": "mep",
+      "keywords": [
+        "дымоудаление",
+        "ду-",
+        "дымоуд",
+        "противодым",
+        "клапан дымовой"
+      ],
+      "regex": [],
+      "categories": [
+        "Ducts",
+        "MechanicalEquipment",
+        "GenericModel"
+      ],
+      "unit": "m",
+      "priority": 20,
+      "negative_keywords": []
+    },
+    {
+      "id": "ahu_unit",
+      "label": "Приточные установки (АХУ/ПВУ)",
+      "group": "mep.ahu",
+      "keywords": [
+        "приточная установка",
+        "вентустановка",
+        "AHU",
+        "ПВУ",
+        "приточно-вытяжная",
+        "моноблочная установка"
+      ],
+      "regex": [
+        "ПВУ-\\d",
+        "AHU-\\d"
+      ],
+      "unit": "count",
+      "categories": [
+        "MechanicalEquipment"
+      ],
+      "priority": 13,
+      "negative_keywords": []
+    },
+    {
+      "id": "backup_power",
+      "label": "Дизель-генераторы / ИБП",
+      "group": "mep.backup_power",
+      "keywords": [
+        "генератор",
+        "дгу ",
+        "дизель-генератор",
+        "ups",
+        "ибп",
+        "diesel generator"
+      ],
+      "unit": "count",
+      "categories": [
+        "ElectricalEquipment"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "boiler_unit",
+      "label": "Котлы и теплогенераторы",
+      "group": "mep.boiler",
+      "keywords": [
+        "котёл",
+        "котел",
+        "boiler",
+        "теплогенератор",
+        "водонагреватель",
+        "бойлер",
+        "газовый котел"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "MechanicalEquipment"
+      ],
+      "priority": 12,
+      "negative_keywords": []
+    },
+    {
+      "id": "cable_ladder",
+      "label": "Кабельные лестницы",
+      "group": "mep.cable_ladder",
+      "keywords": [
+        "кабельная лестница",
+        "cable ladder",
+        "лл ",
+        "кл лестничн"
+      ],
+      "unit": "m",
+      "categories": [
+        "CableTray"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "cable_tray",
+      "label": "Кабельные лотки / Короба",
+      "group": "mep.cable_tray",
+      "keywords": [
+        "лоток кабел",
+        "кл ",
+        "кабельный лоток",
+        "cable tray",
+        "кабельный короб",
+        "кк "
+      ],
+      "unit": "m",
+      "categories": [
+        "CableTray",
+        "Conduit"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "chiller",
+      "label": "Чиллеры / Холодоснабжение",
+      "group": "mep.chiller",
+      "keywords": [
+        "чиллер",
+        "chiller",
+        "холодоснаб",
+        "фанкойл",
+        "fancoil",
+        "fcу",
+        "кхо"
+      ],
+      "unit": "count",
+      "categories": [
+        "MechanicalEquipment"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "conduit",
+      "label": "Электрические трубы / Кабелепровод",
+      "group": "mep.conduit",
+      "keywords": [
+        "трубка электр",
+        "кабелепровод",
+        "conduit",
+        "металлорукав",
+        "гофра электр",
+        "пнд труба электр"
+      ],
+      "unit": "m",
+      "categories": [
+        "Conduit"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "duct",
+      "label": "Воздуховоды",
+      "group": "mep.duct",
+      "keywords": [
+        "воздуховод",
+        "вв ",
+        "duct",
+        "приточный",
+        "вытяжной",
+        "вентканал",
+        "короб венти"
+      ],
+      "unit": "m",
+      "categories": [
+        "Ducts",
+        "FlexDucts"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "duct_fitting",
+      "label": "Фасонные части воздуховодов",
+      "group": "mep.duct_fitting",
+      "keywords": [
+        "отвод воздуховод",
+        "тройник воздуховод",
+        "переход воздуховод",
+        "фасонная часть",
+        "duct fitting",
+        "duct elbow"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "DuctFitting"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "electrical_panel",
+      "label": "Электрощиты / Панели",
+      "group": "mep.electrical_panel",
+      "keywords": [
+        "щит",
+        "що ",
+        "грщ",
+        "щэ ",
+        "electrical panel",
+        "switchboard",
+        "ру ",
+        "рщ ",
+        "шкаф электр"
+      ],
+      "unit": "count",
+      "categories": [
+        "ElectricalEquipment"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "expansion_tank",
+      "label": "Расширительные баки",
+      "group": "mep.expansion_tank",
+      "keywords": [
+        "расширительный бак",
+        "expansion tank",
+        "расширитель",
+        "мембранный бак"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "MechanicalEquipment"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "fan_coil_unit",
+      "label": "Фанкойлы (FCU)",
+      "group": "mep.fan_coil",
+      "keywords": [
+        "фанкойл",
+        "fan coil",
+        "FCU",
+        "фан-койл",
+        "кассетный кондиционер",
+        "канальный кондиционер"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "MechanicalEquipment"
+      ],
+      "priority": 12,
+      "negative_keywords": []
+    },
+    {
+      "id": "fire_alarm",
+      "label": "Пожарная сигнализация",
+      "group": "mep.fire_alarm",
+      "keywords": [
+        "пожарная сигнализ",
+        "апс ",
+        "сигнализация пожар",
+        "fire alarm",
+        "дымовой извещатель",
+        "извещатель пожар"
+      ],
+      "unit": "count",
+      "categories": [
+        "ElectricalFixtures"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "hvac_damper",
+      "label": "Противопожарные клапаны",
+      "group": "mep.fire_damper_hvac",
+      "keywords": [
+        "противопожарный клапан",
+        "fire damper",
+        "КПВ",
+        "клапан дымоудаления",
+        "smoke damper"
+      ],
+      "regex": [
+        "КПВ-\\d"
+      ],
+      "unit": "count",
+      "categories": [
+        "DuctAccessory",
+        "MechanicalEquipment"
+      ],
+      "priority": 14,
+      "negative_keywords": []
+    },
+    {
+      "id": "fire_suppression",
+      "label": "Пожаротушение",
+      "group": "mep.fire_suppression",
+      "keywords": [
+        "пожаротушение",
+        "спринклер",
+        "sprinkler",
+        "drencher",
+        "дренчер",
+        "аупт",
+        "установка пожаро"
+      ],
+      "unit": "count",
+      "categories": [
+        "Pipes",
+        "MechanicalEquipment"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "grille_register",
+      "label": "Вентиляционные решётки",
+      "group": "mep.grille",
+      "keywords": [
+        "решётка вентиляция",
+        "решетка вытяжная",
+        "вытяжная решётка",
+        "grille",
+        "register",
+        "louvre"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "AirTerminals",
+        "MechanicalEquipment"
+      ],
+      "priority": 11,
+      "negative_keywords": [
+        "приточная"
+      ]
+    },
+    {
+      "id": "heat_exchanger",
+      "label": "Теплообменники",
+      "group": "mep.heat_exchanger",
+      "keywords": [
+        "теплообменник",
+        "heat exchanger",
+        "рекуператор",
+        "recuperator",
+        "пластинчатый теплообменник"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "MechanicalEquipment"
+      ],
+      "priority": 11,
+      "negative_keywords": []
+    },
+    {
+      "id": "hvac_diffuser",
+      "label": "Диффузоры и воздухораспределители",
+      "group": "mep.hvac_diffuser",
+      "keywords": [
+        "диффузор",
+        "воздухораспределитель",
+        "diffuser",
+        "решётка приточная",
+        "анемостат"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "MechanicalEquipment",
+        "AirTerminals"
+      ],
+      "priority": 12,
+      "negative_keywords": []
+    },
+    {
+      "id": "hvac_fan",
+      "label": "Вентиляторы",
+      "group": "mep.hvac_fan",
+      "keywords": [
+        "вентилятор",
+        "fan",
+        "ВО-",
+        "ВР-",
+        "крышный вентилятор",
+        "осевой вентилятор",
+        "радиальный вентилятор"
+      ],
+      "regex": [
+        "ВО-\\d",
+        "ВР-\\d"
+      ],
+      "unit": "count",
+      "categories": [
+        "MechanicalEquipment"
+      ],
+      "priority": 12,
+      "negative_keywords": []
+    },
+    {
+      "id": "hvac_valve",
+      "label": "Клапаны и задвижки ОВКВ",
+      "group": "mep.hvac_valve",
+      "keywords": [
+        "клапан",
+        "задвижка",
+        "valve",
+        "butterfly",
+        "КВД",
+        "КВП",
+        "КЛОП",
+        "обратный клапан",
+        "балансировочный клапан"
+      ],
+      "regex": [
+        "КВ[ДП]",
+        "КЛОП"
+      ],
+      "unit": "count",
+      "categories": [
+        "MechanicalEquipment",
+        "DuctAccessory",
+        "PipeAccessory"
+      ],
+      "priority": 11,
+      "negative_keywords": [
+        "пожарный",
+        "fire"
+      ]
+    },
+    {
+      "id": "lighting",
+      "label": "Светильники / Освещение",
+      "group": "mep.lighting",
+      "keywords": [
+        "светильник",
+        "св ",
+        "освещение",
+        "lighting",
+        "fixture",
+        "прожектор",
+        "люстра",
+        "лед светильн"
+      ],
+      "unit": "count",
+      "categories": [
+        "LightingFixtures"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "water_meter",
+      "label": "Приборы учёта воды и тепла",
+      "group": "mep.meter",
+      "keywords": [
+        "счётчик воды",
+        "водомер",
+        "теплосчётчик",
+        "water meter",
+        "heat meter",
+        "ПУ воды",
+        "узел учёта"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "MechanicalEquipment",
+        "PipeAccessory"
+      ],
+      "priority": 11,
+      "negative_keywords": []
+    },
+    {
+      "id": "pipe_fitting",
+      "label": "Фасонные части трубопроводов",
+      "group": "mep.pipe_fitting",
+      "keywords": [
+        "отвод трубопровод",
+        "тройник труб",
+        "муфта",
+        "переходник трубы",
+        "pipe fitting",
+        "фланец"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "PipeFitting"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "pipe_heating",
+      "label": "Трубопроводы отопления",
+      "group": "mep.pipe_heating",
+      "keywords": [
+        "отопление",
+        "от ",
+        "теплоноситель",
+        "heating pipe",
+        "труба от",
+        "подача от",
+        "обратка от",
+        "от-",
+        "т1-",
+        "т2-"
+      ],
+      "unit": "m",
+      "categories": [
+        "Pipes",
+        "FlexPipes"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "pipe_insulation",
+      "label": "Изоляция трубопроводов",
+      "group": "mep.pipe_insulation",
+      "keywords": [
+        "изоляция труб",
+        "труба в изоляции",
+        "pipe insulation",
+        "утеплённая труба",
+        "скорлупа"
+      ],
+      "regex": [],
+      "unit": "m",
+      "categories": [
+        "Pipes"
+      ],
+      "priority": 13,
+      "negative_keywords": [
+        "воздуховод",
+        "duct"
+      ]
+    },
+    {
+      "id": "pipe_sewage",
+      "label": "Трубопроводы канализации",
+      "group": "mep.pipe_sewage",
+      "keywords": [
+        "канализац",
+        "кн ",
+        "стояк кан",
+        "sewage",
+        "drainage",
+        "ливнев",
+        "хозбытов",
+        "кн-",
+        "к1-"
+      ],
+      "unit": "m",
+      "categories": [
+        "Pipes"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "pipe_water",
+      "label": "Трубопроводы водоснабжения",
+      "group": "mep.pipe_water",
+      "keywords": [
+        "хвс",
+        "гвс",
+        "водопровод",
+        "водоснаб",
+        "water supply",
+        "холодная вода",
+        "горячая вода",
+        "хвс-",
+        "гвс-",
+        "хв-",
+        "гв-",
+        "хвс ",
+        "гвс "
+      ],
+      "unit": "m",
+      "categories": [
+        "Pipes",
+        "FlexPipes"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "plumbing",
+      "label": "Сантехника",
+      "group": "mep.plumbing",
+      "keywords": [
+        "унитаз",
+        "раковина",
+        "душ",
+        "ванна",
+        "умывальник",
+        "санузел",
+        "plumbing",
+        "wc "
+      ],
+      "unit": "count",
+      "categories": [
+        "PlumbingFixtures"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "plumbing_fixture",
+      "label": "Сантехнические приборы",
+      "group": "mep.plumbing_fixture",
+      "keywords": [
+        "раковина",
+        "умывальник",
+        "ванна",
+        "душ",
+        "унитаз",
+        "смеситель",
+        "писсуар",
+        "биде",
+        "мойка"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "PlumbingFixtures"
+      ],
+      "priority": 12,
+      "negative_keywords": []
+    },
+    {
+      "id": "pump",
+      "label": "Насосы / Насосные установки",
+      "group": "mep.pump",
+      "keywords": [
+        "насос",
+        "pump",
+        "насосная установка",
+        "насосная группа",
+        "ну ",
+        "циркуляционный насос"
+      ],
+      "unit": "count",
+      "categories": [
+        "MechanicalEquipment",
+        "PlumbingFixtures"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "radiator",
+      "label": "Радиаторы отопления",
+      "group": "mep.radiator",
+      "keywords": [
+        "радиатор",
+        "ра ",
+        "отопительный прибор",
+        "конвектор",
+        "radiator",
+        "батарея",
+        "прибор отоп"
+      ],
+      "unit": "count",
+      "categories": [
+        "MechanicalEquipment",
+        "PlumbingFixtures"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "security_system",
+      "label": "Системы безопасности",
+      "group": "mep.security",
+      "keywords": [
+        "видеонаблюдение",
+        "скуд ",
+        "охранная сигнализ",
+        "cctv",
+        "камера безопасн",
+        "турникет"
+      ],
+      "unit": "count",
+      "categories": [
+        "ElectricalFixtures",
+        "ElectricalEquipment"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "solar_panel",
+      "label": "Солнечные панели",
+      "group": "mep.solar",
+      "keywords": [
+        "солнечная панель",
+        "фотоэлектрич",
+        "pv panel",
+        "solar panel",
+        "солнечный модуль"
+      ],
+      "unit": "m2",
+      "categories": [
+        "Roofs",
+        "ElectricalEquipment"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "sprinkler_head",
+      "label": "Спринклеры и оросители",
+      "group": "mep.sprinkler",
+      "keywords": [
+        "спринклер",
+        "sprinkler",
+        "ороситель",
+        "дренчер",
+        "drencher"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "PipeAccessory",
+        "MechanicalEquipment"
+      ],
+      "priority": 12,
+      "negative_keywords": []
+    },
+    {
+      "id": "tank",
+      "label": "Ёмкости / Резервуары",
+      "group": "mep.tank",
+      "keywords": [
+        "резервуар",
+        "ёмкость",
+        "бак",
+        "tank",
+        "рвс",
+        "рчв",
+        "ргс"
+      ],
+      "unit": "m3",
+      "categories": [
+        "MechanicalEquipment",
+        "GenericModel"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "transformer",
+      "label": "Трансформаторы",
+      "group": "mep.transformer",
+      "keywords": [
+        "трансформатор",
+        "тп ",
+        "тсн ",
+        "transformer",
+        "трансформаторная подстанц"
+      ],
+      "unit": "count",
+      "categories": [
+        "ElectricalEquipment"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "ventilation_unit",
+      "label": "Вентиляционные установки",
+      "group": "mep.ventilation_unit",
+      "keywords": [
+        "вентиляционная установка",
+        "ву ",
+        "приточная установка",
+        "вентагрегат",
+        "air handler",
+        "ahu",
+        "центральный кондицион"
+      ],
+      "unit": "count",
+      "categories": [
+        "MechanicalEquipment"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "vrf_system",
+      "label": "VRF/VRV системы кондиционирования",
+      "group": "mep.vrf",
+      "keywords": [
+        "VRF",
+        "VRV",
+        "мультизональная система",
+        "чиллер VRF",
+        "наружный блок VRF",
+        "кондиционирование VRF"
+      ],
+      "regex": [],
+      "unit": "count",
+      "categories": [
+        "MechanicalEquipment"
+      ],
+      "priority": 13,
+      "negative_keywords": []
+    },
+    {
+      "id": "expanded_clay_concrete",
+      "label": "Керамзитобетон",
+      "group": "structural",
+      "keywords": [
+        "керамзитобетон",
+        "керамзит",
+        "кзб",
+        "керамзитовый блок"
+      ],
+      "regex": [],
+      "categories": [
+        "Walls",
+        "Floors",
+        "GenericModel"
+      ],
+      "unit": "m3",
+      "priority": 15,
+      "negative_keywords": []
+    },
+    {
+      "id": "hollow_brick",
+      "label": "Кирпич пустотелый",
+      "group": "structural",
+      "keywords": [
+        "кирпич пустотел",
+        "поризованный кирпич",
+        "поризован"
+      ],
+      "regex": [],
+      "categories": [
+        "Walls",
+        "GenericModel"
+      ],
+      "unit": "m3",
+      "priority": 20,
+      "negative_keywords": [
+        "облицов"
+      ]
+    },
+    {
+      "id": "solid_brick",
+      "label": "Кирпич полнотелый",
+      "group": "structural",
+      "keywords": [
+        "кирпич полнотел",
+        "кирпич рядовой",
+        "м-150",
+        "м-200"
+      ],
+      "regex": [],
+      "categories": [
+        "Walls",
+        "GenericModel"
+      ],
+      "unit": "m3",
+      "priority": 18,
+      "negative_keywords": [
+        "облицов"
+      ]
+    },
+    {
+      "id": "structural_beam",
+      "label": "Балки / Ригели",
+      "group": "structural.beam",
+      "keywords": [
+        "балка",
+        "ригель",
+        "прогон",
+        "beam",
+        "girder",
+        "rig "
+      ],
+      "unit": "m3",
+      "categories": [
+        "StructuralFraming"
+      ],
+      "priority": 10,
+      "negative_keywords": [
+        "лестничный",
+        "марш лм"
+      ]
+    },
+    {
+      "id": "structural_column",
+      "label": "Колонны / Пилоны",
+      "group": "structural.column",
+      "keywords": [
+        "колонна",
+        "пилон",
+        "стойка",
+        "column",
+        "pillar",
+        "кол ",
+        "пил "
+      ],
+      "unit": "m3",
+      "categories": [
+        "Columns",
+        "StructuralFraming"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "concrete_curb",
+      "label": "Бордюры и поребрики",
+      "group": "structural.curb",
+      "keywords": [
+        "бордюр",
+        "поребрик",
+        "curb",
+        "бортовой камень",
+        "дорожный бортовой",
+        "бетонный бордюр"
+      ],
+      "regex": [],
+      "unit": "m",
+      "categories": [
+        "Floors",
+        "GenericModels"
+      ],
+      "priority": 9,
+      "negative_keywords": []
+    },
+    {
+      "id": "expansion_joint",
+      "label": "Деформационные швы",
+      "group": "structural.expansion_joint",
+      "keywords": [
+        "деформационный шов",
+        "температурный шов",
+        "expansion joint",
+        "дш "
+      ],
+      "unit": "m",
+      "categories": [
+        "GenericModel",
+        "Walls"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "floor_slab",
+      "label": "Плита перекрытия",
+      "group": "structural.floor_slab",
+      "keywords": [
+        "перекрытие",
+        "плита перекрытия",
+        "пп ",
+        "пб ",
+        "пк ",
+        "floor slab",
+        "slab",
+        "плита пк",
+        "пп-",
+        "пп_"
+      ],
+      "unit": "m3",
+      "categories": [
+        "Floors",
+        "StructuralFoundation"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "foundation_slab",
+      "label": "Фундаментная плита",
+      "group": "structural.foundation_slab",
+      "keywords": [
+        "фундаментная плита",
+        "уфп",
+        "плита фундамент",
+        "монолитная плита",
+        "mat foundation",
+        "raft"
+      ],
+      "unit": "m3",
+      "categories": [
+        "StructuralFoundation",
+        "Floors"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "foundation_slab_new",
+      "label": "Фундаментная плита (монолит)",
+      "group": "structural.foundation_slab_new",
+      "keywords": [
+        "фундаментная плита",
+        "подготовка бетонная",
+        "плита фундаментная",
+        "mat foundation",
+        "raft foundation"
+      ],
+      "regex": [],
+      "unit": "m3",
+      "categories": [
+        "StructuralFoundation",
+        "Floors"
+      ],
+      "priority": 13,
+      "negative_keywords": [
+        "перекрытие",
+        "кровля"
+      ]
+    },
+    {
+      "id": "aac_block",
+      "label": "Газосиликатные блоки (ГСБ/AAC)",
+      "group": "structural.masonry_aac",
+      "keywords": [
+        "гсб",
+        "aac",
+        "газосиликат",
+        "газобетон",
+        "ytong",
+        "hebel",
+        "d300",
+        "d400",
+        "d500",
+        "d600",
+        "d700"
+      ],
+      "unit": "m2",
+      "categories": [
+        "Walls"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "brick_ceramic",
+      "label": "Кирпич керамический",
+      "group": "structural.masonry_brick",
+      "keywords": [
+        "кирпич",
+        "ккп",
+        "кладка кирпич",
+        "brick",
+        "кр кер",
+        "керамический кирпич"
+      ],
+      "unit": "m3",
+      "categories": [
+        "Walls"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "masonry_facing_brick",
+      "label": "Облицовочный кирпич",
+      "group": "structural.masonry_facing",
+      "keywords": [
+        "облицовочный кирпич",
+        "facing brick",
+        "клинкер",
+        "плитка фасадная",
+        "кирпич лицевой"
+      ],
+      "regex": [],
+      "unit": "m2",
+      "categories": [
+        "Walls"
+      ],
+      "priority": 11,
+      "negative_keywords": [
+        "монолит",
+        "бетон",
+        "несущая"
+      ]
+    },
+    {
+      "id": "foam_concrete",
+      "label": "Пенобетон / Пеноблок",
+      "group": "structural.masonry_foam",
+      "keywords": [
+        "пенобетон",
+        "пеноблок",
+        "пенозолобетон",
+        "foam concrete",
+        "пб ",
+        "d350",
+        "d600 пен"
+      ],
+      "unit": "m3",
+      "categories": [
+        "Walls"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "masonry_gas_silicate",
+      "label": "Газосиликатные блоки (расш.)",
+      "group": "structural.masonry_gas_silicate",
+      "keywords": [
+        "газосиликат",
+        "ячеистый бетон",
+        "YTONG",
+        "Д-400",
+        "Д-500",
+        "Д-600",
+        "газобетон блок"
+      ],
+      "regex": [
+        "Д-[3-7]00"
+      ],
+      "unit": "m3",
+      "categories": [
+        "Walls"
+      ],
+      "priority": 10,
+      "negative_keywords": [
+        "кирпич",
+        "монолит"
+      ]
+    },
+    {
+      "id": "silicate_brick",
+      "label": "Кирпич силикатный",
+      "group": "structural.masonry_silicate",
+      "keywords": [
+        "силикатный",
+        "силикат",
+        "кс ",
+        "кирпич белый",
+        "white brick",
+        "кирпич сил"
+      ],
+      "unit": "m3",
+      "categories": [
+        "Walls"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "metal_structure",
+      "label": "Металлоконструкции",
+      "group": "structural.metal",
+      "keywords": [
+        "металлоконструкц",
+        "мк ",
+        "швеллер",
+        "двутавр",
+        "уголок",
+        "металл",
+        "steel",
+        "mk ",
+        "профиль мк",
+        "металлопрофиль",
+        "профиль стальной"
+      ],
+      "unit": "kg",
+      "categories": [
+        "StructuralFraming",
+        "Columns"
+      ],
+      "priority": 10,
+      "negative_keywords": [
+        "гкл",
+        "кнауф"
+      ]
+    },
+    {
+      "id": "metal_deck",
+      "label": "Профнастил и металлодек",
+      "group": "structural.metal_deck",
+      "keywords": [
+        "профнастил",
+        "metal deck",
+        "профилированный лист несущий",
+        "deck slab",
+        "сталежелезобетон"
+      ],
+      "regex": [
+        "НС-\\d+",
+        "Н-\\d+"
+      ],
+      "unit": "m2",
+      "categories": [
+        "Floors",
+        "Roofs"
+      ],
+      "priority": 11,
+      "negative_keywords": []
+    },
+    {
+      "id": "monolith_concrete",
+      "label": "Монолитный железобетон",
+      "group": "structural.monolith",
+      "keywords": [
+        "монолит",
+        "монолитный",
+        "ж/б",
+        "жб",
+        "железобетон",
+        "rc ",
+        "b25",
+        "b30",
+        "b35",
+        "b40",
+        "c20",
+        "c25",
+        "c30",
+        "c35"
+      ],
+      "regex": [
+        "б\\d{2}",
+        "c\\d{2}/\\d{2}"
+      ],
+      "unit": "m3",
+      "categories": [
+        "Walls",
+        "Floors",
+        "Roofs",
+        "Columns",
+        "StructuralFraming",
+        "StructuralFoundation"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "coping_parapet",
+      "label": "Парапет и колпаки",
+      "group": "structural.parapet",
+      "keywords": [
+        "парапет",
+        "парапетный камень",
+        "coping",
+        "колпак парапет",
+        "парапетный блок"
+      ],
+      "regex": [],
+      "unit": "m",
+      "categories": [
+        "Walls",
+        "Roofs"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "pile_driven",
+      "label": "Сваи забивные и буронабивные",
+      "group": "structural.pile",
+      "keywords": [
+        "свая",
+        "pile",
+        "буронабивная свая",
+        "забивная свая",
+        "ростверк",
+        "свайное поле"
+      ],
+      "regex": [
+        "С-\\d+",
+        "БВС-\\d+"
+      ],
+      "unit": "m",
+      "categories": [
+        "StructuralFoundation",
+        "StructuralFraming"
+      ],
+      "priority": 12,
+      "negative_keywords": []
+    },
+    {
+      "id": "pile_foundation",
+      "label": "Свайный фундамент",
+      "group": "structural.pile_foundation",
+      "keywords": [
+        "свая",
+        "сваи",
+        "свайный",
+        "ростверк",
+        "pile",
+        "буронабивная",
+        "забивная свая"
+      ],
+      "unit": "m3",
+      "categories": [
+        "StructuralFoundation"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "precast_concrete",
+      "label": "Сборный железобетон (ЖБИ)",
+      "group": "structural.precast",
+      "keywords": [
+        "жби",
+        "сборный",
+        "precast",
+        "prefab",
+        "лотки жби",
+        "сборный железобетон"
+      ],
+      "unit": "m3",
+      "categories": [
+        "StructuralFraming",
+        "StructuralFoundation",
+        "Floors"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "precast_slab",
+      "label": "Сборные плиты перекрытия (ПК/ПП)",
+      "group": "structural.precast_slab",
+      "keywords": [
+        "плита перекрытия сборная",
+        "ПК-",
+        "ПП-",
+        "precast slab",
+        "предварительно напряжённая"
+      ],
+      "regex": [
+        "ПК-\\d+",
+        "ПП-\\d+"
+      ],
+      "unit": "m2",
+      "categories": [
+        "Floors"
+      ],
+      "priority": 12,
+      "negative_keywords": [
+        "монолит",
+        "in-situ"
+      ]
+    },
+    {
+      "id": "reinforcement",
+      "label": "Арматура",
+      "group": "structural.reinforcement",
+      "keywords": [
+        "арматура",
+        "armature",
+        "rebar",
+        "армирование",
+        "закладная",
+        "а500",
+        "а400",
+        "а240"
+      ],
+      "unit": "kg",
+      "categories": [
+        "StructuralFraming",
+        "GenericModel"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "retaining_wall",
+      "label": "Подпорные стены",
+      "group": "structural.retaining_wall",
+      "keywords": [
+        "подпорная стена",
+        "подпорная",
+        "retaining wall",
+        "стена подпорн"
+      ],
+      "unit": "m3",
+      "categories": [
+        "Walls"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "roof_slab",
+      "label": "Плита покрытия / Кровельная",
+      "group": "structural.roof_slab",
+      "keywords": [
+        "покрытие",
+        "плита покрытия",
+        "кровельная плита",
+        "пп кровля",
+        "roof slab"
+      ],
+      "unit": "m3",
+      "categories": [
+        "Roofs",
+        "Floors"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    },
+    {
+      "id": "steel_truss",
+      "label": "Стальные фермы",
+      "group": "structural.steel_truss",
+      "keywords": [
+        "ферма",
+        "truss",
+        "стропильная ферма",
+        "подстропильная ферма",
+        "ферма металл",
+        "lattice girder"
+      ],
+      "regex": [],
+      "unit": "m",
+      "categories": [
+        "StructuralFraming"
+      ],
+      "priority": 11,
+      "negative_keywords": []
+    },
+    {
+      "id": "strip_foundation",
+      "label": "Ленточный фундамент",
+      "group": "structural.strip_foundation",
+      "keywords": [
+        "ленточный",
+        "лф ",
+        "ленточн",
+        "strip foundation",
+        "фундамент лент"
+      ],
+      "unit": "m3",
+      "categories": [
+        "StructuralFoundation",
+        "Walls"
+      ],
+      "priority": 10,
+      "negative_keywords": []
+    }
+  ]
+}

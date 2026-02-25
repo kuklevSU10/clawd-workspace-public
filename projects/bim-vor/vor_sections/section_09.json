@@ -1,0 +1,36 @@
+{
+  "section_id": "09",
+  "section_name": "Устройство оснований",
+  "positions": [
+    {
+      "row_index": 34,
+      "name": "Устройство песчаного основания с уплотнением, толщиной 150мм",
+      "unit": "м3",
+      "qty_client": 238.5,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 35,
+      "name": "Устройство песчаного основания с уплотнением, толщиной 150мм",
+      "unit": "м3",
+      "qty_client": 53.12,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 36,
+      "name": "Устройство песчаного основания с уплотнением, толщиной 150мм",
+      "unit": "м3",
+      "qty_client": 101.34,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    }
+  ]
+}

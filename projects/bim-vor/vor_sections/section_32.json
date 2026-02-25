@@ -1,0 +1,86 @@
+{
+  "section_id": "32",
+  "section_name": "Устройство монолитных ж/б вертикальных конструкций подземной части",
+  "positions": [
+    {
+      "row_index": 112,
+      "name": "Бетонирование колонн подземной части 400х400 и 500х500 из бетона В30",
+      "unit": "м3",
+      "qty_client": 42.7,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 113,
+      "name": "Армирование колонн подземной части 400х400",
+      "unit": "тн",
+      "qty_client": 12.47,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 114,
+      "name": "Бетонирование монолитных ж/б стен подземной части толщ. 250 мм из бетона В30 W6 F150",
+      "unit": "м3",
+      "qty_client": 210.04,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 115,
+      "name": "Армирование монолитных ж/б стен подземной части толщ. 250 мм",
+      "unit": "тн",
+      "qty_client": 47.93,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 116,
+      "name": "Бетонирование монолитных ж/б стен подземной части толщ. 200 мм из бетона В30 W6 F150",
+      "unit": "м3",
+      "qty_client": 132.66,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 117,
+      "name": "Армирование монолитных ж/б стен подземной части толщ. 200 мм",
+      "unit": "тн",
+      "qty_client": 22.06,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 118,
+      "name": "Труба ∅273х5",
+      "unit": "кг",
+      "qty_client": 22,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 119,
+      "name": "Труба асбестоцементная ∅150",
+      "unit": "мп",
+      "qty_client": 12,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

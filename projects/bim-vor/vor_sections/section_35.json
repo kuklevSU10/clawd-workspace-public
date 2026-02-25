@@ -1,0 +1,66 @@
+{
+  "section_id": "35",
+  "section_name": "Устройство гидроизоляции вертикальных конструкций подземной части",
+  "positions": [
+    {
+      "row_index": 131,
+      "name": "Устройство битумного праймера 0,25кг/м2",
+      "unit": "м2",
+      "qty_client": 1340,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 132,
+      "name": "Устройство оклеечной гидроизоляции \"Техноэласт Фундамент\", 2 слоя",
+      "unit": "м2",
+      "qty_client": 1340,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 133,
+      "name": "Устройство экструзионного пенополистирола Пеноплекс М 35, толщиной 100мм",
+      "unit": "м2",
+      "qty_client": 1210,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 134,
+      "name": "Устройство мембраны \"PLANTER\"",
+      "unit": "м2",
+      "qty_client": 1210,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 135,
+      "name": "Бентонитовый шнур Технониколь 20х25",
+      "unit": "мп",
+      "qty_client": 580,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 136,
+      "name": "Полимерно-битумная мастика, 2 слоя",
+      "unit": "м2",
+      "qty_client": 65,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

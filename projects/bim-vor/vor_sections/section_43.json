@@ -1,0 +1,66 @@
+{
+  "section_id": "43",
+  "section_name": "Устройство гидроизоляции вертикальных конструкций выходов из подвала",
+  "positions": [
+    {
+      "row_index": 165,
+      "name": "Устройство битумного праймера 0,25кг/м2",
+      "unit": "м2",
+      "qty_client": 52,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 166,
+      "name": "Устройство оклеечной гидроизоляции \"Техноэласт Фундамент\", 2 слоя",
+      "unit": "м2",
+      "qty_client": 30,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 167,
+      "name": "Устройство мембраны \"PLANTER\"",
+      "unit": "м2",
+      "qty_client": 30,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 168,
+      "name": "Защитная стяжка из ц/п раствора М45, б=40мм",
+      "unit": "м2",
+      "qty_client": 13.5,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    },
+    {
+      "row_index": 169,
+      "name": "Устройство обмазочной гидроизоляции. Полимерно-битумная мастика за 2 раза",
+      "unit": "м2",
+      "qty_client": 94.5,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 170,
+      "name": "Бентонитовый шнур Технониколь 20х25",
+      "unit": "мп",
+      "qty_client": 36.5,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

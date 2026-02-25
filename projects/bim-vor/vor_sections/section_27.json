@@ -1,0 +1,46 @@
+{
+  "section_id": "27",
+  "section_name": "Устройство вертикальной гидроизоляции фундаментной ж/б плиты",
+  "positions": [
+    {
+      "row_index": 97,
+      "name": "Устройство битумного праймера фундаментной ж/б плиты, 0,25кг/м2",
+      "unit": "м2",
+      "qty_client": 460,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 98,
+      "name": "Устройство оклеечной гидроизоляции фундаментной ж/б плиты \"Техноэласт Фундамент\", 2 слоя",
+      "unit": "м2",
+      "qty_client": 460,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 99,
+      "name": "Устройство мембраны \"PLANTER\"",
+      "unit": "м2",
+      "qty_client": 190,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 100,
+      "name": "Ленточный фундамент",
+      "unit": "м3",
+      "qty_client": 5,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    }
+  ]
+}

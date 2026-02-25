@@ -1,0 +1,46 @@
+{
+  "section_id": "11",
+  "section_name": "Временные инженерные сети",
+  "positions": [
+    {
+      "row_index": 42,
+      "name": "Временное водоснабжение",
+      "unit": "компл",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 43,
+      "name": "Временное электроснабжение (механизация строительства)",
+      "unit": "компл",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 44,
+      "name": "Эксплуатация ПЭС - 300кВт в дежурном режиме",
+      "unit": "маш/час",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 45,
+      "name": "Эксплуатация ПЭС-300кВт в аварийном режиме с учетом регламентного обслуживания в круглосуточном режиме (аренда, оператор, топливо)",
+      "unit": "маш/час",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

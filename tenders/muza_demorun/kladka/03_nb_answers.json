@@ -1,0 +1,62 @@
+[
+  {
+    "num": "1.1.1.1",
+    "question": "V ZhK Muza (Mangaeya), poziciya 1.1.1.1: Перегородки из кирпича толщ. 120 мм (material: кирпич, tolshchina: 120mm, ob'em: 427.32 m2, surcharges: []). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?",
+    "answer": "Question: V ZhK Muza (Mangaeya), poziciya 1.1.1.1: ����������� �� ������� ����. 120 �� (material: ������, tolshchina: 120mm, ob'em: 427.32 m2, surcharges: []). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?"
+  },
+  {
+    "num": "1.1.1.2",
+    "question": "V ZhK Muza (Mangaeya), poziciya 1.1.1.2: Полнотелый влагостойкий блок 80 мм ( в кладовых учтена высота  до перекрытия) (material: блок_полнотелый, tolshchina: 80mm, ob'em: 341.0 m2, surcharges: []). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD? Уточни: что такое полнотелый влагостойкий блок 80мм (ПГП? силикатный?), где применяется.",
+    "answer": "Question: V ZhK Muza (Mangaeya), poziciya 1.1.1.2: ���������� ������������ ���� 80 �� ( � �������� ������ ������  �� ����������) (material: ����_����������, tolshchina: 80mm, ob'em: 341.0 m2, surcharges: []). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD? ������: ��� ����� ���������� ������������ ���� 80�� (���? ����������?), ��� �����������."
+  },
+  {
+    "num": "1.1.2.1",
+    "question": "V ZhK Muza (Mangaeya), poziciya 1.1.2.1: Блоки из ячеистого бетона автоклавного твердения 625х200х250(h)/D500/B3,5/F100 ГОСТ 31360-2007 (Зона МОП, УК) - 200мм - В СОСТАВЕ внутренних стен (material: ГСБ_D500, tolshchina: 200mm, ob'em: 549.036 m2, surcharges: []). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?",
+    "answer": "Question: V ZhK Muza (Mangaeya), poziciya 1.1.2.1: ����� �� ��������� ������ ������������ ��������� 625�200�250(h)/D500/B3,5/F100 ���� 31360-2007 (���� ���, ��) - 200�� - � ������� ���������� ���� (material: ���_D500, tolshchina: 200mm, ob'em: 549.036 m2, surcharges: []). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?"
+  },
+  {
+    "num": "1.1.2.2",
+    "question": "V ZhK Muza (Mangaeya), poziciya 1.1.2.2: Блоки из ячеистого бетона автоклавного твердения 625х200х250(h)/D500/B3,5/F100 ГОСТ 31360-2007 (Зона МОП, УК) - 200мм - В СОСТАВЕ НАРУЖНЫХ СТЕН (material: ГСБ_D500, tolshchina: 200mm, ob'em: 60.341 m2, surcharges: ['наружная']). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?",
+    "answer": "Question: V ZhK Muza (Mangaeya), poziciya 1.1.2.2: ����� �� ��������� ������ ������������ ��������� 625�200�250(h)/D500/B3,5/F100 ���� 31360-2007 (���� ���, ��) - 200�� - � ������� �������� ���� (material: ���_D500, tolshchina: 200mm, ob'em: 60.341 m2, surcharges: ['��������']). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?"
+  },
+  {
+    "num": "1.1.2.3",
+    "question": "V ZhK Muza (Mangaeya), poziciya 1.1.2.3: Блоки из ячеистого бетона автоклавного твердения 625х150х250(h)/D500/B3,5/F100 ГОСТ 31360-2007 (Зона МОП) - 150мм (material: ГСБ_D500, tolshchina: 150mm, ob'em: 19.81 m2, surcharges: []). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?",
+    "answer": "Question: V ZhK Muza (Mangaeya), poziciya 1.1.2.3: ����� �� ��������� ������ ������������ ��������� 625�150�250(h)/D500/B3,5/F100 ���� 31360-2007 (���� ���) - 150�� (material: ���_D500, tolshchina: 150mm, ob'em: 19.81 m2, surcharges: []). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?"
+  },
+  {
+    "num": "1.1.2.4",
+    "question": "V ZhK Muza (Mangaeya), poziciya 1.1.2.4: Блоки из ячеистого бетона автоклавного твердения 625х100х250(h)/D500/B3,5/F100 ГОСТ 31360-2007(Зона МОП, УК) - 100мм (material: ГСБ_D500, tolshchina: 100mm, ob'em: 87.71 m2, surcharges: []). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?",
+    "answer": "Question: V ZhK Muza (Mangaeya), poziciya 1.1.2.4: ����� �� ��������� ������ ������������ ��������� 625�100�250(h)/D500/B3,5/F100 ���� 31360-2007(���� ���, ��) - 100�� (material: ���_D500, tolshchina: 100mm, ob'em: 87.71 m2, surcharges: []). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?"
+  },
+  {
+    "num": "1.1.2.5",
+    "question": "V ZhK Muza (Mangaeya), poziciya 1.1.2.5: Газобетонный Блок I/600х250х250/D600/В3,5/F25 ГОСТ 31360-2007; EI 45, К0 (Зона МОП, УК)_ДШ К2 между секциями 4-5 - 250мм (material: ГСБ_D600, tolshchina: 250mm, ob'em: 50.684 m2, surcharges: ['EI45']). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?",
+    "answer": "Question: V ZhK Muza (Mangaeya), poziciya 1.1.2.5: ������������ ���� I/600�250�250/D600/�3,5/F25 ���� 31360-2007; EI 45, �0 (���� ���, ��)_�� �2 ����� �������� 4-5 - 250�� (material: ���_D600, tolshchina: 250mm, ob'em: 50.684 m2, surcharges: ['EI45']). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?"
+  },
+  {
+    "num": "1.1.3.1",
+    "question": "V ZhK Muza (Mangaeya), poziciya 1.1.3.1: Бетонный камень, полнотелый КСР‐ПР‐39‐100‐F50‐2200, 390х190х190 мм, EI 30, К0 (межквартирные стены (по ТЗ)) - 190мм (material: КСЦ, tolshchina: 190mm, ob'em: 2343.514 m2, surcharges: []). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD? Уточни: требования огнестойкости EI30, это межквартирные стены?",
+    "answer": "⚠️ Browser state is 7.1 days old, may need re-authentication"
+  },
+  {
+    "num": "1.1.3.2",
+    "question": "V ZhK Muza (Mangaeya), poziciya 1.1.3.2: Блоки из ячеистого бетона автоклавного твердения 625х100х250(h)/D500/B3,5/F100 ГОСТ 31360-2007 (Зона МОП, УК) - зашивка шахт - 100мм (material: ГСБ_D500, tolshchina: 100mm, ob'em: 465.35 m2, surcharges: ['шахты']). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?",
+    "answer": "Question: V ZhK Muza (Mangaeya), poziciya 1.1.3.2: ����� �� ��������� ������ ������������ ��������� 625�100�250(h)/D500/B3,5/F100 ���� 31360-2007 (���� ���, ��) - ������� ���� - 100�� (material: ���_D500, tolshchina: 100mm, ob'em: 465.35 m2, surcharges: ['�����']). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?"
+  },
+  {
+    "num": "1.1.3.5",
+    "question": "V ZhK Muza (Mangaeya), poziciya 1.1.3.5: Блоки из ячеистого бетона автоклавного твердения 625х150х250(h)/D500/B3,5/F100 ГОСТ 31360-2007  (Зона МОП) - 150мм (material: ГСБ_D500, tolshchina: 150mm, ob'em: 117.84 m2, surcharges: []). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?",
+    "answer": "Question: V ZhK Muza (Mangaeya), poziciya 1.1.3.5: ����� �� ��������� ������ ������������ ��������� 625�150�250(h)/D500/B3,5/F100 ���� 31360-2007  (���� ���) - 150�� (material: ���_D500, tolshchina: 150mm, ob'em: 117.84 m2, surcharges: []). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?"
+  },
+  {
+    "num": "1.1.3.6",
+    "question": "V ZhK Muza (Mangaeya), poziciya 1.1.3.6: Блоки из ячеистого бетона автоклавного твердения 625х200х250(h)/D500/B3,5/F100 ГОСТ 31360-2007 (Зона МОП, часть состава наружных стен К1) - 200мм (material: ГСБ_D500, tolshchina: 200mm, ob'em: 549.036 m2, surcharges: ['наружная']). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?",
+    "answer": "Question: V ZhK Muza (Mangaeya), poziciya 1.1.3.6: ����� �� ��������� ������ ������������ ��������� 625�200�250(h)/D500/B3,5/F100 ���� 31360-2007 (���� ���, ����� ������� �������� ���� �1) - 200�� (material: ���_D500, tolshchina: 200mm, ob'em: 549.036 m2, surcharges: ['��������']). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD?"
+  },
+  {
+    "num": "1.1.15",
+    "question": "V ZhK Muza (Mangaeya), poziciya 1.1.15: Шахты  (Газобетон 200) (material: ГСБ, tolshchina: 0mm, ob'em: 123.82 m2, surcharges: ['шахты']). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD? Уточни: тип шахт (вентиляционные или лифтовые?), особые требования к кладке.",
+    "answer": "Question: V ZhK Muza (Mangaeya), poziciya 1.1.15: �����  (��������� 200) (material: ���, tolshchina: 0mm, ob'em: 123.82 m2, surcharges: ['�����']). Kakaya zona primeneniya (MOP, kvartiry, shahty, tehnicheskie pomeshcheniya), tip kladki (naruzhnaya/vnutrennyaya/peregorodka), i est li osobye trebovaniya v PD? ������: ��� ���� (�������������� ��� ��������?), ������ ���������� � ������."
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "section_id": "29",
+  "section_name": "Устройство ленточного фундамента",
+  "positions": [
+    {
+      "row_index": 104,
+      "name": "Бетонирование ленточного фундамента из бетона В25 W6 F150",
+      "unit": "м3",
+      "qty_client": 5,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "HIGH",
+      "status": "pending"
+    },
+    {
+      "row_index": 105,
+      "name": "Армирование ленточного фундамента",
+      "unit": "тн",
+      "qty_client": 0.51,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    }
+  ]
+}

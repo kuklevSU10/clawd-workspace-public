@@ -1,0 +1,83 @@
+{
+  "_note": "Предварительный маппинг ВОР позиций → BIM типы. Агенты используют как справочник.",
+  "_important": "print(json.dumps(result)) — правильный вывод из IronPython. НЕ output()!",
+
+  "wall_keyword_map": {
+    "кирпич_120": ["СУ10_Внутренняя_Кирпич_120"],
+    "кирпич_250_наружн": ["СУ10_Наружняя_Кирпич_250"],
+    "кирпич_200": ["СУ10_Наружняя_Кирпич_200"],
+    "пеноблок_120": ["СУ10_Перегородка_Пеноблок_120"],
+    "бетон_200": ["СУ10_Внутренняя_Бетон_200"],
+    "бетон_250": ["СУ10_Внутренняя_Бетон_250"]
+  },
+
+  "vor_positions_to_bim": {
+    "row_86_beton_fund_plita": {
+      "vor_name": "Бетонирование фундаментной ж/б плиты из бетона B25 W6 F150",
+      "vor_unit": "м3", "vor_qty": 1002,
+      "bim_type": "СУ10_Перекрытие_Плита_Бетон_230",
+      "bim_category": "OST_Floors",
+      "bim_vol_m3": 1041.6,
+      "match_confidence": "HIGH",
+      "note": "ratio 1.04 — отличное совпадение"
+    },
+    "row_112_kolonny_pod": {
+      "vor_name": "Бетонирование колонн подземной части 400х400",
+      "vor_unit": "м3", "vor_qty": 42.7,
+      "bim_type": "400x400 мм",
+      "bim_category": "OST_StructuralColumns",
+      "bim_vol_m3": 114.13,
+      "match_confidence": "MEDIUM",
+      "note": "Все колонны=114м3, но ВОР=42.7 → нужно фильтровать по уровням (подземная часть)"
+    },
+    "row_219_perekrytia_nad": {
+      "vor_name": "Бетонирование монолитных ж/б перекрытий надземной части толщ. 230 мм",
+      "vor_unit": "м3", "vor_qty": 1796,
+      "bim_type": "СУ10_Перекрытие_Плита_Бетон_230",
+      "bim_category": "OST_Floors",
+      "bim_vol_m3": 1041.6,
+      "match_confidence": "LOW",
+      "note": "ВОР=1796м3 но BIM=1042м3 — расхождение 72%. Возможно модель неполная или другой элемент"
+    },
+    "row_221_balki": {
+      "vor_name": "Бетонирование монолитных ж/б балок надземной части 250х520(h)",
+      "vor_unit": "м3", "vor_qty": 164.32,
+      "bim_type": "250х520мм 2",
+      "bim_category": "OST_StructuralFraming",
+      "bim_vol_m3": 80.83,
+      "match_confidence": "MEDIUM",
+      "note": "ratio 0.49 — нашли часть балок, возможно не все смоделированы"
+    },
+    "row_239_kladka_naruzhn": {
+      "vor_name": "Кладка наружных стен из кирпича, кирпич керамический полнотелый М150, толщ. 250 мм",
+      "vor_unit": "м3", "vor_qty": 819,
+      "bim_type": "СУ10_Наружняя_Кирпич_250",
+      "bim_category": "OST_Walls",
+      "bim_vol_m3": 157.2,
+      "match_confidence": "MEDIUM",
+      "note": "ВОР=819м3 но BIM=157м3 — расхождение. Возможно не все кирпичные стены смоделированы"
+    },
+    "row_245_peregorodki_120": {
+      "vor_name": "Кладка перегородок из кирпича 120мм",
+      "vor_unit": "м2", "vor_qty": 8658.32,
+      "bim_type": "СУ10_Внутренняя_Кирпич_120",
+      "bim_category": "OST_Walls",
+      "bim_area_m2": 3367.39,
+      "match_confidence": "MEDIUM",
+      "note": "ВОР=8658м2 но BIM=3367м2 — расхождение. Модель может быть неполной"
+    },
+    "row_246_penoblok_120": {
+      "vor_name": "Устройство кладки перегородок из пеноблоков 120мм",
+      "vor_unit": "м2", "vor_qty": 1700,
+      "bim_type": "СУ10_Перегородка_Пеноблок_120",
+      "bim_category": "OST_Walls",
+      "bim_area_m2": 2226.57,
+      "match_confidence": "HIGH",
+      "note": "ratio 1.31 — близко, небольшое расхождение"
+    }
+  },
+
+  "skip_units": ["тн", "кг", "компл", "компл.", "маш/час", "маш.час", "мес", "маш-час"],
+
+  "irony_python_template_note": "Используй print(json.dumps(result)) для вывода. НЕ output(). Endpoint: POST http://localhost:48884/revit_mcp/execute_code/"
+}

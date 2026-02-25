@@ -1,0 +1,412 @@
+[
+  {
+    "num": "1.3.3",
+    "name": "Бетонная подготовка B7.5",
+    "unit": "м3",
+    "volume": 1998.0,
+    "price_type": "other_m3",
+    "price_per_unit": 11700,
+    "row_total": 23376600.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.4.1",
+    "name": "Фундаментная плита железобетонная монолитная Бетон B30 W8 F200",
+    "unit": "м3",
+    "volume": 10326.0,
+    "price_type": "fund_beton",
+    "price_per_unit": 22000,
+    "row_total": 227172000.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.4.2",
+    "name": "Фундаментная плита железобетонная монолитная Бетон B30 W8 F200 Армирование",
+    "unit": "кг",
+    "volume": 1445698.0,
+    "price_type": "armatura_kg",
+    "price_per_unit": 145,
+    "row_total": 209626210.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.5.1.1",
+    "name": "Стена железобетонная монолитная  B30 W8 F200 Бетон",
+    "unit": "м3",
+    "volume": 1137.9,
+    "price_type": "struct_B30",
+    "price_per_unit": 11700,
+    "row_total": 13313430.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.5.1.2",
+    "name": "Стена железобетонная монолитная  B30 W8 F200 Армирование",
+    "unit": "кг",
+    "volume": 216209.0,
+    "price_type": "armatura_kg",
+    "price_per_unit": 145,
+    "row_total": 31350305.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.5.1.5",
+    "name": "Стена железобетонная монолитная террас  B30 W8 F200 Бетон",
+    "unit": "м3",
+    "volume": 70.5,
+    "price_type": "struct_B30",
+    "price_per_unit": 11700,
+    "row_total": 824850.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.5.1.6",
+    "name": "Стена железобетонная монолитная террас  B30 W8 F200 Армирование",
+    "unit": "кг",
+    "volume": 7053.0,
+    "price_type": "armatura_kg",
+    "price_per_unit": 145,
+    "row_total": 1022685.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.5.1.7",
+    "name": "Колонна железобетонная монолитная прямоугольная  B30 W8 F200 Бетон",
+    "unit": "м3",
+    "volume": 507.5,
+    "price_type": "struct_B30",
+    "price_per_unit": 11700,
+    "row_total": 5937750.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.5.1.8",
+    "name": "Колонна железобетонная монолитная прямоугольная   B30 W8 F200 Армирование",
+    "unit": "кг",
+    "volume": 106569.0,
+    "price_type": "armatura_kg",
+    "price_per_unit": 145,
+    "row_total": 15452505.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.5.1.9",
+    "name": "Пилон железобетонный монолитный  B30 W8 F200 Бетон",
+    "unit": "м3",
+    "volume": 17.4,
+    "price_type": "struct_B30",
+    "price_per_unit": 11700,
+    "row_total": 203580.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.5.1.10",
+    "name": "Пилон железобетонный монолитный B30 W8 F200 Армирование",
+    "unit": "кг",
+    "volume": 4004.0,
+    "price_type": "armatura_kg",
+    "price_per_unit": 145,
+    "row_total": 580580.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.5.1.13",
+    "name": "Плита перекрытия/покрытия/фундамент под оборудование железобетонные монолитные  ",
+    "unit": "м3",
+    "volume": 8434.5,
+    "price_type": "fund_beton",
+    "price_per_unit": 22000,
+    "row_total": 185559000.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.5.1.14",
+    "name": "Плита перекрытия/покрытия/фундамент под оборудование железобетонные монолитные B",
+    "unit": "кг",
+    "volume": 1518211.0,
+    "price_type": "armatura_kg",
+    "price_per_unit": 145,
+    "row_total": 220140595.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.5.1.15",
+    "name": "Пандус/рампа железобетонные монолитные  B30 W8 F200 Бетон",
+    "unit": "м3",
+    "volume": 80.9,
+    "price_type": "struct_B30",
+    "price_per_unit": 11700,
+    "row_total": 946530.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.5.1.16",
+    "name": "Пандус/рампа железобетонные монолитные B30 W8 F200 Армирование",
+    "unit": "кг",
+    "volume": 12938.0,
+    "price_type": "armatura_kg",
+    "price_per_unit": 145,
+    "row_total": 1876010.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.5.1.17",
+    "name": "Балка железобетонная монолитная B30 W8 F200 Бетон ",
+    "unit": "м3",
+    "volume": 2.0,
+    "price_type": "struct_B30",
+    "price_per_unit": 11700,
+    "row_total": 23400.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.5.1.18",
+    "name": "Балка железобетонная монолитная B30 W8 F200 Армирование",
+    "unit": "кг",
+    "volume": 352.0,
+    "price_type": "armatura_kg",
+    "price_per_unit": 145,
+    "row_total": 51040.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.5.1.23",
+    "name": "Плита по грунту железобетонная монолитная  B30 W8 F200 Бетон",
+    "unit": "м3",
+    "volume": 157.8,
+    "price_type": "fund_beton",
+    "price_per_unit": 22000,
+    "row_total": 3471600.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.5.1.24",
+    "name": "Плита по грунту железобетонная монолитная B30 W8 F200 Армирование",
+    "unit": "кг",
+    "volume": 11042.0,
+    "price_type": "armatura_kg",
+    "price_per_unit": 145,
+    "row_total": 1601090.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.7.2.1",
+    "name": "Стена внутренняя из керамзитобетонных блоков - 80 мм",
+    "unit": "куб.м",
+    "volume": 59.3,
+    "price_type": "struct_default",
+    "price_per_unit": 11000,
+    "row_total": 652300.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.7.2.2",
+    "name": "Стена внутренняя из керамзитобетонных блоков - 190 мм",
+    "unit": "куб.м",
+    "volume": 239.1,
+    "price_type": "struct_default",
+    "price_per_unit": 11000,
+    "row_total": 2630100.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.7.4.8",
+    "name": "Металлическое сетчатое перекрытие кладовых",
+    "unit": "кв.м",
+    "volume": 332.8,
+    "price_type": "other_m2",
+    "price_per_unit": 2500,
+    "row_total": 832000.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.8.2.8.2",
+    "name": "Бетонное основание В25, армированное сеткой 4Вр с ячейкой 100х100 мм - 143мм",
+    "unit": "кв.м",
+    "volume": 18908.7,
+    "price_type": "armatura_?",
+    "price_per_unit": 145,
+    "row_total": 2741761.5,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.8.4.2.2",
+    "name": "Бетонное основание В25 по уклону, армированное сеткой 4Вр с ячейкой 100х100 мм -",
+    "unit": "кв.м",
+    "volume": 221.0,
+    "price_type": "armatura_?",
+    "price_per_unit": 145,
+    "row_total": 32045.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.8.4.4",
+    "name": "Отделка пола технических помещений, тип П5 (Гидропароизоляция 1 слой -пленка ПВХ",
+    "unit": "",
+    "volume": 452.5,
+    "price_type": "other_unknown",
+    "price_per_unit": 11700,
+    "row_total": 5294250.0,
+    "status": "YELLOW"
+  },
+  {
+    "num": "1.8.4.4.3",
+    "name": "Стяжка цементно-песчанная М150, армированная сеткой 4Вр с ячейкой 100х100 мм - 7",
+    "unit": "кв.м",
+    "volume": 452.5,
+    "price_type": "armatura_?",
+    "price_per_unit": 145,
+    "row_total": 65612.5,
+    "status": "GREEN"
+  },
+  {
+    "num": "1.8.4.5",
+    "name": "Отделка пола техпространства подземного эт., стяжка цементно-песчаная М150, арми",
+    "unit": "кв.м",
+    "volume": 1133.1,
+    "price_type": "armatura_?",
+    "price_per_unit": 145,
+    "row_total": 164299.5,
+    "status": "GREEN"
+  },
+  {
+    "num": "2.1.1.13",
+    "name": "Плита перекрытия/покрытия/фундамент под оборудование железобетонные монолитные  ",
+    "unit": "м3",
+    "volume": 10.9,
+    "price_type": "fund_beton",
+    "price_per_unit": 22000,
+    "row_total": 239800.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "2.1.1.14",
+    "name": "Плита перекрытия/покрытия/фундамент под оборудование железобетонные монолитные  ",
+    "unit": "кг",
+    "volume": 1749.0,
+    "price_type": "armatura_kg",
+    "price_per_unit": 145,
+    "row_total": 253605.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "2.4.1.6",
+    "name": "Цементно-песчанная стяжка армированная М150 -50мм",
+    "unit": "кв.м",
+    "volume": 17223.8,
+    "price_type": "armatura_?",
+    "price_per_unit": 145,
+    "row_total": 2497451.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "2.4.1.7",
+    "name": "Уклонообразующий слой из керамзитобетона -40-400мм",
+    "unit": "кв.м",
+    "volume": 17223.8,
+    "price_type": "other_m2",
+    "price_per_unit": 2500,
+    "row_total": 43059500.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "3.5.5.1",
+    "name": "Базальтовые теплоизоляционные цилиндры толщиной 20мм, внутренним диаметром 21мм,",
+    "unit": "м.п.",
+    "volume": 226.2,
+    "price_type": "armatura_?",
+    "price_per_unit": 145,
+    "row_total": 32799.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "3.5.5.2",
+    "name": "Базальтовые теплоизоляционные цилиндры толщиной 20мм, внутренним диаметром 28мм,",
+    "unit": "м.п.",
+    "volume": 825.4,
+    "price_type": "armatura_?",
+    "price_per_unit": 145,
+    "row_total": 119683.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "3.5.5.3",
+    "name": "Базальтовые теплоизоляционные цилиндры толщиной 20мм, внутренним диаметром 35мм,",
+    "unit": "м.п.",
+    "volume": 620.0,
+    "price_type": "armatura_?",
+    "price_per_unit": 145,
+    "row_total": 89900.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "3.5.5.4",
+    "name": "Базальтовые теплоизоляционные цилиндры толщиной 20мм, внутренним диаметром 42мм,",
+    "unit": "м.п.",
+    "volume": 607.6,
+    "price_type": "armatura_?",
+    "price_per_unit": 145,
+    "row_total": 88102.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "3.5.5.5",
+    "name": "Базальтовые теплоизоляционные цилиндры толщиной 20мм, внутренним диаметром 48мм,",
+    "unit": "м.п.",
+    "volume": 1337.2,
+    "price_type": "armatura_?",
+    "price_per_unit": 145,
+    "row_total": 193894.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "3.5.5.6",
+    "name": "Базальтовые теплоизоляционные цилиндры толщиной 20мм, внутренним диаметром 60мм,",
+    "unit": "м.п.",
+    "volume": 1736.0,
+    "price_type": "armatura_?",
+    "price_per_unit": 145,
+    "row_total": 251720.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "3.5.5.7",
+    "name": "Базальтовые теплоизоляционные цилиндры толщиной 20мм, внутренним диаметром 76мм,",
+    "unit": "м.п.",
+    "volume": 967.4,
+    "price_type": "armatura_?",
+    "price_per_unit": 145,
+    "row_total": 140273.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "3.6.5.1",
+    "name": "Базальтовые теплоизоляционные цилиндры толщиной 20мм, внутренним диаметром 76мм,",
+    "unit": "м.п.",
+    "volume": 88.0,
+    "price_type": "armatura_?",
+    "price_per_unit": 145,
+    "row_total": 12760.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "3.6.5.2",
+    "name": "Базальтовые теплоизоляционные цилиндры толщиной 20мм, внутренним диаметром 89мм,",
+    "unit": "м.п.",
+    "volume": 125.0,
+    "price_type": "armatura_?",
+    "price_per_unit": 145,
+    "row_total": 18125.0,
+    "status": "GREEN"
+  },
+  {
+    "num": "3.10.6",
+    "name": "Монтаж колодца смотрового Ø1000, из сб. ж/бетонных элементов по ГОСТ 8020-2016",
+    "unit": "шт.",
+    "volume": 11.0,
+    "price_type": "other_sht",
+    "price_per_unit": 5000,
+    "row_total": 55000.0,
+    "status": "GREEN"
+  }
+]

@@ -1,0 +1,66 @@
+---
+session: general
+date: 2026-02-16
+status: complete
+outcome: SUCCEEDED
+---
+
+goal: Fix Clawdbot gateway crash loop - Telegram polling + Qwen removal + session corruption
+now: Monitor gateway stability; investigate persistent fetch failures to api.telegram.org
+
+test: |
+  # Verify gateway is running
+  clawdbot gateway status 2>&1 | grep "RPC probe: ok"
+  # Verify only Claude models
+  clawdbot models list 2>&1 | grep -v qwen
+
+done_this_session:
+  - task: Stopped crash-loop watchdog (background task b8a3659 auto-restarting every ~45s)
+    files: []
+  - task: Removed all Qwen provider references (provider, auth profiles, model aliases)
+    files: [C:\Users\kuklev.d.s\.clawdbot\clawdbot.json]
+  - task: Patched Telegram monitor.js to catch transient fetch errors instead of crashing
+    files: [C:\Users\kuklev.d.s\AppData\Roaming\npm\node_modules\clawdbot\dist\telegram\monitor.js]
+  - task: Reset corrupted Telegram bot session (orphaned tool_result blocks from compaction)
+    files: [C:\Users\kuklev.d.s\.clawdbot\agents\main\sessions\27e86620-4cc5-4d23-8bd9-0ba25fb937e6.jsonl.bak.corrupt]
+
+blockers: []
+
+questions:
+  - Why does api.telegram.org fetch fail intermittently from this PC? (13 caught errors in 1 hour) Possible firewall/proxy issue.
+  - The monitor.js patch is in node_modules - will be overwritten on npm update clawdbot. Should this be reported upstream?
+
+decisions:
+  - patch_node_modules: Patched dist/telegram/monitor.js directly since there's no config-level fix for unhandled fetch rejections. Acceptable tradeoff vs uptime.
+  - reset_session_not_repair: Archived corrupted session rather than surgically removing bad messages. Faster and more reliable.
+  - keep_telegram_enabled: Telegram API is reachable (getMe works), fetch failures are transient. Patch handles them gracefully now.
+
+findings:
+  - crash_root_cause: "grammyjs runner emits unhandled promise rejections on fetch failures. clawdbot's unhandled-rejections.js:27 calls process.exit(1). monitor.js only retried 409 conflicts, not network errors."
+  - self_sustaining_loop: "Watchdog rapid restarts caused Telegram polling conflicts (multiple instances competing for getUpdates), generating more fetch failures -> more crashes -> more restarts"
+  - session_corruption: "LLM request rejected: unexpected tool_use_id in tool_result blocks. Caused by context compaction removing tool_use but leaving orphaned tool_result. Session file 27e86620."
+  - fetch_errors_ongoing: "13 'fetch failed' errors caught in 1 hour of uptime. Network to api.telegram.org is intermittently unreliable from this PC."
+
+worked:
+  - Registering unhandledRejection handler via registerUnhandledRejectionHandler() to catch stray fetch errors from grammyjs internals
+  - Expanding monitor.js catch block to retry on isTransientFetchError() in addition to isGetUpdatesConflict()
+  - Adding isTransientFetchError() helper that detects fetch failed, ECONNRESET, ETIMEDOUT, etc.
+  - Archiving corrupted session file to .bak.corrupt and letting gateway create fresh session
+
+failed:
+  - "Disabling Telegram alone didn't prevent all crashes - the gateway also died without Telegram (likely stale lock or timing issue)"
+  - "Unix kill command doesn't work on Windows node processes - need taskkill //pid //f"
+
+next:
+  - Monitor fetch failure frequency over 24h - if too frequent, investigate DNS/firewall for api.telegram.org
+  - Consider reporting the monitor.js bug upstream to clawdbot (transient errors should retry, not crash)
+  - Re-apply monitor.js patch after any clawdbot npm update
+  - Add opus-4-5-thinking model alias if user wants extended thinking support
+
+files:
+  created: [C:\Users\kuklev.d.s\clawd\thoughts\shared\handoffs\general\2026-02-16_16-50_crash-loop-fix.yaml]
+  modified:
+    - C:\Users\kuklev.d.s\.clawdbot\clawdbot.json  # Removed qwen, re-enabled telegram
+    - C:\Users\kuklev.d.s\AppData\Roaming\npm\node_modules\clawdbot\dist\telegram\monitor.js  # Patched fetch error handling
+  archived:
+    - C:\Users\kuklev.d.s\.clawdbot\agents\main\sessions\27e86620-4cc5-4d23-8bd9-0ba25fb937e6.jsonl.bak.corrupt

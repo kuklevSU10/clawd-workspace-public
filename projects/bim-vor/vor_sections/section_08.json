@@ -1,0 +1,36 @@
+{
+  "section_id": "08",
+  "section_name": "Временные здания и сооружения",
+  "positions": [
+    {
+      "row_index": 29,
+      "name": "Устройство бытового городка строителей",
+      "unit": "компл",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "SKIP",
+      "status": "pending"
+    },
+    {
+      "row_index": 30,
+      "name": "Устройство поста охраны (КПП) с биометрической системой контроля и управления доступом (СКУД)",
+      "unit": "шт",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "LOW",
+      "status": "pending"
+    },
+    {
+      "row_index": 31,
+      "name": "Устройство пункта мойки колес",
+      "unit": "шт",
+      "qty_client": 1,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "LOW",
+      "status": "pending"
+    }
+  ]
+}

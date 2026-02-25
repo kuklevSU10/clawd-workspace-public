@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тендерный отдел СУ-10 | Офис-симулятор</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Courier New', monospace;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            overflow: hidden;
+            height: 100vh;
+        }
+
+        .game-container {
+            width: 100vw;
+            height: 100vh;
+            position: relative;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect fill="%23ffffff11" width="50" height="50"/><rect fill="%23ffffff11" x="50" y="50" width="50" height="50"/></svg>');
+        }
+
+        .office-floor {
+            width: 90%;
+            max-width: 1200px;
+            height: 80%;
+            background: #f5f5f5;
+            border: 8px solid #333;
+            border-radius: 20px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            border-bottom: 4px solid #333;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .office-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 200px 1fr 1fr;
+            gap: 20px;
+            padding: 30px;
+            height: calc(100% - 80px);
+        }
+
+        .desk {
+            background: white;
+            border: 3px solid #333;
+            border-radius: 15px;
+            padding: 15px;
+            position: relative;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        .desk:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+            border-color: #667eea;
+        }
+
+        .desk.boss {
+            grid-column: 1 / 4;
+            background: linear-gradient(135deg, #ffd89b 0%, #19547b 100%);
+            border-color: #ffd700;
+            box-shadow: 0 8px 20px rgba(255, 215, 0, 0.4);
+        }
+
+        .desk.boss .person {
+            width: 100px;
+            height: 100px;
+        }
+
+        .person {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 10px;
+            position: relative;
+            animation: idle 2s ease-in-out infinite;
+        }
+
+        @keyframes idle {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-5px); }
+        }
+
+        .head {
+            width: 40px;
+            height: 40px;
+            background: #ffdbac;
+            border-radius: 50%;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            border: 3px solid #333;
+        }
+
+        .body {
+            width: 50px;
+            height: 45px;
+            background: #4a90e2;
+            position: absolute;
+            top: 35px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 10px;
+            border: 3px solid #333;
+        }
+
+        .boss .body {
+            background: #e74c3c;
+        }
+
+        .arms {
+            width: 70px;
+            height: 10px;
+            background: #4a90e2;
+            position: absolute;
+            top: 45px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 5px;
+            border: 2px solid #333;
+        }
+
+        .boss .arms {
+            background: #e74c3c;
+        }
+
+        .name {
+            text-align: center;
+            font-weight: bold;
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .boss .name {
+            color: white;
+            font-size: 22px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .role {
+            text-align: center;
+            font-size: 12px;
+            color: #666;
+            font-style: italic;
+        }
+
+        .boss .role {
+            color: #ffd700;
+        }
+
+        .status {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background: #2ecc71;
+            border: 2px solid white;
+            box-shadow: 0 0 10px rgba(46, 204, 113, 0.8);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .info-panel {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: white;
+            border: 4px solid #333;
+            border-radius: 15px;
+            padding: 20px;
+            max-width: 300px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            display: none;
+            z-index: 1000;
+        }
+
+        .info-panel.active {
+            display: block;
+            animation: slideIn 0.3s;
+        }
+
+        @keyframes slideIn {
+            from { transform: translateX(400px); }
+            to { transform: translateX(0); }
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: #e74c3c;
+            color: white;
+            border: none;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .particle {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: #ffd700;
+            border-radius: 50%;
+            pointer-events: none;
+            animation: float 3s ease-out forwards;
+        }
+
+        @keyframes float {
+            from {
+                transform: translateY(0) scale(1);
+                opacity: 1;
+            }
+            to {
+                transform: translateY(-100px) scale(0);
+                opacity: 0;
+            }
+        }
+
+        .speech-bubble {
+            position: absolute;
+            background: white;
+            border: 3px solid #333;
+            border-radius: 15px;
+            padding: 10px 15px;
+            bottom: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            margin-bottom: 10px;
+            font-size: 12px;
+            white-space: nowrap;
+            display: none;
+            z-index: 10;
+        }
+
+        .speech-bubble:after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 0;
+            border-left: 10px solid transparent;
+            border-right: 10px solid transparent;
+            border-top: 15px solid #333;
+        }
+
+        .desk:hover .speech-bubble {
+            display: block;
+            animation: fadeIn 0.3s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateX(-50%) translateY(10px); }
+            to { opacity: 1; transform: translateX(-50%) translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="game-container">
+        <div class="office-floor">
+            <div class="header">
+                🏢 ТЕНДЕРНЫЙ ОТДЕЛ СУ-10 | Офис-симулятор
+            </div>
+            
+            <div class="office-layout">
+                <!-- BOSS -->
+                <div class="desk boss" data-name="Артём" data-role="Руководитель отдела" data-skills="Управление, стратегия, переговоры">
+                    <div class="status"></div>
+                    <div class="speech-bubble">Контролирую всех! 💼</div>
+                    <div class="person">
+                        <div class="head"></div>
+                        <div class="body"></div>
+                        <div class="arms"></div>
+                    </div>
+                    <div class="name">👑 АРТЁМ</div>
+                    <div class="role">Руководитель отдела</div>
+                </div>
+
+                <!-- TEAM -->
+                <div class="desk" data-name="Ведущий инженер" data-role="Главный по проектам" data-skills="Техническая документация, координация">
+                    <div class="status"></div>
+                    <div class="speech-bubble">Веду проекты! 📋</div>
+                    <div class="person">
+                        <div class="head"></div>
+                        <div class="body"></div>
+                        <div class="arms"></div>
+                    </div>
+                    <div class="name">Ведущий инженер</div>
+                    <div class="role">Координатор</div>
+                </div>
+
+                <div class="desk" data-name="Старший по электрике" data-role="Электротехника" data-skills="ВРУ, освещение, силовая сеть">
+                    <div class="status"></div>
+                    <div class="speech-bubble">Свет будет! ⚡</div>
+                    <div class="person">
+                        <div class="head"></div>
+                        <div class="body"></div>
+                        <div class="arms"></div>
+                    </div>
+                    <div class="name">Электрик</div>
+                    <div class="role">⚡ Электротехника</div>
+                </div>
+
+                <div class="desk" data-name="Старший по общестрою" data-role="Конструкции" data-skills="Монолит, металл, фундаменты">
+                    <div class="status"></div>
+                    <div class="speech-bubble">Строю крепко! 🏗️</div>
+                    <div class="person">
+                        <div class="head"></div>
+                        <div class="body"></div>
+                        <div class="arms"></div>
+                    </div>
+                    <div class="name">Общестрой</div>
+                    <div class="role">🏗️ Конструкции</div>
+                </div>
+
+                <div class="desk" data-name="Старший по отделке" data-role="Финишная отделка" data-skills="Штукатурка, покраска, полы">
+                    <div class="status"></div>
+                    <div class="speech-bubble">Красота! 🎨</div>
+                    <div class="person">
+                        <div class="head"></div>
+                        <div class="body"></div>
+                        <div class="arms"></div>
+                    </div>
+                    <div class="name">Отделка</div>
+                    <div class="role">🎨 Финиш</div>
+                </div>
+
+                <div class="desk" data-name="Старший по фасадам" data-role="Наружная отделка" data-skills="Навесные системы, утепление">
+                    <div class="status"></div>
+                    <div class="speech-bubble">Фасад блестит! 🏛️</div>
+                    <div class="person">
+                        <div class="head"></div>
+                        <div class="body"></div>
+                        <div class="arms"></div>
+                    </div>
+                    <div class="name">Фасады</div>
+                    <div class="role">🏛️ Наружка</div>
+                </div>
+
+                <div class="desk" data-name="Старший по ОВиК" data-role="Инженерные системы" data-skills="Вентиляция, отопление, кондиционирование">
+                    <div class="status"></div>
+                    <div class="speech-bubble">Тепло зимой! ❄️</div>
+                    <div class="person">
+                        <div class="head"></div>
+                        <div class="body"></div>
+                        <div class="arms"></div>
+                    </div>
+                    <div class="name">ОВиК</div>
+                    <div class="role">❄️ Климат</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-panel" id="infoPanel">
+            <button class="close-btn" onclick="closeInfo()">×</button>
+            <h3 id="infoName" style="margin-bottom: 10px; color: #667eea;"></h3>
+            <p id="infoRole" style="margin-bottom: 10px; font-style: italic;"></p>
+            <p><strong>Навыки:</strong></p>
+            <p id="infoSkills" style="color: #666;"></p>
+        </div>
+    </div>
+
+    <script>
+        const desks = document.querySelectorAll('.desk');
+        
+        desks.forEach(desk => {
+            desk.addEventListener('click', function(e) {
+                // Particle effect
+                for(let i = 0; i < 5; i++) {
+                    createParticle(e.pageX, e.pageY);
+                }
+                
+                // Show info
+                const name = this.dataset.name;
+                const role = this.dataset.role;
+                const skills = this.dataset.skills;
+                
+                document.getElementById('infoName').textContent = name;
+                document.getElementById('infoRole').textContent = role;
+                document.getElementById('infoSkills').textContent = skills;
+                document.getElementById('infoPanel').classList.add('active');
+            });
+        });
+
+        function createParticle(x, y) {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = x + 'px';
+            particle.style.top = y + 'px';
+            particle.style.background = `hsl(${Math.random() * 360}, 70%, 60%)`;
+            document.body.appendChild(particle);
+            
+            setTimeout(() => particle.remove(), 3000);
+        }
+
+        function closeInfo() {
+            document.getElementById('infoPanel').classList.remove('active');
+        }
+
+        // Random speech bubbles
+        setInterval(() => {
+            const randomDesk = desks[Math.floor(Math.random() * desks.length)];
+            const bubble = randomDesk.querySelector('.speech-bubble');
+            const originalDisplay = bubble.style.display;
+            bubble.style.display = 'block';
+            setTimeout(() => {
+                bubble.style.display = originalDisplay;
+            }, 2000);
+        }, 5000);
+    </script>
+</body>
+</html>

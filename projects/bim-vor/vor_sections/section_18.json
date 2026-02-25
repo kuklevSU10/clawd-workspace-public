@@ -1,0 +1,16 @@
+{
+  "section_id": "18",
+  "section_name": "Механизированная разработка грунта",
+  "positions": [
+    {
+      "row_index": 74,
+      "name": "Механизированная разработка грунта с погрузкой в а/с",
+      "unit": "м3",
+      "qty_client": 5998.5,
+      "qty_gp_col": 5,
+      "subsection": "",
+      "bim_relevance": "MEDIUM",
+      "status": "pending"
+    }
+  ]
+}
